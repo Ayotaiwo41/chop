@@ -37,3 +37,12 @@ class PricedProduct(StrictModel):
     sold_by_weight: bool
     declared_allergens: frozenset[Allergen] | None
     is_estimate: bool
+    price_source: str | None = None
+
+
+class PublicPrice(StrictModel):
+    package: str
+    price_cents: Cents
+    source: str
+    period: str
+    stand_in: str | None

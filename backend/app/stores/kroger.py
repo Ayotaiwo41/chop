@@ -10,7 +10,7 @@ from app.models.library import Allergen, Ingredient
 from app.models.stores import PricedProduct, StoreLocation, StoreName
 from app.stores.base import StoreUnavailableError
 from app.stores.matching import aisle_matches, allergens_named, name_matches
-from app.stores.sizes import package_grams
+from app.stores.sizes import usable_grams
 
 BASE_URL = "https://api.kroger.com/v1"
 SEARCH_RADIUS_MILES = 15
@@ -18,7 +18,6 @@ MAX_LOCATIONS = 10
 PRODUCTS_PER_SEARCH = 30
 CONCURRENT_REQUESTS = 8
 TOKEN_SAFETY_SECONDS = 60
-MAX_PACKAGE_GRAMS = 10_000
 ABSENT_LEVELS = {"Free from", "Not intentionally nor inherently included"}
 TRACE_LEVELS = {"May contain"}
 
@@ -119,17 +118,6 @@ def to_priced_products(
             )
         )
     return priced
-
-
-def usable_grams(size: str, ingredient: Ingredient) -> int | None:
-    by_weight = package_grams(size, grams_per_ml=ingredient.grams_per_ml)
-    if by_weight is None:
-        usable = package_grams(size, grams_each=ingredient.grams_each)
-    elif by_weight < ingredient.min_package_grams:
-        return None
-    else:
-        usable = by_weight * ingredient.usable_percent // 100
-    return usable if usable and usable <= MAX_PACKAGE_GRAMS else None
 
 
 class KrogerAdapter:

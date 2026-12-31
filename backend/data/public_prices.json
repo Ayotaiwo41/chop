@@ -1,0 +1,527 @@
+{
+  "parboiled-rice": {
+    "package": "2 lb",
+    "price_cents": 223,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": "white long grain rice"
+  },
+  "white-rice": {
+    "package": "2 lb",
+    "price_cents": 223,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "brown-rice": {
+    "package": "2 lb",
+    "price_cents": 718,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "rolled-oats": {
+    "package": "42 oz",
+    "price_cents": 612,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "quinoa": {
+    "package": "16 oz",
+    "price_cents": 773,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "spaghetti": {
+    "package": "16 oz",
+    "price_cents": 140,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "whole-wheat-pasta": {
+    "package": "16 oz",
+    "price_cents": 173,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "whole-wheat-tortilla": {
+    "package": "16 oz",
+    "price_cents": 433,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "corn-tortilla": {
+    "package": "25 oz",
+    "price_cents": 185,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "burger-bun": {
+    "package": "12 oz",
+    "price_cents": 204,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "naan": {
+    "package": "8.8 oz",
+    "price_cents": 393,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "whole-wheat-pita": {
+    "package": "12 oz",
+    "price_cents": 402,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "breadcrumbs": {
+    "package": "15 oz",
+    "price_cents": 403,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "croutons and seasoned crumbs"
+  },
+  "yeast": {
+    "package": "3 pk / 0.25 oz",
+    "price_cents": 105,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "chicken-breast": {
+    "package": "1 lb",
+    "price_cents": 403,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "chicken-thigh": {
+    "package": "1 lb",
+    "price_cents": 412,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "chicken-gizzard": {
+    "package": "1 lb",
+    "price_cents": 201,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "ground-chicken": {
+    "package": "1 lb",
+    "price_cents": 653,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "ground turkey"
+  },
+  "ground-turkey": {
+    "package": "1 lb",
+    "price_cents": 628,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "ground-beef": {
+    "package": "1 lb",
+    "price_cents": 709,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "stewing-beef": {
+    "package": "1 lb",
+    "price_cents": 661,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "beef-strips": {
+    "package": "1 lb",
+    "price_cents": 1304,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": "beef steaks of any cut"
+  },
+  "salmon": {
+    "package": "1 lb",
+    "price_cents": 1207,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "canned-salmon": {
+    "package": "14.75 oz",
+    "price_cents": 655,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "canned-tuna": {
+    "package": "5 oz",
+    "price_cents": 179,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "shrimp": {
+    "package": "1 lb",
+    "price_cents": 1694,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "eggs": {
+    "package": "12 ct",
+    "price_cents": 231,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "milk": {
+    "package": "1 gal",
+    "price_cents": 419,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": "whole milk"
+  },
+  "greek-yogurt": {
+    "package": "32 oz",
+    "price_cents": 744,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "cheddar": {
+    "package": "8 oz",
+    "price_cents": 290,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "mozzarella": {
+    "package": "8 oz",
+    "price_cents": 326,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "butter": {
+    "package": "16 oz",
+    "price_cents": 373,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "tofu": {
+    "package": "14 oz",
+    "price_cents": 321,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "lentils": {
+    "package": "16 oz",
+    "price_cents": 162,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": "dried beans of any type"
+  },
+  "split-peas": {
+    "package": "16 oz",
+    "price_cents": 162,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": "dried beans of any type"
+  },
+  "black-eyed-peas": {
+    "package": "16 oz",
+    "price_cents": 162,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": "dried beans of any type"
+  },
+  "black-beans": {
+    "package": "15 oz",
+    "price_cents": 109,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "kidney-beans": {
+    "package": "15 oz",
+    "price_cents": 91,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "chickpeas": {
+    "package": "15 oz",
+    "price_cents": 111,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "white-beans": {
+    "package": "15 oz",
+    "price_cents": 91,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "canned kidney beans"
+  },
+  "onion": {
+    "package": "3 lb",
+    "price_cents": 432,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "red-pepper": {
+    "package": "1 ct",
+    "price_cents": 95,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "green-pepper": {
+    "package": "1 ct",
+    "price_cents": 62,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "scotch-bonnet": {
+    "package": "4 oz",
+    "price_cents": 63,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "hot chili peppers"
+  },
+  "habanero": {
+    "package": "4 oz",
+    "price_cents": 63,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "hot chili peppers"
+  },
+  "tomato": {
+    "package": "1 lb",
+    "price_cents": 254,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "canned-tomatoes": {
+    "package": "14.5 oz",
+    "price_cents": 132,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "tomato-paste": {
+    "package": "6 oz",
+    "price_cents": 70,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "tomato pasta sauce"
+  },
+  "garlic": {
+    "package": "3 ct",
+    "price_cents": 118,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "ginger": {
+    "package": "4 oz",
+    "price_cents": 138,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "garlic"
+  },
+  "carrot": {
+    "package": "2 lb",
+    "price_cents": 330,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "potato": {
+    "package": "5 lb",
+    "price_cents": 479,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "sweet-potato": {
+    "package": "3 lb",
+    "price_cents": 523,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "spinach": {
+    "package": "10 oz",
+    "price_cents": 307,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "broccoli": {
+    "package": "1 lb",
+    "price_cents": 264,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "cabbage": {
+    "package": "2 lb",
+    "price_cents": 174,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "romaine": {
+    "package": "1 lb",
+    "price_cents": 375,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "cucumber": {
+    "package": "1 ct",
+    "price_cents": 134,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "mushrooms": {
+    "package": "8 oz",
+    "price_cents": 258,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "green-beans": {
+    "package": "1 lb",
+    "price_cents": 337,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "peas-carrots": {
+    "package": "12 oz",
+    "price_cents": 187,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "corn": {
+    "package": "12 oz",
+    "price_cents": 240,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "plantain": {
+    "package": "1 ct",
+    "price_cents": 51,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "avocado": {
+    "package": "1 ct",
+    "price_cents": 142,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "banana": {
+    "package": "2 lb",
+    "price_cents": 129,
+    "source": "US Bureau of Labor Statistics average price",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "blueberries": {
+    "package": "16 oz",
+    "price_cents": 478,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "lime-juice": {
+    "package": "15 fl oz",
+    "price_cents": 376,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "coconut-milk": {
+    "package": "13.5 fl oz",
+    "price_cents": 287,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": "canned coconut cream"
+  },
+  "soy-sauce": {
+    "package": "15 fl oz",
+    "price_cents": 381,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "salsa": {
+    "package": "16 oz",
+    "price_cents": 338,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "bbq-sauce": {
+    "package": "18 oz",
+    "price_cents": 237,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "marinara": {
+    "package": "24 oz",
+    "price_cents": 280,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "peanut-butter": {
+    "package": "16 oz",
+    "price_cents": 316,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "honey": {
+    "package": "12 oz",
+    "price_cents": 475,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  },
+  "chia-seeds": {
+    "package": "12 oz",
+    "price_cents": 576,
+    "source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation",
+    "period": "November 2026",
+    "stand_in": null
+  }
+}

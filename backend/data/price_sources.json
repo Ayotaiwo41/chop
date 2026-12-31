@@ -1,0 +1,343 @@
+{
+  "parboiled-rice": {
+    "bls_series": "APU0000701312",
+    "units": 2,
+    "package": "2 lb",
+    "stand_in": "white long grain rice"
+  },
+  "white-rice": {
+    "bls_series": "APU0000701312",
+    "units": 2,
+    "package": "2 lb"
+  },
+  "brown-rice": {
+    "usda_food_code": 56205012,
+    "package": "2 lb",
+    "cooked_fdc_id": 169704
+  },
+  "rolled-oats": {
+    "usda_food_code": 56203056,
+    "package": "42 oz",
+    "cooked_fdc_id": 173905
+  },
+  "quinoa": {
+    "usda_food_code": 56204005,
+    "package": "16 oz",
+    "cooked_fdc_id": 168917
+  },
+  "spaghetti": {
+    "bls_series": "APU0000701322",
+    "units": 1,
+    "package": "16 oz"
+  },
+  "whole-wheat-pasta": {
+    "usda_food_code": 56132990,
+    "package": "16 oz",
+    "cooked_fdc_id": 168910
+  },
+  "whole-wheat-tortilla": {
+    "usda_food_code": 52215260,
+    "package": "16 oz"
+  },
+  "corn-tortilla": {
+    "usda_food_code": 52215100,
+    "package": "25 oz"
+  },
+  "burger-bun": {
+    "usda_food_code": 51154100,
+    "package": "12 oz"
+  },
+  "naan": {
+    "usda_food_code": 51108100,
+    "package": "8.8 oz"
+  },
+  "whole-wheat-pita": {
+    "usda_food_code": 51301600,
+    "package": "12 oz"
+  },
+  "breadcrumbs": {
+    "usda_food_code": 51185000,
+    "package": "15 oz",
+    "stand_in": "croutons and seasoned crumbs"
+  },
+  "yeast": {
+    "usda_food_code": 75236000,
+    "package": "3 pk / 0.25 oz"
+  },
+  "chicken-breast": {
+    "bls_series": "APU0000FF1101",
+    "units": 1,
+    "package": "1 lb"
+  },
+  "chicken-thigh": {
+    "usda_food_code": 24152231,
+    "package": "1 lb",
+    "cooked_fdc_id": 172388
+  },
+  "chicken-gizzard": {
+    "usda_food_code": 25170420,
+    "package": "1 lb",
+    "cooked_fdc_id": 171457
+  },
+  "ground-chicken": {
+    "usda_food_code": 24207000,
+    "package": "1 lb",
+    "cooked_fdc_id": 171117,
+    "stand_in": "ground turkey"
+  },
+  "ground-turkey": {
+    "usda_food_code": 24207000,
+    "package": "1 lb",
+    "cooked_fdc_id": 171506
+  },
+  "ground-beef": {
+    "bls_series": "APU0000FC1101",
+    "units": 1,
+    "package": "1 lb"
+  },
+  "stewing-beef": {
+    "usda_food_code": 21410120,
+    "package": "1 lb",
+    "cooked_fdc_id": 171203
+  },
+  "beef-strips": {
+    "bls_series": "APU0000FC3101",
+    "units": 1,
+    "package": "1 lb",
+    "stand_in": "beef steaks of any cut"
+  },
+  "salmon": {
+    "usda_food_code": 26137100,
+    "package": "1 lb"
+  },
+  "canned-salmon": {
+    "usda_food_code": 26137180,
+    "package": "14.75 oz"
+  },
+  "canned-tuna": {
+    "usda_food_code": 26155110,
+    "package": "5 oz"
+  },
+  "shrimp": {
+    "usda_food_code": 26319130,
+    "package": "1 lb",
+    "cooked_fdc_id": 175180
+  },
+  "eggs": {
+    "bls_series": "APU0000708111",
+    "units": 1,
+    "package": "12 ct"
+  },
+  "milk": {
+    "bls_series": "APU0000709112",
+    "units": 1,
+    "package": "1 gal",
+    "stand_in": "whole milk"
+  },
+  "greek-yogurt": {
+    "usda_food_code": 11411420,
+    "package": "32 oz"
+  },
+  "cheddar": {
+    "bls_series": "APU0000710212",
+    "units": 0.5,
+    "package": "8 oz"
+  },
+  "mozzarella": {
+    "usda_food_code": 14107030,
+    "package": "8 oz"
+  },
+  "butter": {
+    "bls_series": "APU0000FS1101",
+    "units": 1,
+    "package": "16 oz"
+  },
+  "tofu": {
+    "usda_food_code": 41420010,
+    "package": "14 oz"
+  },
+  "lentils": {
+    "bls_series": "APU0000714233",
+    "units": 1,
+    "package": "16 oz",
+    "stand_in": "dried beans of any type"
+  },
+  "split-peas": {
+    "bls_series": "APU0000714233",
+    "units": 1,
+    "package": "16 oz",
+    "stand_in": "dried beans of any type"
+  },
+  "black-eyed-peas": {
+    "bls_series": "APU0000714233",
+    "units": 1,
+    "package": "16 oz",
+    "stand_in": "dried beans of any type"
+  },
+  "black-beans": {
+    "usda_food_code": 41102080,
+    "package": "15 oz"
+  },
+  "kidney-beans": {
+    "usda_food_code": 41106080,
+    "package": "15 oz"
+  },
+  "chickpeas": {
+    "usda_food_code": 41302080,
+    "package": "15 oz"
+  },
+  "white-beans": {
+    "usda_food_code": 41106080,
+    "package": "15 oz",
+    "stand_in": "canned kidney beans"
+  },
+  "onion": {
+    "usda_food_code": 75117020,
+    "package": "3 lb"
+  },
+  "red-pepper": {
+    "usda_food_code": 75122200,
+    "package": "1 ct"
+  },
+  "green-pepper": {
+    "usda_food_code": 75122100,
+    "package": "1 ct"
+  },
+  "scotch-bonnet": {
+    "usda_food_code": 75121000,
+    "package": "4 oz",
+    "stand_in": "hot chili peppers"
+  },
+  "habanero": {
+    "usda_food_code": 75121000,
+    "package": "4 oz",
+    "stand_in": "hot chili peppers"
+  },
+  "tomato": {
+    "bls_series": "APU0000712311",
+    "units": 1,
+    "package": "1 lb"
+  },
+  "canned-tomatoes": {
+    "usda_food_code": 74201003,
+    "package": "14.5 oz"
+  },
+  "tomato-paste": {
+    "usda_food_code": 74404010,
+    "package": "6 oz",
+    "stand_in": "tomato pasta sauce"
+  },
+  "garlic": {
+    "usda_food_code": 75111500,
+    "package": "3 ct"
+  },
+  "ginger": {
+    "usda_food_code": 75111500,
+    "package": "4 oz",
+    "stand_in": "garlic"
+  },
+  "carrot": {
+    "usda_food_code": 73101010,
+    "package": "2 lb"
+  },
+  "potato": {
+    "bls_series": "APU0000712112",
+    "units": 5,
+    "package": "5 lb"
+  },
+  "sweet-potato": {
+    "usda_food_code": 73402010,
+    "package": "3 lb"
+  },
+  "spinach": {
+    "usda_food_code": 72125100,
+    "package": "10 oz"
+  },
+  "broccoli": {
+    "usda_food_code": 72201100,
+    "package": "1 lb"
+  },
+  "cabbage": {
+    "usda_food_code": 75103000,
+    "package": "2 lb"
+  },
+  "romaine": {
+    "bls_series": "APU0000FL2101",
+    "units": 1,
+    "package": "1 lb"
+  },
+  "cucumber": {
+    "usda_food_code": 75111000,
+    "package": "1 ct"
+  },
+  "mushrooms": {
+    "usda_food_code": 75115000,
+    "package": "8 oz"
+  },
+  "green-beans": {
+    "usda_food_code": 75101800,
+    "package": "1 lb"
+  },
+  "peas-carrots": {
+    "usda_food_code": 73111212,
+    "package": "12 oz"
+  },
+  "corn": {
+    "usda_food_code": 75216112,
+    "package": "12 oz"
+  },
+  "plantain": {
+    "usda_food_code": 71905000,
+    "package": "1 ct"
+  },
+  "avocado": {
+    "usda_food_code": 63105010,
+    "package": "1 ct"
+  },
+  "banana": {
+    "bls_series": "APU0000711211",
+    "units": 2,
+    "package": "2 lb"
+  },
+  "blueberries": {
+    "usda_food_code": 63203600,
+    "package": "16 oz"
+  },
+  "lime-juice": {
+    "usda_food_code": 61207200,
+    "package": "15 fl oz"
+  },
+  "coconut-milk": {
+    "usda_food_code": 42402010,
+    "package": "13.5 fl oz",
+    "stand_in": "canned coconut cream"
+  },
+  "soy-sauce": {
+    "usda_food_code": 41420300,
+    "package": "15 fl oz"
+  },
+  "salsa": {
+    "usda_food_code": 74402100,
+    "package": "16 oz"
+  },
+  "bbq-sauce": {
+    "usda_food_code": 74406010,
+    "package": "18 oz"
+  },
+  "marinara": {
+    "usda_food_code": 74404010,
+    "package": "24 oz"
+  },
+  "peanut-butter": {
+    "usda_food_code": 42202000,
+    "package": "16 oz"
+  },
+  "honey": {
+    "usda_food_code": 91302010,
+    "package": "12 oz"
+  },
+  "chia-seeds": {
+    "usda_food_code": 43108010,
+    "package": "12 oz"
+  }
+}

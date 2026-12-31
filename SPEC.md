@@ -100,13 +100,17 @@ class StoreAdapter(Protocol):
 - Fetch only what candidate recipes need. At about 70 calls a plan, the daily limit covers about 140 plans.
 - Show product names and prices exactly as Kroger returns them.
 - Use the promo price when there is one, and show the regular price too.
-- Package size arrives as text ("16 oz", "1 gal", "6 ct"). Parsing it into grams is the riskiest small task here. Write tests first. For items sold by count, use USDA portion weights. Skip products that can't be parsed. Each ingredient has a usable share, so peels and the liquid in cans don't count as food.
+- Package size arrives as text ("16 oz", "1 gal", "6 ct"). Parsing it into grams is the riskiest small task here. Write tests first. For items sold by count, use USDA portion weights. Skip products that can't be parsed. Each ingredient has a usable share, so peels and the liquid in cans don't count as food. Produce shares use the lower of our estimate and the [FAO refuse table](https://www.fao.org/4/x5557e/x5557e0k.htm). Still unverified: canned foods, garlic, ginger, potato, sweet potato, mushrooms, cucumber, and the weights of items sold by count.
 - Term search is fuzzy. Each ingredient gets a search term plus words that must and must not appear, so "rice" doesn't return rice cereal. It also gets a list of aisles, so "cucumber" doesn't return cucumber-scented wipes.
 - Skip a product when Kroger says it contains an allergen the ingredient isn't tagged with. Keep "may contain" warnings and missing allergen data with the product.
 
 **EstimatedAdapter (Aldi, Lidl, Publix)**
 - Prices come from public US government averages, never from Kroger, and are always labeled "estimated".
 - Never show them beside Kroger prices, and never suggest that one store is cheaper than another.
+- Use the latest [BLS average price](https://www.bls.gov/cpi/factsheets/average-prices.htm) where one exists. Otherwise use [USDA Purchase to Plate](https://www.ers.usda.gov/data-products/purchase-to-plate) 2017-18 prices, adjusted by the grocery price index. USDA prices are for cooked food, so protein before and after cooking converts them to raw weight.
+- These are national averages, so all three stores show the same prices. Package sizes are typical ones we chose.
+- Some ingredients have no public price and borrow a similar food's. `price_sources.json` marks each as a stand-in.
+- Refresh with `uv run python -m scripts.fetch_public_prices <USDA price CSV>`.
 - Keep the source and date with every price.
 
 **Missing items.** If a store has no priced product for a required ingredient, try its listed substitute (habanero for Scotch bonnet), then drop the recipe for that store and log it. Check plantain, gizzards, parboiled rice and Scotch bonnet early, because the Nigerian recipes depend on them.

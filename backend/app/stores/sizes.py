@@ -1,6 +1,10 @@
 import re
 from fractions import Fraction
 
+from app.models.library import Ingredient
+
+MAX_PACKAGE_GRAMS = 10_000
+
 GRAMS_PER_UNIT = {
     "oz": Fraction("28.349523125"),
     "lb": Fraction("453.59237"),
@@ -85,3 +89,14 @@ def package_grams(
     else:
         return None
     return int(packs * grams) or None
+
+
+def usable_grams(size: str, ingredient: Ingredient) -> int | None:
+    by_weight = package_grams(size, grams_per_ml=ingredient.grams_per_ml)
+    if by_weight is None:
+        usable = package_grams(size, grams_each=ingredient.grams_each)
+    elif by_weight < ingredient.min_package_grams:
+        return None
+    else:
+        usable = by_weight * ingredient.usable_percent // 100
+    return usable if usable and usable <= MAX_PACKAGE_GRAMS else None

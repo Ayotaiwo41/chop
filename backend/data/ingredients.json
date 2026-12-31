@@ -1710,7 +1710,7 @@
       "jam"
     ],
     "substitute": "habanero",
-    "usable_percent": 85,
+    "usable_percent": 82,
     "grams_each": null,
     "grams_per_ml": null,
     "aisles": [
@@ -1750,7 +1750,7 @@
       "dried"
     ],
     "substitute": null,
-    "usable_percent": 85,
+    "usable_percent": 82,
     "grams_each": null,
     "grams_per_ml": null,
     "aisles": [
@@ -2112,7 +2112,7 @@
       "arugula"
     ],
     "substitute": null,
-    "usable_percent": 90,
+    "usable_percent": 81,
     "grams_each": 245,
     "grams_per_ml": null,
     "aisles": [
@@ -2152,7 +2152,7 @@
       "carrots"
     ],
     "substitute": null,
-    "usable_percent": 75,
+    "usable_percent": 58,
     "grams_each": 300,
     "grams_per_ml": null,
     "aisles": [
@@ -2187,7 +2187,7 @@
       "kimchi"
     ],
     "substitute": null,
-    "usable_percent": 80,
+    "usable_percent": 69,
     "grams_each": null,
     "grams_per_ml": null,
     "aisles": [
@@ -2221,7 +2221,7 @@
       "salad"
     ],
     "substitute": null,
-    "usable_percent": 94,
+    "usable_percent": 69,
     "grams_each": null,
     "grams_per_ml": null,
     "aisles": [
@@ -2489,7 +2489,7 @@
       "toast"
     ],
     "substitute": null,
-    "usable_percent": 74,
+    "usable_percent": 68,
     "grams_each": 135,
     "grams_per_ml": null,
     "aisles": [
