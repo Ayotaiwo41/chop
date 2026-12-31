@@ -1920,7 +1920,7 @@
     ],
     "is_pantry": false,
     "safe_temp_f": null,
-    "usda_name": "Nuts, coconut milk, canned, liquid (expressed from grated meat and water)",
+    "usda_name": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
     "search_term": "canned coconut milk",
     "must_include": [
       "coconut",
@@ -2291,7 +2291,7 @@
     ],
     "is_pantry": true,
     "safe_temp_f": null,
-    "usda_name": "Soup, vegetable broth or bouillon, dry",
+    "usda_name": "Soup, chicken broth cubes, dry",
     "search_term": "vegetable bouillon cubes",
     "must_include": [
       "bouillon"
