@@ -1,9 +1,9 @@
 # Chop
 
-Grocery budgeting web app. `SPEC.md` is the source of truth for what to build and in what order. `SETUP.md` covers accounts and tools. If `LEARNING.md` exists, read it and follow it: it says how to explain and quiz.
+Grocery budgeting web app. `SPEC.md` is the source of truth for what to build and in what order. `SETUP.md` covers accounts and tools. If `LEARNING.md` exists, read it and follow it: it says how to explain and summarize.
 
 ## How to work
-- One block from SPEC section 10 at a time. Don't start the next until this one's "done when" is true and the quiz is finished.
+- One block from SPEC section 10 at a time. Don't start the next until this one's "done when" is true and Ayo has the block summary.
 - Before each block, say in a few sentences what we're building and why.
 - For a real design or algorithm choice, show 2 to 3 options: your default first, then say which is most optimal and why.
 - If the spec turns out to be wrong, say so and propose a change. Update `SPEC.md` when a decision changes.

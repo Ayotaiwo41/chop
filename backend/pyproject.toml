@@ -5,17 +5,23 @@ description = "Chop API: prices, nutrition and the meal optimizer"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi[standard]>=0.170.9",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.11",
 ]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
 
+[tool.ruff]
+line-length = 100
+
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "ANN"]
 
 [dependency-groups]
 dev = [
+    "pixeltable-pgserver>=0.7.2",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]

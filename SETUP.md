@@ -45,4 +45,4 @@ NEXT_PUBLIC_API_URL=http://localhost:8000
 
 ## First message to Claude Code
 
-> Read CLAUDE.md, SPEC.md, SETUP.md and LEARNING.md. Check which tools from SETUP.md I already have and help me install the rest. Then start block 0. Explain as you go, and don't start block 1 until I've finished the quiz.
+> Read CLAUDE.md, SPEC.md, SETUP.md and LEARNING.md. Check which tools from SETUP.md I already have and help me install the rest. Then start block 0. Explain as you go, and summarize what I should know before starting block 1.

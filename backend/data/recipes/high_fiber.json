@@ -1,0 +1,519 @@
+[
+  {
+    "id": 9,
+    "slug": "high-fiber-chicken-wrap",
+    "name": "High fiber chicken wrap",
+    "group": "high_fiber",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 25,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "whole-wheat-tortilla",
+        "grams": 70
+      },
+      {
+        "slug": "chicken-breast",
+        "grams": 120
+      },
+      {
+        "slug": "black-beans",
+        "grams": 80
+      },
+      {
+        "slug": "avocado",
+        "grams": 50
+      },
+      {
+        "slug": "romaine",
+        "grams": 40
+      },
+      {
+        "slug": "tomato",
+        "grams": 40
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 30
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 5
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 4
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "paprika",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Rub the chicken with the cumin, paprika and salt. Cook in the oil for 5 to 7 minutes a side, until it reaches 165°F. Rest, then slice.",
+      "Drain, rinse and warm the black beans.",
+      "Mash the avocado with the lime juice and stir in the yogurt.",
+      "Spread the avocado mix on the tortilla. Add the beans, chicken, lettuce and tomato.",
+      "Fold in the sides, roll tightly and toast seam side down for 1 minute."
+    ],
+    "tip": "Toasting the seam seals the wrap, so it survives a backpack."
+  },
+  {
+    "id": 10,
+    "slug": "lentil-soup",
+    "name": "Smoky lentil soup",
+    "group": "high_fiber",
+    "cuisine": "Mediterranean",
+    "meal_type": "main",
+    "minutes": 45,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "lentils",
+        "grams": 80
+      },
+      {
+        "slug": "carrot",
+        "grams": 70
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "canned-tomatoes",
+        "grams": 100
+      },
+      {
+        "slug": "potato",
+        "grams": 80
+      },
+      {
+        "slug": "spinach",
+        "grams": 30
+      },
+      {
+        "slug": "garlic",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "paprika",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Soften the onion and carrot in the oil for 6 minutes. Add the garlic, cumin and paprika and stir for 1 minute.",
+      "Add the rinsed lentils, cubed potato, tomatoes, stock cube and plenty of water.",
+      "Simmer for 25 to 30 minutes, until the lentils are soft.",
+      "Stir in the spinach until it wilts, then season with salt."
+    ],
+    "tip": "Mash a ladleful against the side of the pot to thicken it."
+  },
+  {
+    "id": 11,
+    "slug": "black-bean-chili",
+    "name": "Black bean chili with rice",
+    "group": "high_fiber",
+    "cuisine": "Tex-Mex",
+    "meal_type": "main",
+    "minutes": 40,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "black-beans",
+        "grams": 150
+      },
+      {
+        "slug": "kidney-beans",
+        "grams": 80
+      },
+      {
+        "slug": "canned-tomatoes",
+        "grams": 130
+      },
+      {
+        "slug": "brown-rice",
+        "grams": 55
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 60
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "corn",
+        "grams": 40
+      },
+      {
+        "slug": "garlic",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "chili-powder",
+        "grams": 3
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Boil the rice until tender, about 35 minutes, then drain.",
+      "Meanwhile, soften the onion and red pepper in the oil for 6 minutes. Add the garlic, chili powder and cumin and stir for 1 minute.",
+      "Add the tomatoes, drained black beans, drained kidney beans, corn and a cup of water.",
+      "Simmer for 20 minutes, until thick. Season with salt and serve over the rice."
+    ],
+    "tip": "Toast the spices in the oil before the tomatoes go in. It wakes them up."
+  },
+  {
+    "id": 12,
+    "slug": "chickpea-spinach-stew",
+    "name": "Chickpea and spinach stew with pita",
+    "group": "high_fiber",
+    "cuisine": "Mediterranean",
+    "meal_type": "main",
+    "minutes": 30,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "chickpeas",
+        "grams": 170
+      },
+      {
+        "slug": "spinach",
+        "grams": 100
+      },
+      {
+        "slug": "canned-tomatoes",
+        "grams": 150
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "garlic",
+        "grams": 5
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 9
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "paprika",
+        "grams": 1
+      },
+      {
+        "slug": "whole-wheat-pita",
+        "grams": 60
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Soften the onion in the oil for 5 minutes. Add the garlic, cumin and paprika and stir for 1 minute.",
+      "Add the tomatoes and drained chickpeas. Simmer for 12 minutes.",
+      "Stir in the spinach a handful at a time until it wilts, then season with salt.",
+      "Warm the pita in a dry pan and serve it alongside."
+    ],
+    "tip": "Crush some of the chickpeas with your spoon for a thicker stew."
+  },
+  {
+    "id": 13,
+    "slug": "blueberry-chia-overnight-oats",
+    "name": "Blueberry chia overnight oats",
+    "group": "high_fiber",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "minutes": 10,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "rolled-oats",
+        "grams": 60
+      },
+      {
+        "slug": "chia-seeds",
+        "grams": 15
+      },
+      {
+        "slug": "milk",
+        "grams": 180
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 80
+      },
+      {
+        "slug": "blueberries",
+        "grams": 80
+      },
+      {
+        "slug": "honey",
+        "grams": 10
+      },
+      {
+        "slug": "cinnamon",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Stir the oats, chia seeds, milk, yogurt, honey and cinnamon together in a jar.",
+      "Cover and chill for at least 4 hours or overnight.",
+      "Microwave the blueberries for 45 seconds, until juicy, and spoon them on top."
+    ],
+    "tip": "Stir it again ten minutes after mixing so the chia doesn't clump at the bottom."
+  },
+  {
+    "id": 14,
+    "slug": "tuna-white-bean-pita",
+    "name": "Tuna and white bean pita",
+    "group": "high_fiber",
+    "cuisine": "Mediterranean",
+    "meal_type": "main",
+    "minutes": 10,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "canned-tuna",
+        "grams": 90
+      },
+      {
+        "slug": "white-beans",
+        "grams": 100
+      },
+      {
+        "slug": "whole-wheat-pita",
+        "grams": 64
+      },
+      {
+        "slug": "cucumber",
+        "grams": 60
+      },
+      {
+        "slug": "tomato",
+        "grams": 60
+      },
+      {
+        "slug": "romaine",
+        "grams": 30
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 8
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 6
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Drain the tuna. Drain and rinse the white beans.",
+      "Mash half the beans with the oil, lime juice and black pepper. Fold in the tuna and the rest of the beans.",
+      "Warm the pita in the microwave for 15 seconds and cut it in half.",
+      "Fill with the tuna mix, cucumber, tomato and lettuce."
+    ],
+    "tip": "Rinse the beans well. It takes away much of the canned salt."
+  },
+  {
+    "id": 15,
+    "slug": "sweet-potato-black-bean-tacos",
+    "name": "Sweet potato and black bean tacos",
+    "group": "high_fiber",
+    "cuisine": "Tex-Mex",
+    "meal_type": "main",
+    "minutes": 40,
+    "equipment": [
+      "oven",
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "sweet-potato",
+        "grams": 180
+      },
+      {
+        "slug": "black-beans",
+        "grams": 120
+      },
+      {
+        "slug": "corn-tortilla",
+        "grams": 75
+      },
+      {
+        "slug": "cabbage",
+        "grams": 50
+      },
+      {
+        "slug": "avocado",
+        "grams": 40
+      },
+      {
+        "slug": "salsa",
+        "grams": 40
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 8
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "chili-powder",
+        "grams": 1
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Cube the sweet potato and toss with the oil, chili powder, cumin and salt. Roast at 425°F for 25 to 30 minutes, until browned.",
+      "Shred the cabbage and toss it with the lime juice.",
+      "Warm the drained black beans in a small pan. Warm the tortillas in a dry pan.",
+      "Fill the tortillas with the beans, sweet potato, cabbage, avocado and salsa."
+    ],
+    "tip": "Give the sweet potato space on the tray. Crowded pieces steam and never brown."
+  },
+  {
+    "id": 16,
+    "slug": "split-pea-soup",
+    "name": "Split pea and carrot soup",
+    "group": "high_fiber",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 65,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "split-peas",
+        "grams": 90
+      },
+      {
+        "slug": "carrot",
+        "grams": 80
+      },
+      {
+        "slug": "potato",
+        "grams": 80
+      },
+      {
+        "slug": "onion",
+        "grams": 60
+      },
+      {
+        "slug": "garlic",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Soften the onion and carrot in the oil for 7 minutes. Add the garlic and thyme and stir for 1 minute.",
+      "Add the rinsed split peas, cubed potato, stock cube and plenty of water.",
+      "Simmer for 45 to 55 minutes, stirring now and then, until the peas break down.",
+      "Season with the salt and black pepper. Thin with water if needed."
+    ],
+    "tip": "It sets thick in the fridge. Loosen it with a splash of water when you reheat it."
+  }
+]

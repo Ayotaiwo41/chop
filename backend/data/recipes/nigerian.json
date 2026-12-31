@@ -1,0 +1,568 @@
+[
+  {
+    "id": 1,
+    "slug": "jollof-rice-chicken",
+    "name": "Jollof rice with chicken",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 70,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "parboiled-rice",
+        "grams": 80
+      },
+      {
+        "slug": "chicken-thigh",
+        "grams": 130
+      },
+      {
+        "slug": "tomato",
+        "grams": 80
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 60
+      },
+      {
+        "slug": "scotch-bonnet",
+        "grams": 3
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "tomato-paste",
+        "grams": 25
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 12
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      },
+      {
+        "slug": "ginger",
+        "grams": 3
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 1
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Season the chicken with half the curry powder, thyme and salt. Roast at 425°F for 25 to 30 minutes, until the thickest part reaches 165°F.",
+      "Blend the tomatoes, red pepper, Scotch bonnet, garlic, ginger and half the onion until smooth.",
+      "Slice the rest of the onion and fry it in the oil until soft. Add the tomato paste and fry for 5 minutes, until it darkens.",
+      "Pour in the blended pepper mix and fry for 12 to 15 minutes, until it thickens and the oil rises to the top.",
+      "Rinse the rice until the water runs clear. Stir it in with the crumbled stock cube, the rest of the seasoning and enough water to just cover it.",
+      "Cover tightly and cook on low for 30 minutes without stirring much. Rest for 5 minutes, fluff and serve with the chicken."
+    ],
+    "tip": "Let the bottom catch a little at the end. That smoky layer is the best part."
+  },
+  {
+    "id": 2,
+    "slug": "gizdodo",
+    "name": "Gizdodo",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 65,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "chicken-gizzard",
+        "grams": 150
+      },
+      {
+        "slug": "plantain",
+        "grams": 150
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 70
+      },
+      {
+        "slug": "green-pepper",
+        "grams": 30
+      },
+      {
+        "slug": "tomato",
+        "grams": 60
+      },
+      {
+        "slug": "scotch-bonnet",
+        "grams": 3
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 14
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 1
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Clean the gizzards well. Simmer with a little onion, the thyme, curry powder, stock cube and enough water to cover for 35 to 40 minutes, until tender and at least 165°F inside.",
+      "Cut the plantain into cubes, toss with a third of the oil and roast at 425°F for 20 to 25 minutes, turning once, until golden.",
+      "Drain the gizzards, cut them into bite-size pieces and brown them in a third of the oil.",
+      "Blend the tomatoes, red pepper, Scotch bonnet and half the remaining onion. Fry in the rest of the oil for about 12 minutes, until thick.",
+      "Add the gizzards, green pepper and last of the onion and cook for 3 minutes. Fold in the plantain and season with salt."
+    ],
+    "tip": "Use plantain that is yellow with a few black spots. Fully black ones go mushy in the sauce."
+  },
+  {
+    "id": 3,
+    "slug": "nigerian-meat-pie",
+    "name": "Nigerian meat pie",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 80,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "confident",
+    "servings": 6,
+    "ingredients": [
+      {
+        "slug": "flour",
+        "grams": 90
+      },
+      {
+        "slug": "butter",
+        "grams": 35
+      },
+      {
+        "slug": "ground-beef",
+        "grams": 60
+      },
+      {
+        "slug": "potato",
+        "grams": 40
+      },
+      {
+        "slug": "carrot",
+        "grams": 20
+      },
+      {
+        "slug": "onion",
+        "grams": 25
+      },
+      {
+        "slug": "eggs",
+        "grams": 12
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 3
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 1
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Rub the cold butter into the flour and salt until it looks like crumbs. Add just enough cold water to form a dough, then chill for 20 minutes.",
+      "Fry the onion in the oil. Add the beef and brown it until no pink is left and it reaches 160°F.",
+      "Add small cubes of potato and carrot, the curry powder, thyme, stock cube and a splash of water. Simmer until the potato is soft and the filling is moist but not wet. Let it cool.",
+      "Roll out the dough and cut large circles. Fill one half of each, fold over and seal the edge with a fork.",
+      "Brush with beaten egg and prick the tops. Bake at 375°F for 30 to 35 minutes, until deep golden."
+    ],
+    "tip": "Cool the filling completely first. Warm filling melts the butter and the crust turns greasy."
+  },
+  {
+    "id": 4,
+    "slug": "rice-and-beef-stew",
+    "name": "Rice and beef stew",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 90,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "parboiled-rice",
+        "grams": 80
+      },
+      {
+        "slug": "stewing-beef",
+        "grams": 130
+      },
+      {
+        "slug": "tomato",
+        "grams": 100
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 70
+      },
+      {
+        "slug": "scotch-bonnet",
+        "grams": 3
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "tomato-paste",
+        "grams": 15
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 14
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 1
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Simmer the beef with a little onion, the thyme, curry powder, stock cube and water to cover for 45 to 60 minutes, until tender and well above 145°F inside. Keep the broth.",
+      "Blend the tomatoes, red pepper, Scotch bonnet, garlic and half the remaining onion.",
+      "Fry the last of the onion in the oil, add the tomato paste and cook for 3 minutes. Add the blend and fry for 15 to 20 minutes, until the oil rises.",
+      "Add the beef and a ladle of broth. Simmer for 10 minutes and season with salt.",
+      "Meanwhile, rinse the rice and boil it until tender. Drain and serve with the stew."
+    ],
+    "tip": "The stew tastes better tomorrow, so make extra."
+  },
+  {
+    "id": 5,
+    "slug": "ewa-riro-plantain",
+    "name": "Ewa riro with plantain",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 90,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "black-eyed-peas",
+        "grams": 85
+      },
+      {
+        "slug": "plantain",
+        "grams": 120
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 70
+      },
+      {
+        "slug": "tomato",
+        "grams": 50
+      },
+      {
+        "slug": "scotch-bonnet",
+        "grams": 3
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 14
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Rinse the black-eyed peas and boil in plenty of water for 50 to 70 minutes, until very soft.",
+      "Slice the plantain, brush with a little of the oil and roast at 425°F for 20 to 25 minutes, turning once.",
+      "Blend the red pepper, tomatoes, Scotch bonnet and half the onion.",
+      "Fry the rest of the onion in the remaining oil, add the blend and cook for 15 minutes, until thick.",
+      "Stir in the drained peas, stock cube and salt. Mash a few against the pot and simmer for 10 minutes. Serve with the plantain."
+    ],
+    "tip": "Add the salt at the end. The beans soften faster without it."
+  },
+  {
+    "id": 6,
+    "slug": "plantain-egg-sauce",
+    "name": "Plantain and egg sauce",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "breakfast",
+    "minutes": 35,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "plantain",
+        "grams": 180
+      },
+      {
+        "slug": "eggs",
+        "grams": 120
+      },
+      {
+        "slug": "tomato",
+        "grams": 90
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 40
+      },
+      {
+        "slug": "scotch-bonnet",
+        "grams": 2
+      },
+      {
+        "slug": "onion",
+        "grams": 40
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 12
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Slice the plantain, brush with a third of the oil and roast at 425°F for 20 to 25 minutes, turning once, until golden.",
+      "Fry the onion in the rest of the oil until soft. Add chopped tomatoes, red pepper and Scotch bonnet and cook for 8 minutes.",
+      "Season with the curry powder, stock cube and salt.",
+      "Beat the eggs and pour them in. Leave for 30 seconds, then fold gently until fully set and 160°F.",
+      "Serve the egg sauce over or beside the plantain."
+    ],
+    "tip": "Leave the eggs alone for that first half minute so you get big soft pieces."
+  },
+  {
+    "id": 7,
+    "slug": "efo-riro-chicken-rice",
+    "name": "Efo riro with chicken and rice",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 50,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "spinach",
+        "grams": 150
+      },
+      {
+        "slug": "chicken-thigh",
+        "grams": 130
+      },
+      {
+        "slug": "parboiled-rice",
+        "grams": 70
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 80
+      },
+      {
+        "slug": "scotch-bonnet",
+        "grams": 3
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 14
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Boil the rice until tender, then drain and keep warm.",
+      "Wilt the spinach in boiling water for 1 minute. Drain, squeeze out as much water as you can and chop.",
+      "Blend the red pepper, Scotch bonnet and half the onion so it is still a little coarse.",
+      "Brown the chicken pieces in the oil with the rest of the onion. Add the blend and stock cube and fry for 12 to 15 minutes, until the chicken reaches 165°F and the oil rises.",
+      "Fold in the spinach and salt, cook for 3 minutes and serve with the rice."
+    ],
+    "tip": "Squeeze the spinach harder than you think you need to, or the stew turns watery."
+  },
+  {
+    "id": 8,
+    "slug": "nigerian-fried-rice",
+    "name": "Nigerian fried rice",
+    "group": "nigerian",
+    "cuisine": "Nigerian",
+    "meal_type": "main",
+    "minutes": 50,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "parboiled-rice",
+        "grams": 80
+      },
+      {
+        "slug": "chicken-breast",
+        "grams": 110
+      },
+      {
+        "slug": "peas-carrots",
+        "grams": 70
+      },
+      {
+        "slug": "green-beans",
+        "grams": 40
+      },
+      {
+        "slug": "green-pepper",
+        "grams": 30
+      },
+      {
+        "slug": "onion",
+        "grams": 40
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 12
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 2
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "stock-cube",
+        "grams": 2
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Simmer the chicken with the thyme, half the stock cube and water to cover for 12 to 15 minutes, until it reaches 165°F. Dice it and keep the broth.",
+      "Rinse the rice and cook it in the broth, topped up with water, until just tender but still firm. Drain and spread out to cool.",
+      "Fry the onion and garlic in the oil. Add the green beans, peas and carrots and green pepper and cook for 4 minutes.",
+      "Add the curry powder, black pepper, salt and the rest of the stock cube.",
+      "Add the rice and chicken in batches and stir-fry on high heat until hot all the way through."
+    ],
+    "tip": "Keep the rice a little underdone. It finishes in the pan and stays separate."
+  }
+]

@@ -1,0 +1,259 @@
+[
+  {
+    "id": 31,
+    "slug": "chicken-burrito-bowl",
+    "name": "Chicken burrito bowl",
+    "group": "bowls",
+    "cuisine": "Tex-Mex",
+    "meal_type": "main",
+    "minutes": 40,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "chicken-breast",
+        "grams": 150
+      },
+      {
+        "slug": "brown-rice",
+        "grams": 60
+      },
+      {
+        "slug": "black-beans",
+        "grams": 90
+      },
+      {
+        "slug": "corn",
+        "grams": 50
+      },
+      {
+        "slug": "salsa",
+        "grams": 50
+      },
+      {
+        "slug": "romaine",
+        "grams": 40
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 30
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 6
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 5
+      },
+      {
+        "slug": "chili-powder",
+        "grams": 1
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Boil the rice until tender, about 35 minutes. Drain and stir in the lime juice.",
+      "Rub the chicken with the chili powder, cumin and salt. Cook in the oil for 5 to 7 minutes a side, until it reaches 165°F. Rest, then slice.",
+      "Warm the drained black beans and corn in the same pan.",
+      "Build the bowls with the rice, beans, corn, chicken, lettuce, salsa and yogurt."
+    ],
+    "tip": "Pack the lettuce and yogurt separately if this is tomorrow's lunch."
+  },
+  {
+    "id": 32,
+    "slug": "salmon-rice-bowl",
+    "name": "Salmon and cucumber rice bowl",
+    "group": "bowls",
+    "cuisine": "Japanese-inspired",
+    "meal_type": "main",
+    "minutes": 30,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "salmon",
+        "grams": 140
+      },
+      {
+        "slug": "white-rice",
+        "grams": 70
+      },
+      {
+        "slug": "cucumber",
+        "grams": 80
+      },
+      {
+        "slug": "carrot",
+        "grams": 40
+      },
+      {
+        "slug": "avocado",
+        "grams": 35
+      },
+      {
+        "slug": "soy-sauce",
+        "grams": 12
+      },
+      {
+        "slug": "honey",
+        "grams": 5
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 6
+      },
+      {
+        "slug": "ginger",
+        "grams": 3
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 3
+      }
+    ],
+    "steps": [
+      "Cook the rice until tender and keep it covered.",
+      "Mix the soy sauce, honey, lime juice and grated ginger. Brush a third of it on the salmon.",
+      "Bake the salmon on an oiled tray at 400°F for 11 to 14 minutes, until it flakes and reaches 145°F.",
+      "Slice the cucumber and avocado and grate the carrot.",
+      "Flake the salmon over the rice, add the vegetables and spoon over the rest of the sauce."
+    ],
+    "tip": "Set the sauce for the bowl aside before you brush the raw fish."
+  },
+  {
+    "id": 33,
+    "slug": "tofu-quinoa-bowl",
+    "name": "Crispy tofu quinoa bowl",
+    "group": "bowls",
+    "cuisine": "Asian-inspired",
+    "meal_type": "main",
+    "minutes": 40,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "tofu",
+        "grams": 200
+      },
+      {
+        "slug": "quinoa",
+        "grams": 60
+      },
+      {
+        "slug": "broccoli",
+        "grams": 120
+      },
+      {
+        "slug": "carrot",
+        "grams": 50
+      },
+      {
+        "slug": "soy-sauce",
+        "grams": 15
+      },
+      {
+        "slug": "peanut-butter",
+        "grams": 16
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 8
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 6
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Press the tofu dry, cube it and toss with half the oil. Roast for 25 minutes, turning once.",
+      "Toss the broccoli with the rest of the oil and add it to the tray for the last 15 minutes.",
+      "Rinse the quinoa and simmer it in twice its volume of water for 15 minutes. Rest, then fluff.",
+      "Whisk the peanut butter, soy sauce, lime juice, grated garlic and a splash of hot water.",
+      "Serve the tofu, broccoli and grated carrot over the quinoa with the sauce."
+    ],
+    "tip": "Press the tofu for ten minutes under something heavy. Dry tofu is crispy tofu."
+  },
+  {
+    "id": 34,
+    "slug": "beef-broccoli-rice-bowl",
+    "name": "Beef and broccoli rice bowl",
+    "group": "bowls",
+    "cuisine": "Chinese-inspired",
+    "meal_type": "main",
+    "minutes": 30,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "beef-strips",
+        "grams": 150
+      },
+      {
+        "slug": "broccoli",
+        "grams": 150
+      },
+      {
+        "slug": "white-rice",
+        "grams": 70
+      },
+      {
+        "slug": "soy-sauce",
+        "grams": 18
+      },
+      {
+        "slug": "honey",
+        "grams": 5
+      },
+      {
+        "slug": "garlic",
+        "grams": 5
+      },
+      {
+        "slug": "ginger",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Cook the rice until tender and keep it covered.",
+      "Slice the beef thinly across the grain. Toss with a third of the soy sauce and the black pepper.",
+      "Sear the beef in half the oil over high heat for 3 to 4 minutes, until browned and at least 145°F. Take it out.",
+      "Add the rest of the oil, the broccoli and a splash of water. Cover for 3 minutes.",
+      "Add the garlic, ginger, honey and the rest of the soy sauce. Return the beef, toss for 1 minute and serve over the rice."
+    ],
+    "tip": "Put the beef in the freezer for 15 minutes first. It slices much thinner."
+  }
+]
