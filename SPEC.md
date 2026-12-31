@@ -14,7 +14,6 @@ Built for students, gym-goers, young professionals and families. Written Decembe
 | Optimizer plus greedy baseline and benchmark | | |
 | Recipe library plus Gemini for gaps | | |
 | Shopping list, macros, cooking steps, copy list | | |
-| Cheaper-store tip | | |
 | Light and dark mode, About page | | |
 | pytest, Playwright, GitHub Actions, Docker, live link | | |
 
@@ -28,7 +27,7 @@ Until accounts exist, the latest plan is kept in the browser so a refresh doesn'
 4. **Foods.** Ingredient tiles with category tabs, cuisines, diets, allergies and a free-text box.
 5. **Kitchen.** Maximum cooking time, equipment (microwave, stovetop, oven, air fryer) and skill level.
 6. **Budget.** Budget for the trip, number of meals and variety level.
-7. **Plan.** Recipes, shopping list with totals, macros per meal, cooking steps, copy-list button, store link and the cheaper-store tip.
+7. **Plan.** Recipes, shopping list with totals, macros per meal, cooking steps, copy-list button, and store link.
 
 **One meal means one person eating once.** Three dinners for a family of four is 12 meals. Say this next to the field.
 
@@ -89,36 +88,30 @@ Every store implements the same interface, so a real source can replace an estim
 class StoreAdapter(Protocol):
     store: StoreName
     is_estimate: bool
+    website: str
     async def find_locations(self, zip_code: str) -> list[StoreLocation]: ...
-    async def get_prices(self, location_id: str, ingredient_ids: list[int]) -> list[PricedProduct]: ...
-    def handoff_url(self, plan: Plan) -> str: ...
+    async def get_prices(self, location_id: str, ingredients: Sequence[Ingredient]) -> list[PricedProduct]: ...
 ```
 
 **KrogerAdapter (live)**
 - Client-credentials token, Locations by ZIP, Products by search term and `filter.locationId`. Prices only come back when a location is set.
 - Limits: 10,000 product calls and 1,600 location calls a day.
-- About 120 ingredients means about 120 calls the first time a store is used, so roughly 80 new stores a day. Cache prices per store and ingredient for 24 hours, fetch only what candidate recipes need, and warm the demo store every morning.
+- **Live only.** Kroger's [acceptable use rules](https://developer.kroger.com/documentation/public/getting-started/acceptable-use) prohibit building a database of its data, changing its product data, and comparing its prices with other retailers. Its [terms](https://developer.kroger.com/terms) prohibit keeping copies longer than the cache header allows, and its responses had no cache header (checked December 31, 2026). So prices are fetched for each plan, held in memory while the plan is built, and never saved or logged.
+- Fetch only what candidate recipes need. At about 70 calls a plan, the daily limit covers about 140 plans.
+- Show product names and prices exactly as Kroger returns them.
 - Use the promo price when there is one, and show the regular price too.
-- Package size arrives as text ("16 oz", "1 gal", "6 ct"). Parsing it into grams is the riskiest small task here. Write tests first. For items sold by count, use USDA portion weights. Skip products that can't be parsed.
-- Term search is fuzzy. Each ingredient gets a search term plus words that must and must not appear, so "rice" doesn't return rice cereal.
+- Package size arrives as text ("16 oz", "1 gal", "6 ct"). Parsing it into grams is the riskiest small task here. Write tests first. For items sold by count, use USDA portion weights. Skip products that can't be parsed. Each ingredient has a usable share, so peels and the liquid in cans don't count as food. Produce shares use the lower of our estimate and the [FAO refuse table](https://www.fao.org/4/x5557e/x5557e0k.htm). Still unverified: canned foods, garlic, ginger, potato, sweet potato, mushrooms, cucumber, and the weights of items sold by count.
+- Term search is fuzzy. Each ingredient gets a search term plus words that must and must not appear, so "rice" doesn't return rice cereal. It also gets a list of aisles, so "cucumber" doesn't return cucumber-scented wipes.
+- Skip a product when Kroger says it contains an allergen the ingredient isn't tagged with. Keep "may contain" warnings and missing allergen data with the product.
 
 **EstimatedAdapter (Aldi, Lidl, Publix)**
-- Price = price at the nearest Kroger x store factor, always labeled "estimated".
-
-| Store | Factor vs Kroger | From |
-|---|---|---|
-| Lidl | 0.80 | Consumer Reports: 8.5% below Walmart, Kroger 14.8% above |
-| Aldi | 0.80 | Consumer Reports: 8.3% below Walmart |
-| Publix | 1.05 | Consumer Reports: 20.3% above Walmart |
-
-- **Known weakness.** A July 2026 comparison of 15 store-brand items found the opposite for Aldi: $33.15, against $30 at Kroger. Chop tends to pick store brands, so the Aldi and Lidl savings may be overstated.
-- Keep factors in config with source and date, and allow a different factor per food category later.
-- If there's no Kroger near the ZIP, use saved fallback prices and label everything "estimated".
-
-**Cheaper-store tip.** With one flat factor per store, the tip would name the same store every time. So:
-- Word it as a possibility: "Aldi may be cheaper for this list. Prices there are estimates."
-- Never show an exact dollar saving based on an estimated price.
-- Improve it with per-category factors or real prices after launch.
+- Prices come from public US government averages, never from Kroger, and are always labeled "estimated".
+- Never show them beside Kroger prices, and never suggest that one store is cheaper than another.
+- Use the latest [BLS average price](https://www.bls.gov/cpi/factsheets/average-prices.htm) where one exists. Otherwise use [USDA Purchase to Plate](https://www.ers.usda.gov/data-products/purchase-to-plate) 2017-18 prices, adjusted by the grocery price index. USDA prices are for cooked food, so protein before and after cooking converts them to raw weight.
+- These are national averages, so all three stores show the same prices. Package sizes are typical ones we chose.
+- Some ingredients have no public price and borrow a similar food's. `price_sources.json` marks each as a stand-in.
+- Refresh with `uv run python -m scripts.fetch_public_prices <USDA price CSV>`.
+- Keep the source and date with every price.
 
 **Missing items.** If a store has no priced product for a required ingredient, try its listed substitute (habanero for Scotch bonnet), then drop the recipe for that store and log it. Check plantain, gizzards, parboiled rice and Scotch bonnet early, because the Nigerian recipes depend on them.
 
@@ -158,13 +151,13 @@ Those numbers only show the design works. **They are not resume numbers.**
 4. Return whichever plan scores higher. In the test, greedy won once.
 5. If CP-SAT proves nothing fits, solve again for the smallest workable budget.
 
-**Benchmark (`backend/benchmarks/run.py`).** At least 200 scenarios across budgets, meal counts, goals and variety levels, on a saved snapshot of real Kroger prices. Report for both methods:
+**Benchmark (`backend/benchmarks/run.py`).** At least 200 scenarios across budgets, meal counts, goals and variety levels, on the public government prices, because Kroger prices can't be saved. Report for both methods:
 - Share of scenarios with a valid plan
 - Average cost per meal, on scenarios where both hit the same nutrition targets
 - Share that hit protein, and share that hit the variety target
 - Median and 95th-percentile time
 
-Commit the summary, not the raw Kroger prices, unless Kroger's terms allow it.
+Commit the summary and the public prices, so anyone can rerun it.
 
 ## 7. Recipes
 
@@ -227,7 +220,7 @@ chop/
   .github/workflows/ci.yml
 ```
 
-**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `price_cache` (added in block 2), `plans` (added in block 3). Later: `profiles`, `favorites`.
+**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` (added in block 3, with recipes and package counts but no Kroger prices). Later: `profiles`, `favorites`.
 
 **Endpoints**
 
@@ -239,7 +232,7 @@ chop/
 | POST | `/targets` | Calories and protein from body stats |
 | POST | `/preferences/parse` | Free text to structured preferences |
 | POST | `/plans` | Builds a plan |
-| GET | `/plans/{id}` | Loads a shared plan |
+| GET | `/plans/{id}` | Loads a shared plan and looks its prices up again |
 
 **Protection, since the link is public**
 - Rate limit per IP address, strictest on `/plans` and `/preferences/parse`.
@@ -298,7 +291,7 @@ Each block ends with working code, passing tests, a commit and a summary (see `L
 |---|---|---|
 | 0. Setup | Tools, accounts, repo, empty frontend and backend, CI | Both servers run, CI is green |
 | 1. Data | Tables, 40 launch recipes, ingredients with USDA nutrition | Macros for 5 recipes match a hand check |
-| 2. Prices | Store interface, Kroger adapter, size parser, cache, estimates | Real prices for a real ZIP, second call served from cache |
+| 2. Prices | Store interface, Kroger adapter, size parser, estimates | Real prices for a real ZIP, with nothing saved |
 | 3. Optimizer | Greedy, CP-SAT, targets, `/plans` | A real plan comes back under budget |
 
 **Tomorrow**
@@ -324,4 +317,4 @@ Deploy comes before polish on purpose, so there's a working link even if time ru
 
 ## Sources
 
-Kroger limits: [kroger-api on PyPI](https://pypi.org/project/kroger-api/). Instacart review: [pre-launch checklist](https://docs.instacart.com/developer_platform_api/guide/concepts/launch_activities/pre-launch_checklist). Store factors: [ConsumerAffairs on the Consumer Reports study](https://www.consumeraffairs.com/news/shopping-at-kroger-instead-of-walmart-could-cost-you-1000-more-a-year-120326.html). Store-brand comparison: [FOX 13](https://www.fox13news.com/news/grocery-chain-beats-walmart-aldi-price-war). Calorie floors: [Livestrong, citing Harvard Health Publishing](https://livestrong.com/article/13724462-minimum-calories-weight-loss). Nutrition data: [USDA FoodData Central](https://fdc.nal.usda.gov/api-guide). Gemini models: [Google](https://ai.google.dev/gemini-api/docs/models).
+Kroger limits: [kroger-api on PyPI](https://pypi.org/project/kroger-api/). Instacart review: [pre-launch checklist](https://docs.instacart.com/developer_platform_api/guide/concepts/launch_activities/pre-launch_checklist). Kroger rules: [acceptable use](https://developer.kroger.com/documentation/public/getting-started/acceptable-use) and [terms](https://developer.kroger.com/terms). Calorie floors: [Livestrong, citing Harvard Health Publishing](https://livestrong.com/article/13724462-minimum-calories-weight-loss). Nutrition data: [USDA FoodData Central](https://fdc.nal.usda.gov/api-guide). Gemini models: [Google](https://ai.google.dev/gemini-api/docs/models).
