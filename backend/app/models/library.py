@@ -101,6 +101,11 @@ class Ingredient(StrictModel):
     must_include: tuple[str, ...]
     must_exclude: tuple[str, ...]
     substitute: str | None
+    usable_percent: Annotated[int, Field(ge=1, le=100)] = 100
+    grams_each: Annotated[int, Field(gt=0)] | None = None
+    grams_per_ml: Annotated[float, Field(gt=0)] | None = None
+    aisles: tuple[str, ...] = ()
+    min_package_grams: Annotated[int, Field(ge=1)] = 1
 
 
 class RecipeIngredient(StrictModel):
