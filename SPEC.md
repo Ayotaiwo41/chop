@@ -290,7 +290,7 @@ Mustard on cream is too faint for text, so use it for shapes and fills only.
 
 ## 10. Build order
 
-Each block ends with working code, passing tests, a commit and a quiz (see `LEARNING.md`).
+Each block ends with working code, passing tests, a commit and a summary (see `LEARNING.md`).
 
 **Tonight**
 
@@ -317,7 +317,7 @@ Deploy comes before polish on purpose, so there's a working link even if time ru
 ## 11. After launch
 
 1. Add Chop to the General resume, with measured numbers only.
-2. Add an interview-prep section to the Resume Reviews PDF, built from the quiz log.
+2. Add an interview-prep section to the Resume Reviews PDF, built from the block summaries.
 3. Add it to the portfolio at ayotaiwo41.github.io.
 4. Record a short demo and request the Instacart production key.
 5. Kroger cart, then real price sources for the other stores.
