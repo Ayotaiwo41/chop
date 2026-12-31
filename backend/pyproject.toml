@@ -1,0 +1,21 @@
+[project]
+name = "chop-backend"
+version = "0.1.0"
+description = "Chop API: prices, nutrition and the meal optimizer"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.170.9",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ANN"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

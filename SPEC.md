@@ -1,0 +1,327 @@
+# Chop spec
+
+Chop turns a grocery budget into meals. You pick a store, a goal, the foods you like and a budget. Chop picks what to buy, stays under budget, and gives you recipes that use it up.
+
+Built for students, gym-goers, young professionals and families. Written December 28, 2026.
+
+## 1. What launches, and what waits
+
+| Launch | If time allows | After launch |
+|---|---|---|
+| Cookbook cover with a sample plan | Google sign-in | Send to Kroger cart (each shopper signs in to Kroger) |
+| Step-by-step planner, guest mode | Saved plans and favorite recipes | Instacart links, once the production key is approved |
+| Live Kroger prices, estimates for Aldi, Lidl, Publix | | Real price sources for the other three stores |
+| Optimizer plus greedy baseline and benchmark | | |
+| Recipe library plus Gemini for gaps | | |
+| Shopping list, macros, cooking steps, copy list | | |
+| Cheaper-store tip | | |
+| Light and dark mode, About page | | |
+| pytest, Playwright, GitHub Actions, Docker, live link | | |
+
+Until accounts exist, the latest plan is kept in the browser so a refresh doesn't lose it.
+
+## 2. How a person uses it
+
+1. **Cover.** Block-print cookbook cover, one button ("Start a plan"), and a real sample plan below it.
+2. **Store.** ZIP code, then Kroger, Aldi, Lidl or Publix.
+3. **Goal.** Cut, bulk, maintain or a nutrient focus (high protein, high fiber, lower sodium). Meals per day, default 3. Body stats are optional.
+4. **Foods.** Ingredient tiles with category tabs, cuisines, diets, allergies and a free-text box.
+5. **Kitchen.** Maximum cooking time, equipment (microwave, stovetop, oven, air fryer) and skill level.
+6. **Budget.** Budget for the trip, number of meals and variety level.
+7. **Plan.** Recipes, shopping list with totals, macros per meal, cooking steps, copy-list button, store link and the cheaper-store tip.
+
+**One meal means one person eating once.** Three dinners for a family of four is 12 meals. Say this next to the field.
+
+## 3. Rules the plan must follow
+
+**Budget**
+- Whole packages count at full shelf price, so the total matches the receipt before tax. Say "before tax".
+- Also show cost per meal, and what's left over from each package.
+- Pantry basics are assumed and listed separately: oil, salt, pepper, sugar, flour, common dried spices, stock cubes. They still count toward macros, and they still go through the allergen filter: flour contains wheat, and some stock cubes contain wheat, soy or milk.
+
+**Variety**, for `M` meals
+
+| Level | Target number of recipes | For 10 meals |
+|---|---|---|
+| Meal prep | `ceil(M / 4)` | 3 |
+| Balanced | `ceil(M / 2)` | 5 |
+| Max variety | `M` | 10 |
+
+**When not everything fits**
+1. Budget and number of meals never give.
+2. Variety gives first, then protein and calories.
+3. The plan says plainly what was missed, for example "4 recipes instead of 5".
+4. If even the cheapest plan is over budget, show the smallest budget that works.
+
+**Allergies**
+- Code removes any recipe or product containing the allergen, using allergen tags in our database. Gemini never makes this decision.
+- Cover the nine major US allergens: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, sesame.
+- Every plan with an allergy set shows: "Check the package label. Chop can't see every ingredient or cross-contact warning."
+- An ingredient with unknown allergen data counts as unsafe.
+- Halal and kosher are matched on ingredients only. Say that certification isn't checked.
+
+## 4. Nutrition targets
+
+All math happens in code. Defaults live in one config file.
+
+- **Resting calories (Mifflin-St Jeor):** `10 x kg + 6.25 x cm - 5 x age`, then `+5` for men or `-161` for women. For "prefer not to say", use the midpoint, `-78`.
+- **Activity:** 1.2, 1.375, 1.55, 1.725 or 1.9.
+- **Goal:** cut = 15% below maintenance, maintain = maintenance, bulk = 10% above.
+- **Protein per kg:** cut 1.8 g, bulk 1.6 g, maintain 1.2 g.
+- **High fiber focus:** at least 14 g per 1,000 calories.
+- **Per meal:** daily target divided by meals per day.
+
+**Safety**
+- Floors: 1,200 calories a day for women, 1,500 for men and for "prefer not to say". They apply to manual overrides too.
+- No cut goal when BMI is under 18.5.
+- The calculator is for ages 18 and up. Under 18, skip it and don't offer the cut goal.
+- Pregnant or breastfeeding: skip the calculator and suggest asking a clinician.
+- Show "Estimates, not medical advice" beside the targets.
+- Body stats stay in the browser and are sent only to compute targets. Never store or log them.
+
+Nutrition facts come from USDA FoodData Central, per 100 g, and are saved in our database. Recipe macros are always calculated from ingredient grams, never taken from Gemini.
+
+## 5. Stores and prices
+
+Every store implements the same interface, so a real source can replace an estimate without touching the rest of the app.
+
+```python
+class StoreAdapter(Protocol):
+    store: StoreName
+    is_estimate: bool
+    async def find_locations(self, zip_code: str) -> list[StoreLocation]: ...
+    async def get_prices(self, location_id: str, ingredient_ids: list[int]) -> list[PricedProduct]: ...
+    def handoff_url(self, plan: Plan) -> str: ...
+```
+
+**KrogerAdapter (live)**
+- Client-credentials token, Locations by ZIP, Products by search term and `filter.locationId`. Prices only come back when a location is set.
+- Limits: 10,000 product calls and 1,600 location calls a day.
+- About 120 ingredients means about 120 calls the first time a store is used, so roughly 80 new stores a day. Cache prices per store and ingredient for 24 hours, fetch only what candidate recipes need, and warm the demo store every morning.
+- Use the promo price when there is one, and show the regular price too.
+- Package size arrives as text ("16 oz", "1 gal", "6 ct"). Parsing it into grams is the riskiest small task here. Write tests first. For items sold by count, use USDA portion weights. Skip products that can't be parsed.
+- Term search is fuzzy. Each ingredient gets a search term plus words that must and must not appear, so "rice" doesn't return rice cereal.
+
+**EstimatedAdapter (Aldi, Lidl, Publix)**
+- Price = price at the nearest Kroger x store factor, always labeled "estimated".
+
+| Store | Factor vs Kroger | From |
+|---|---|---|
+| Lidl | 0.80 | Consumer Reports: 8.5% below Walmart, Kroger 14.8% above |
+| Aldi | 0.80 | Consumer Reports: 8.3% below Walmart |
+| Publix | 1.05 | Consumer Reports: 20.3% above Walmart |
+
+- **Known weakness.** A July 2026 comparison of 15 store-brand items found the opposite for Aldi: $33.15, against $30 at Kroger. Chop tends to pick store brands, so the Aldi and Lidl savings may be overstated.
+- Keep factors in config with source and date, and allow a different factor per food category later.
+- If there's no Kroger near the ZIP, use saved fallback prices and label everything "estimated".
+
+**Cheaper-store tip.** With one flat factor per store, the tip would name the same store every time. So:
+- Word it as a possibility: "Aldi may be cheaper for this list. Prices there are estimates."
+- Never show an exact dollar saving based on an estimated price.
+- Improve it with per-category factors or real prices after launch.
+
+**Missing items.** If a store has no priced product for a required ingredient, try its listed substitute (habanero for Scotch bonnet), then drop the recipe for that store and log it. Check plantain, gizzards, parboiled rice and Scotch bonnet early, because the Nigerian recipes depend on them.
+
+**Store button at launch.** Copies the list and opens the store's site, for all four stores.
+
+## 6. Optimizer
+
+An integer program solved with OR-Tools CP-SAT, compared with a greedy baseline.
+
+**Decides:** `y[r]` = meals cooked of recipe `r`; `z[r]` = whether `r` is used; `x[p]` = packages bought of product `p`.
+
+**Always true**
+- `sum(y) = M`
+- `sum(price[p] * x[p]) <= budget`
+- For each ingredient, grams bought >= grams needed
+- `z[r] <= y[r] <= M * z[r]`, and `sum(z) <=` the variety target
+
+**Maximizes**
+```
+  W_LIKE * liked foods
+- total cost
+- W_NUTRITION * (protein short + calories outside +/-10%)
+- W_VARIETY   * (recipes short of the variety target)
+```
+`W_NUTRITION` is set well above `W_VARIETY`, so variety gives first. Tune both on real prices.
+
+**Use this version, not strict stages.** Both were tested on made-up data (100 recipes, 120 ingredients, 2 CPU cores):
+- Requiring every target and then relaxing them one at a time was too slow. Some cases found no plan in 8 seconds.
+- One model with penalties, a 3-second limit and the greedy plan as a starting hint found a plan in all 99 solvable cases out of 108. It scored higher than greedy in 76 of the 78 cases where both found a plan.
+
+Those numbers only show the design works. **They are not resume numbers.**
+
+**Steps**
+1. Filter recipes by diet, allergy, time, equipment, skill and available prices.
+2. Run greedy. It takes milliseconds.
+3. Run CP-SAT with the greedy hint and a 3-second limit.
+4. Return whichever plan scores higher. In the test, greedy won once.
+5. If CP-SAT proves nothing fits, solve again for the smallest workable budget.
+
+**Benchmark (`backend/benchmarks/run.py`).** At least 200 scenarios across budgets, meal counts, goals and variety levels, on a saved snapshot of real Kroger prices. Report for both methods:
+- Share of scenarios with a valid plan
+- Average cost per meal, on scenarios where both hit the same nutrition targets
+- Share that hit protein, and share that hit the variety target
+- Median and 95th-percentile time
+
+Commit the summary, not the raw Kroger prices, unless Kroger's terms allow it.
+
+## 7. Recipes
+
+**Library, about 100.** Drafted with Gemini, checked by code, then reviewed by Ayo. Get 40 right for launch, then grow.
+
+| Group | Goal | Must include |
+|---|---|---|
+| Nigerian | 20 | Jollof rice, gizdodo, meat pie, rice and stew |
+| High fiber | 20 | High fiber chicken wrap |
+| Curries and rice | 10 | Curry chicken and rice |
+| Burgers | 12 | Beef, chicken, turkey and bean |
+| Pizzas | 12 | Flatbread, sheet pan and air fryer versions |
+| High-protein bowls | 10 | |
+| Quick and dorm-friendly | 16 | At least 8 that need only a microwave |
+
+Ayo reviews every Nigerian recipe himself. Gemini is most likely to get those subtly wrong.
+
+Each recipe has: name, cuisine, meal type, minutes, equipment, skill level, servings, ingredients in grams per serving linked to our ingredient table, steps, diet tags, a handwritten-style tip and a photo with credit.
+
+**Gemini at runtime**
+
+| Job | When | Output |
+|---|---|---|
+| Read the free-text box | Always, if filled in | Structured likes, dislikes and diets |
+| Create gap recipes | Fewer than 15 library recipes pass the filters | Up to 5 recipes in the same shape as the library |
+
+- **Tools it can call:** `search_ingredients`, `get_nutrition`, `get_price`. It must use ingredient IDs from our database and can't invent them.
+- **Structured output:** Pydantic models are the contract. Validate every response, retry once with the error, then fall back to the library.
+- **Free text is untrusted.** Treat it as food preferences only. It can't change the rules, and a diet or allergy it mentions is shown for confirmation.
+- **After Gemini, code checks:** allergens, grams in a sensible range, macros recalculated, equipment and time respected, and safe temperatures in the steps (165°F for poultry, 160°F for ground meat).
+- **Model ID in an environment variable.** Check Google's models page on build day and start with a Flash or Flash-Lite model.
+- **Cost guard:** daily call cap, cached results for identical requests, library only once the cap is hit.
+
+**Evals (`backend/evals/`), about 40 cases.** Report:
+- Valid structured output rate
+- Ingredients matched to real IDs
+- Allergen leaks, which must be 0
+- Time, equipment and diet rules followed
+- Safe cooking temperature present when raw meat is used
+- Median latency and cost per call
+
+Run them by hand or on a manual GitHub Action, not on every push.
+
+## 8. Architecture
+
+```
+Browser -> Next.js (Vercel) -> FastAPI (Cloud Run) -> Supabase Postgres
+                                     |-> Kroger API
+                                     |-> Gemini API
+```
+
+```
+chop/
+  frontend/   Next.js, TypeScript, Tailwind, shadcn/ui, Playwright tests
+  backend/
+    app/      api/ models/ stores/ optimizer/ nutrition/ ai/ db/
+    data/     ingredients and recipes as JSON, loaded into Postgres
+    benchmarks/  evals/  tests/
+    Dockerfile
+  .github/workflows/ci.yml
+```
+
+**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `price_cache`, `plans`. Later: `profiles`, `favorites`.
+
+**Endpoints**
+
+| Method | Path | Does |
+|---|---|---|
+| GET | `/health` | Health check |
+| GET | `/stores?zip=` | Nearby stores |
+| GET | `/ingredients` | Tiles by category |
+| POST | `/targets` | Calories and protein from body stats |
+| POST | `/preferences/parse` | Free text to structured preferences |
+| POST | `/plans` | Builds a plan |
+| GET | `/plans/{id}` | Loads a shared plan |
+
+**Protection, since the link is public**
+- Rate limit per IP address, strictest on `/plans` and `/preferences/parse`.
+- Cloud Run: at most 2 instances, plus a $5 budget alert. An alert only warns. The instance limit is what holds spending down.
+- Only the Vercel site can call the backend from a browser.
+- Row-level security on every Supabase table. The browser never gets the service key.
+- Shared plan links use random IDs and contain no body stats.
+- Secrets live in `.env` files locally and in the hosts' secret settings when deployed. Never in the repo.
+
+## 9. Design
+
+**Idea:** a well-used community cookbook, printed in one bold red ink. The lead reference is the red block-print cover. Draw original shapes and don't copy that cover.
+
+**Signature moves**
+- **Print to select.** Ingredient tiles are cream with a red cut-out shape. Tapping one "prints" it: solid red tile, cream shape, slight tilt, like a block stamp.
+- **Comb binding.** Planner steps are cookbook pages with a binding edge, on the left on desktop and on top on phones.
+- **Handwritten tips.** Each recipe has one margin note in the handwriting font. Use it nowhere else.
+
+| Use | Light | Dark |
+|---|---|---|
+| Page | `#F6EDDA` | `#1D1210` |
+| Tile or card | `#EADCC0` | `#2C1C19` |
+| Text | `#2A1816` | `#F3E6CC` |
+| Quiet text | `#6B4F47` | `#C4AC97` |
+| Buttons (cream text) | `#7D1D2B` burgundy | `#9E2A38` |
+| Printed tile (cream shape) | `#A8242F` block red | `#A8242F` |
+| Highlight | `#D29A2A` mustard, dark text on top | `#E0AE45` |
+| Small accents | `#A8481A` orange | `#E98A55` |
+
+Mustard on cream is too faint for text, so use it for shapes and fills only.
+
+**Fonts (Google Fonts):** Young Serif for headings, Libre Franklin for body text and numbers, Reenie Beanie for recipe notes.
+
+**Ingredient art:** one-color SVG cut-outs, chunky, slightly uneven edges, same visual weight. About 60 for launch, with a category shape as the fallback.
+
+**Photos:** free stock photos on recipe cards only, with credit.
+
+**Motion:** the stamp on select, a page turn between steps, and totals that count up. Turn all of it off when the device asks for reduced motion.
+
+**Everywhere:** phone and desktop designed together, visible keyboard focus, 44 px touch targets, and selected tiles marked by more than color.
+
+**Logo:** Ayo is designing it. Set "Chop" in Young Serif until `frontend/public/logo.svg` exists.
+
+**Name credit**
+- About page: 'Chop is named after "Fall" by Davido. In Nigerian Pidgin, "chop" means "eat."'
+- Footer: 'Name inspired by "Fall" by Davido.'
+- Don't quote the lyrics anywhere.
+
+## 10. Build order
+
+Each block ends with working code, passing tests, a commit and a quiz (see `LEARNING.md`).
+
+**Tonight**
+
+| Block | Build | Done when |
+|---|---|---|
+| 0. Setup | Tools, accounts, repo, empty frontend and backend, CI | Both servers run, CI is green |
+| 1. Data | Tables, 40 launch recipes, ingredients with USDA nutrition | Macros for 5 recipes match a hand check |
+| 2. Prices | Store interface, Kroger adapter, size parser, cache, estimates | Real prices for a real ZIP, second call served from cache |
+| 3. Optimizer | Greedy, CP-SAT, targets, `/plans` | A real plan comes back under budget |
+
+**Tomorrow**
+
+| Block | Build | Done when |
+|---|---|---|
+| 4. AI | Free-text parsing, gap recipes, tools, evals | Evals run with 0 allergen leaks |
+| 5. Planner | Theme, tiles, all steps, plan page | Full flow works on a phone and a laptop |
+| 6. Deploy | Docker, Cloud Run, Vercel, limits, alerts | The public link makes a plan |
+| 7. Polish | Cover, dark mode, motion, About, Playwright | Accessibility check passes, end-to-end test is green |
+| 8. Numbers | 200-scenario benchmark, eval report, README | Results are in the README with how they were measured |
+| 9. If time allows | Google sign-in, saved plans, favorites | |
+
+Deploy comes before polish on purpose, so there's a working link even if time runs out. **If you fall behind,** cut block 9 first, then motion, then gap recipes. Keep the benchmark.
+
+## 11. After launch
+
+1. Add Chop to the General resume, with measured numbers only.
+2. Add an interview-prep section to the Resume Reviews PDF, built from the quiz log.
+3. Add it to the portfolio at ayotaiwo41.github.io.
+4. Record a short demo and request the Instacart production key.
+5. Kroger cart, then real price sources for the other stores.
+
+## Sources
+
+Kroger limits: [kroger-api on PyPI](https://pypi.org/project/kroger-api/). Instacart review: [pre-launch checklist](https://docs.instacart.com/developer_platform_api/guide/concepts/launch_activities/pre-launch_checklist). Store factors: [ConsumerAffairs on the Consumer Reports study](https://www.consumeraffairs.com/news/shopping-at-kroger-instead-of-walmart-could-cost-you-1000-more-a-year-120326.html). Store-brand comparison: [FOX 13](https://www.fox13news.com/news/grocery-chain-beats-walmart-aldi-price-war). Calorie floors: [Livestrong, citing Harvard Health Publishing](https://livestrong.com/article/13724462-minimum-calories-weight-loss). Nutrition data: [USDA FoodData Central](https://fdc.nal.usda.gov/api-guide). Gemini models: [Google](https://ai.google.dev/gemini-api/docs/models).

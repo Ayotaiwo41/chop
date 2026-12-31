@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# private notes and reference images
+LEARNING.md
+design/inspo/
+
+# raw store prices
+backend/benchmarks/snapshots/
+
+# python
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# node
+node_modules/
+.next/
+playwright-report/
+test-results/
+
+.DS_Store
