@@ -168,7 +168,7 @@ Commit the summary, not the raw Kroger prices, unless Kroger's terms allow it.
 
 ## 7. Recipes
 
-**Library, about 100.** Drafted with Gemini, checked by code, then reviewed by Ayo. Get 40 right for launch, then grow.
+**Library, about 100.** The first 40 were drafted with Claude, because the Gemini key comes later. Every recipe is checked by code, then reviewed by Ayo. Get 40 right for launch, then grow.
 
 | Group | Goal | Must include |
 |---|---|---|
@@ -227,7 +227,7 @@ chop/
   .github/workflows/ci.yml
 ```
 
-**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `price_cache`, `plans`. Later: `profiles`, `favorites`.
+**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `price_cache` (added in block 2), `plans` (added in block 3). Later: `profiles`, `favorites`.
 
 **Endpoints**
 
