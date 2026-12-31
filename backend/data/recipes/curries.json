@@ -1,0 +1,281 @@
+[
+  {
+    "id": 17,
+    "slug": "curry-chicken-rice",
+    "name": "Curry chicken and rice",
+    "group": "curries",
+    "cuisine": "Caribbean",
+    "meal_type": "main",
+    "minutes": 55,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "chicken-thigh",
+        "grams": 140
+      },
+      {
+        "slug": "white-rice",
+        "grams": 75
+      },
+      {
+        "slug": "potato",
+        "grams": 80
+      },
+      {
+        "slug": "carrot",
+        "grams": 40
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "coconut-milk",
+        "grams": 60
+      },
+      {
+        "slug": "garlic",
+        "grams": 5
+      },
+      {
+        "slug": "ginger",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 9
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 5
+      },
+      {
+        "slug": "thyme",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Toss the chicken pieces with half the curry powder, the thyme and salt.",
+      "Fry the rest of the curry powder in the oil for 30 seconds. Add the onion, garlic and ginger and cook until soft.",
+      "Add the chicken and brown for 5 minutes. Add the potato, carrot, coconut milk and enough water to nearly cover.",
+      "Simmer for 25 to 30 minutes, until the potato is tender and the chicken reaches 165°F.",
+      "Meanwhile, cook the rice until tender. Serve the curry over it."
+    ],
+    "tip": "Frying the curry powder first takes away its raw, dusty taste."
+  },
+  {
+    "id": 18,
+    "slug": "chickpea-coconut-curry",
+    "name": "Chickpea coconut curry",
+    "group": "curries",
+    "cuisine": "Indian-inspired",
+    "meal_type": "main",
+    "minutes": 35,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "chickpeas",
+        "grams": 160
+      },
+      {
+        "slug": "white-rice",
+        "grams": 70
+      },
+      {
+        "slug": "coconut-milk",
+        "grams": 70
+      },
+      {
+        "slug": "canned-tomatoes",
+        "grams": 100
+      },
+      {
+        "slug": "spinach",
+        "grams": 50
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "garlic",
+        "grams": 5
+      },
+      {
+        "slug": "ginger",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 7
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 4
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Cook the rice until tender and keep it covered.",
+      "Soften the onion in the oil for 6 minutes. Add the garlic, ginger and curry powder and stir for 1 minute.",
+      "Add the tomatoes, drained chickpeas and coconut milk. Simmer for 15 minutes.",
+      "Stir in the spinach until it wilts, season with salt and serve over the rice."
+    ],
+    "tip": "Shake the can of coconut milk hard before opening it."
+  },
+  {
+    "id": 19,
+    "slug": "beef-keema-peas-rice",
+    "name": "Beef keema with peas and rice",
+    "group": "curries",
+    "cuisine": "Indian-inspired",
+    "meal_type": "main",
+    "minutes": 35,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "ground-beef",
+        "grams": 120
+      },
+      {
+        "slug": "white-rice",
+        "grams": 75
+      },
+      {
+        "slug": "peas-carrots",
+        "grams": 70
+      },
+      {
+        "slug": "canned-tomatoes",
+        "grams": 90
+      },
+      {
+        "slug": "onion",
+        "grams": 50
+      },
+      {
+        "slug": "garlic",
+        "grams": 5
+      },
+      {
+        "slug": "ginger",
+        "grams": 4
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 5
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 4
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Cook the rice until tender and keep it covered.",
+      "Soften the onion in the oil. Add the garlic, ginger, curry powder and cumin and stir for 1 minute.",
+      "Add the beef and break it up until browned and at least 160°F.",
+      "Add the tomatoes and simmer for 10 minutes. Add the peas and carrots and salt and cook for 4 minutes more.",
+      "Serve over the rice."
+    ],
+    "tip": "Let the beef sit and brown before you break it up."
+  },
+  {
+    "id": 20,
+    "slug": "shrimp-coconut-curry",
+    "name": "Shrimp coconut curry",
+    "group": "curries",
+    "cuisine": "Thai-inspired",
+    "meal_type": "main",
+    "minutes": 30,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "shrimp",
+        "grams": 140
+      },
+      {
+        "slug": "white-rice",
+        "grams": 75
+      },
+      {
+        "slug": "coconut-milk",
+        "grams": 90
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 70
+      },
+      {
+        "slug": "green-beans",
+        "grams": 50
+      },
+      {
+        "slug": "onion",
+        "grams": 40
+      },
+      {
+        "slug": "garlic",
+        "grams": 5
+      },
+      {
+        "slug": "ginger",
+        "grams": 5
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 8
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 6
+      },
+      {
+        "slug": "curry-powder",
+        "grams": 4
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Cook the rice until tender and keep it covered.",
+      "Soften the onion in the oil. Add the garlic, ginger and curry powder and stir for 1 minute.",
+      "Add the red pepper, green beans and coconut milk. Simmer for 6 minutes.",
+      "Add the shrimp and cook for 3 to 4 minutes, until pink, firm and 145°F.",
+      "Stir in the lime juice and salt and serve over the rice."
+    ],
+    "tip": "Take it off the heat as soon as the shrimp curl into a C. An O means overcooked."
+  }
+]

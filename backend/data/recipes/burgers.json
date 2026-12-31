@@ -1,0 +1,351 @@
+[
+  {
+    "id": 21,
+    "slug": "classic-beef-burger",
+    "name": "Classic beef burger with potato wedges",
+    "group": "burgers",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 45,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "ground-beef",
+        "grams": 130
+      },
+      {
+        "slug": "burger-bun",
+        "grams": 55
+      },
+      {
+        "slug": "cheddar",
+        "grams": 20
+      },
+      {
+        "slug": "potato",
+        "grams": 180
+      },
+      {
+        "slug": "tomato",
+        "grams": 30
+      },
+      {
+        "slug": "romaine",
+        "grams": 15
+      },
+      {
+        "slug": "onion",
+        "grams": 20
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 9
+      },
+      {
+        "slug": "paprika",
+        "grams": 1
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Cut the potatoes into wedges, toss with the oil, paprika and half the salt and roast at 425°F for 35 minutes.",
+      "Shape the beef into patties a little wider than the buns. Press a dent in the middle and season with the rest of the salt and the black pepper.",
+      "Cook in a hot pan for 4 to 5 minutes a side, until the center reaches 160°F. Add the cheddar for the last minute.",
+      "Toast the buns cut side down in a dry pan. Stack with the patty, lettuce, tomato and onion."
+    ],
+    "tip": "The dent stops the patty from puffing up into a ball."
+  },
+  {
+    "id": 22,
+    "slug": "crispy-chicken-burger",
+    "name": "Crispy air fryer chicken burger",
+    "group": "burgers",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 35,
+    "equipment": [
+      "air_fryer"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "chicken-breast",
+        "grams": 130
+      },
+      {
+        "slug": "burger-bun",
+        "grams": 55
+      },
+      {
+        "slug": "breadcrumbs",
+        "grams": 20
+      },
+      {
+        "slug": "flour",
+        "grams": 10
+      },
+      {
+        "slug": "eggs",
+        "grams": 20
+      },
+      {
+        "slug": "cabbage",
+        "grams": 50
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 25
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 5
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 5
+      },
+      {
+        "slug": "paprika",
+        "grams": 1
+      },
+      {
+        "slug": "garlic-powder",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Pound the chicken to an even thickness. Mix the breadcrumbs, paprika, garlic powder, salt and oil.",
+      "Dip the chicken in the flour, then beaten egg, then the crumbs. Press the crumbs on firmly.",
+      "Air fry at 390°F for 12 to 14 minutes, turning once, until it reaches 165°F.",
+      "Shred the cabbage and mix with the yogurt and lime juice.",
+      "Toast the buns in the air fryer for 1 minute and stack with the chicken and slaw."
+    ],
+    "tip": "Mix the oil into the crumbs, not onto the chicken. They brown evenly that way."
+  },
+  {
+    "id": 23,
+    "slug": "turkey-burger",
+    "name": "Turkey burger with cucumber yogurt",
+    "group": "burgers",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 25,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "ground-turkey",
+        "grams": 140
+      },
+      {
+        "slug": "burger-bun",
+        "grams": 55
+      },
+      {
+        "slug": "breadcrumbs",
+        "grams": 10
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 40
+      },
+      {
+        "slug": "cucumber",
+        "grams": 50
+      },
+      {
+        "slug": "romaine",
+        "grams": 20
+      },
+      {
+        "slug": "onion",
+        "grams": 20
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 5
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Grate the onion and garlic into the turkey. Add the breadcrumbs, cumin and salt and mix gently. Shape into patties.",
+      "Cook in the oil over medium heat for 5 to 6 minutes a side, until the center reaches 165°F.",
+      "Dice half the cucumber into the yogurt and slice the rest.",
+      "Toast the buns cut side down in a dry pan. Stack with the lettuce, patty, sliced cucumber and yogurt sauce."
+    ],
+    "tip": "Grated onion keeps lean turkey juicy."
+  },
+  {
+    "id": 24,
+    "slug": "black-bean-burger",
+    "name": "Black bean burger",
+    "group": "burgers",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 35,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "comfortable",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "black-beans",
+        "grams": 140
+      },
+      {
+        "slug": "burger-bun",
+        "grams": 55
+      },
+      {
+        "slug": "breadcrumbs",
+        "grams": 25
+      },
+      {
+        "slug": "eggs",
+        "grams": 15
+      },
+      {
+        "slug": "corn",
+        "grams": 25
+      },
+      {
+        "slug": "avocado",
+        "grams": 40
+      },
+      {
+        "slug": "romaine",
+        "grams": 15
+      },
+      {
+        "slug": "salsa",
+        "grams": 25
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 7
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      },
+      {
+        "slug": "chili-powder",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Drain the black beans and pat them very dry. Mash them, leaving some whole.",
+      "Mix in the breadcrumbs, beaten egg, corn, garlic, cumin, chili powder and salt. Shape into patties and chill for 10 minutes.",
+      "Cook in the oil for 5 minutes a side, until crisp outside and 160°F inside.",
+      "Toast the buns cut side down in a dry pan. Stack with the lettuce, patty, avocado and salsa."
+    ],
+    "tip": "Dry beans hold together. Wet beans make mush."
+  },
+  {
+    "id": 25,
+    "slug": "salmon-burger",
+    "name": "Pantry salmon burger",
+    "group": "burgers",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 25,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 4,
+    "ingredients": [
+      {
+        "slug": "canned-salmon",
+        "grams": 120
+      },
+      {
+        "slug": "burger-bun",
+        "grams": 55
+      },
+      {
+        "slug": "breadcrumbs",
+        "grams": 20
+      },
+      {
+        "slug": "eggs",
+        "grams": 20
+      },
+      {
+        "slug": "cabbage",
+        "grams": 50
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 30
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 6
+      },
+      {
+        "slug": "onion",
+        "grams": 15
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 7
+      },
+      {
+        "slug": "paprika",
+        "grams": 1
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Drain and flake the salmon. Mix with the breadcrumbs, beaten egg, finely chopped onion, paprika and black pepper. Shape into patties.",
+      "Cook in the oil for 4 minutes a side, until golden and 160°F inside.",
+      "Shred the cabbage and toss with the yogurt and lime juice.",
+      "Toast the buns cut side down in a dry pan. Stack with the patty and slaw."
+    ],
+    "tip": "Flip these once, with a wide spatula. They are more delicate than beef."
+  }
+]

@@ -1,0 +1,2517 @@
+[
+  {
+    "id": 1,
+    "slug": "parboiled-rice",
+    "name": "Parboiled rice",
+    "tab": "grains",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Rice, white, long-grain, parboiled, enriched, dry",
+    "search_term": "parboiled rice",
+    "must_include": [
+      "parboiled"
+    ],
+    "must_exclude": [
+      "cereal",
+      "mix",
+      "microwave"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 2,
+    "slug": "white-rice",
+    "name": "White rice",
+    "tab": "grains",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Rice, white, long-grain, regular, raw, enriched",
+    "search_term": "long grain white rice",
+    "must_include": [
+      "rice",
+      "white"
+    ],
+    "must_exclude": [
+      "cereal",
+      "mix",
+      "cake",
+      "microwave",
+      "ready"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 3,
+    "slug": "brown-rice",
+    "name": "Brown rice",
+    "tab": "grains",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Rice, brown, long-grain, raw",
+    "search_term": "long grain brown rice",
+    "must_include": [
+      "brown",
+      "rice"
+    ],
+    "must_exclude": [
+      "cereal",
+      "mix",
+      "cake",
+      "microwave",
+      "ready"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 4,
+    "slug": "rolled-oats",
+    "name": "Rolled oats",
+    "tab": "grains",
+    "allergens": [
+      "wheat"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Cereals, oats, regular and quick, not fortified, dry",
+    "search_term": "old fashioned rolled oats",
+    "must_include": [
+      "oats"
+    ],
+    "must_exclude": [
+      "cookie",
+      "bar",
+      "granola",
+      "instant"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 5,
+    "slug": "quinoa",
+    "name": "Quinoa",
+    "tab": "grains",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Quinoa, uncooked",
+    "search_term": "quinoa",
+    "must_include": [
+      "quinoa"
+    ],
+    "must_exclude": [
+      "mix",
+      "chips",
+      "microwave",
+      "salad"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 6,
+    "slug": "spaghetti",
+    "name": "Spaghetti",
+    "tab": "grains",
+    "allergens": [
+      "wheat"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Pasta, dry, enriched",
+    "search_term": "spaghetti pasta",
+    "must_include": [
+      "spaghetti"
+    ],
+    "must_exclude": [
+      "sauce",
+      "squash",
+      "canned",
+      "gluten"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 7,
+    "slug": "whole-wheat-pasta",
+    "name": "Whole wheat pasta",
+    "tab": "grains",
+    "allergens": [
+      "wheat"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Pasta, whole-wheat, dry",
+    "search_term": "whole wheat pasta",
+    "must_include": [
+      "whole",
+      "wheat"
+    ],
+    "must_exclude": [
+      "sauce",
+      "meal"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 8,
+    "slug": "whole-wheat-tortilla",
+    "name": "Whole wheat tortillas",
+    "tab": "grains",
+    "allergens": [
+      "wheat",
+      "soy"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Tortillas, ready-to-bake or -fry, whole wheat",
+    "search_term": "whole wheat tortillas",
+    "must_include": [
+      "tortilla",
+      "wheat"
+    ],
+    "must_exclude": [
+      "chips",
+      "corn"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 9,
+    "slug": "corn-tortilla",
+    "name": "Corn tortillas",
+    "tab": "grains",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Tortillas, ready-to-bake or -fry, corn",
+    "search_term": "corn tortillas",
+    "must_include": [
+      "corn",
+      "tortilla"
+    ],
+    "must_exclude": [
+      "chips",
+      "flour"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 10,
+    "slug": "burger-bun",
+    "name": "Burger buns",
+    "tab": "grains",
+    "allergens": [
+      "wheat",
+      "soy",
+      "milk",
+      "eggs",
+      "sesame"
+    ],
+    "diets": [
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Rolls, hamburger or hotdog, plain",
+    "search_term": "hamburger buns",
+    "must_include": [
+      "bun"
+    ],
+    "must_exclude": [
+      "hot dog",
+      "slider"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 11,
+    "slug": "naan",
+    "name": "Naan",
+    "tab": "grains",
+    "allergens": [
+      "wheat",
+      "milk",
+      "eggs",
+      "soy"
+    ],
+    "diets": [
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Bread, naan, plain, commercially prepared, refrigerated",
+    "search_term": "naan bread",
+    "must_include": [
+      "naan"
+    ],
+    "must_exclude": [
+      "chips",
+      "garlic"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 12,
+    "slug": "whole-wheat-pita",
+    "name": "Whole wheat pita",
+    "tab": "grains",
+    "allergens": [
+      "wheat",
+      "soy"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Bread, pita, whole-wheat",
+    "search_term": "whole wheat pita bread",
+    "must_include": [
+      "pita",
+      "wheat"
+    ],
+    "must_exclude": [
+      "chips"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 13,
+    "slug": "breadcrumbs",
+    "name": "Plain breadcrumbs",
+    "tab": "grains",
+    "allergens": [
+      "wheat",
+      "soy",
+      "milk",
+      "eggs",
+      "sesame"
+    ],
+    "diets": [
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Bread, crumbs, dry, grated, plain",
+    "search_term": "plain bread crumbs",
+    "must_include": [
+      "crumbs"
+    ],
+    "must_exclude": [
+      "italian",
+      "panko"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 14,
+    "slug": "yeast",
+    "name": "Active dry yeast",
+    "tab": "grains",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Leavening agents, yeast, baker's, active dry",
+    "search_term": "active dry yeast",
+    "must_include": [
+      "yeast"
+    ],
+    "must_exclude": [
+      "nutritional"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 15,
+    "slug": "chicken-breast",
+    "name": "Chicken breast",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 165,
+    "usda_name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "search_term": "boneless skinless chicken breast",
+    "must_include": [
+      "chicken",
+      "breast"
+    ],
+    "must_exclude": [
+      "breaded",
+      "cooked",
+      "deli",
+      "canned",
+      "nugget",
+      "sausage"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 16,
+    "slug": "chicken-thigh",
+    "name": "Boneless chicken thighs",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 165,
+    "usda_name": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+    "search_term": "boneless skinless chicken thighs",
+    "must_include": [
+      "chicken",
+      "thigh"
+    ],
+    "must_exclude": [
+      "breaded",
+      "cooked"
+    ],
+    "substitute": "chicken-breast"
+  },
+  {
+    "id": 17,
+    "slug": "chicken-gizzard",
+    "name": "Chicken gizzards",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 165,
+    "usda_name": "Chicken, gizzard, all classes, raw",
+    "search_term": "chicken gizzards",
+    "must_include": [
+      "gizzard"
+    ],
+    "must_exclude": [
+      "pet",
+      "cooked"
+    ],
+    "substitute": "chicken-thigh"
+  },
+  {
+    "id": 18,
+    "slug": "ground-chicken",
+    "name": "Ground chicken",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 165,
+    "usda_name": "Chicken, ground, raw",
+    "search_term": "ground chicken",
+    "must_include": [
+      "ground",
+      "chicken"
+    ],
+    "must_exclude": [
+      "patties",
+      "cooked",
+      "sausage"
+    ],
+    "substitute": "ground-turkey"
+  },
+  {
+    "id": 19,
+    "slug": "ground-turkey",
+    "name": "Ground turkey",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 165,
+    "usda_name": "Turkey, Ground, raw",
+    "search_term": "ground turkey",
+    "must_include": [
+      "ground",
+      "turkey"
+    ],
+    "must_exclude": [
+      "patties",
+      "cooked",
+      "sausage"
+    ],
+    "substitute": "ground-chicken"
+  },
+  {
+    "id": 20,
+    "slug": "ground-beef",
+    "name": "Ground beef, 90% lean",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 160,
+    "usda_name": "Beef, ground, 90% lean meat / 10% fat, raw",
+    "search_term": "ground beef 90 lean",
+    "must_include": [
+      "ground",
+      "beef"
+    ],
+    "must_exclude": [
+      "patties",
+      "cooked",
+      "plant"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 21,
+    "slug": "stewing-beef",
+    "name": "Stewing beef",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 145,
+    "usda_name": "Beef, chuck for stew, separable lean and fat, all grades, raw",
+    "search_term": "beef stew meat",
+    "must_include": [
+      "beef",
+      "stew"
+    ],
+    "must_exclude": [
+      "canned",
+      "cooked",
+      "soup"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 22,
+    "slug": "beef-strips",
+    "name": "Beef round steak",
+    "tab": "meat",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 145,
+    "usda_name": "Beef, round, top round steak, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+    "search_term": "top round steak",
+    "must_include": [
+      "round"
+    ],
+    "must_exclude": [
+      "cooked",
+      "jerky",
+      "ground"
+    ],
+    "substitute": "stewing-beef"
+  },
+  {
+    "id": 23,
+    "slug": "salmon",
+    "name": "Salmon fillet",
+    "tab": "seafood",
+    "allergens": [
+      "fish"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 145,
+    "usda_name": "Fish, salmon, Atlantic, farmed, raw",
+    "search_term": "salmon fillet",
+    "must_include": [
+      "salmon"
+    ],
+    "must_exclude": [
+      "smoked",
+      "canned",
+      "burger",
+      "breaded"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 24,
+    "slug": "canned-salmon",
+    "name": "Canned salmon",
+    "tab": "seafood",
+    "allergens": [
+      "fish"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Fish, salmon, pink, canned, drained solids, without skin and bones",
+    "search_term": "canned pink salmon",
+    "must_include": [
+      "salmon"
+    ],
+    "must_exclude": [
+      "fillet",
+      "smoked",
+      "pet"
+    ],
+    "substitute": "canned-tuna"
+  },
+  {
+    "id": 25,
+    "slug": "canned-tuna",
+    "name": "Canned tuna in water",
+    "tab": "seafood",
+    "allergens": [
+      "fish",
+      "soy"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Fish, tuna, light, canned in water, drained solids",
+    "search_term": "chunk light tuna in water",
+    "must_include": [
+      "tuna",
+      "water"
+    ],
+    "must_exclude": [
+      "oil",
+      "salad",
+      "kit",
+      "pet"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 26,
+    "slug": "shrimp",
+    "name": "Raw shrimp",
+    "tab": "seafood",
+    "allergens": [
+      "shellfish"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "pescatarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 145,
+    "usda_name": "Crustaceans, shrimp, raw",
+    "search_term": "raw peeled shrimp",
+    "must_include": [
+      "shrimp",
+      "raw"
+    ],
+    "must_exclude": [
+      "breaded",
+      "cooked",
+      "ring"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 27,
+    "slug": "eggs",
+    "name": "Eggs",
+    "tab": "dairy_eggs",
+    "allergens": [
+      "eggs"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": 160,
+    "usda_name": "Egg, whole, raw, fresh",
+    "search_term": "large eggs",
+    "must_include": [
+      "eggs"
+    ],
+    "must_exclude": [
+      "noodle",
+      "substitute",
+      "liquid",
+      "plastic",
+      "boiled"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 28,
+    "slug": "milk",
+    "name": "2% milk",
+    "tab": "dairy_eggs",
+    "allergens": [
+      "milk"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+    "search_term": "2% reduced fat milk",
+    "must_include": [
+      "milk"
+    ],
+    "must_exclude": [
+      "chocolate",
+      "almond",
+      "oat",
+      "powder",
+      "lactose"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 29,
+    "slug": "greek-yogurt",
+    "name": "Plain nonfat Greek yogurt",
+    "tab": "dairy_eggs",
+    "allergens": [
+      "milk"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Yogurt, Greek, plain, nonfat",
+    "search_term": "plain nonfat greek yogurt",
+    "must_include": [
+      "greek",
+      "plain"
+    ],
+    "must_exclude": [
+      "vanilla",
+      "drink",
+      "strawberry"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 30,
+    "slug": "cheddar",
+    "name": "Shredded cheddar",
+    "tab": "dairy_eggs",
+    "allergens": [
+      "milk"
+    ],
+    "diets": [
+      "gluten_free",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Cheese, cheddar",
+    "search_term": "shredded cheddar cheese",
+    "must_include": [
+      "cheddar"
+    ],
+    "must_exclude": [
+      "cracker",
+      "sauce",
+      "vegan"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 31,
+    "slug": "mozzarella",
+    "name": "Shredded mozzarella",
+    "tab": "dairy_eggs",
+    "allergens": [
+      "milk"
+    ],
+    "diets": [
+      "gluten_free",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Cheese, mozzarella, part skim milk",
+    "search_term": "shredded mozzarella cheese",
+    "must_include": [
+      "mozzarella"
+    ],
+    "must_exclude": [
+      "sticks",
+      "breaded",
+      "vegan",
+      "fresh"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 32,
+    "slug": "butter",
+    "name": "Butter",
+    "tab": "dairy_eggs",
+    "allergens": [
+      "milk"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Butter, salted",
+    "search_term": "salted butter sticks",
+    "must_include": [
+      "butter"
+    ],
+    "must_exclude": [
+      "peanut",
+      "almond",
+      "vegan",
+      "cookie",
+      "margarine"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 33,
+    "slug": "tofu",
+    "name": "Firm tofu",
+    "tab": "beans_soy",
+    "allergens": [
+      "soy"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Tofu, raw, firm, prepared with calcium sulfate",
+    "search_term": "firm tofu",
+    "must_include": [
+      "tofu",
+      "firm"
+    ],
+    "must_exclude": [
+      "silken",
+      "baked",
+      "fried"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 34,
+    "slug": "lentils",
+    "name": "Dry lentils",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Lentils, raw",
+    "search_term": "dry lentils",
+    "must_include": [
+      "lentils"
+    ],
+    "must_exclude": [
+      "soup",
+      "canned",
+      "chips"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 35,
+    "slug": "split-peas",
+    "name": "Dry split peas",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peas, green, split, mature seeds, raw",
+    "search_term": "dry green split peas",
+    "must_include": [
+      "split",
+      "peas"
+    ],
+    "must_exclude": [
+      "soup"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 36,
+    "slug": "black-eyed-peas",
+    "name": "Dry black-eyed peas",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",
+    "search_term": "dry black eyed peas",
+    "must_include": [
+      "black",
+      "eye"
+    ],
+    "must_exclude": [
+      "canned",
+      "frozen"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 37,
+    "slug": "black-beans",
+    "name": "Canned black beans",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Beans, black, mature seeds, canned, low sodium",
+    "search_term": "canned black beans low sodium",
+    "must_include": [
+      "black",
+      "beans"
+    ],
+    "must_exclude": [
+      "dry",
+      "soup",
+      "refried",
+      "chips"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 38,
+    "slug": "kidney-beans",
+    "name": "Canned kidney beans",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Beans, kidney, red, mature seeds, canned, drained solids",
+    "search_term": "canned kidney beans",
+    "must_include": [
+      "kidney",
+      "beans"
+    ],
+    "must_exclude": [
+      "dry",
+      "soup"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 39,
+    "slug": "chickpeas",
+    "name": "Canned chickpeas",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
+    "search_term": "canned garbanzo beans",
+    "must_include": [
+      "garbanzo"
+    ],
+    "must_exclude": [
+      "dry",
+      "snack",
+      "roasted"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 40,
+    "slug": "white-beans",
+    "name": "Canned white beans",
+    "tab": "beans_soy",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Beans, white, mature seeds, canned",
+    "search_term": "canned cannellini beans",
+    "must_include": [
+      "cannellini"
+    ],
+    "must_exclude": [
+      "dry",
+      "soup"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 41,
+    "slug": "onion",
+    "name": "Yellow onion",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Onions, raw",
+    "search_term": "yellow onion",
+    "must_include": [
+      "onion"
+    ],
+    "must_exclude": [
+      "ring",
+      "powder",
+      "dip",
+      "soup",
+      "green"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 42,
+    "slug": "red-pepper",
+    "name": "Red bell pepper",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peppers, sweet, red, raw",
+    "search_term": "red bell pepper",
+    "must_include": [
+      "red",
+      "pepper"
+    ],
+    "must_exclude": [
+      "crushed",
+      "roasted",
+      "flakes",
+      "sauce"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 43,
+    "slug": "green-pepper",
+    "name": "Green bell pepper",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peppers, sweet, green, raw",
+    "search_term": "green bell pepper",
+    "must_include": [
+      "green",
+      "pepper"
+    ],
+    "must_exclude": [
+      "sauce",
+      "canned"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 44,
+    "slug": "scotch-bonnet",
+    "name": "Scotch bonnet pepper",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peppers, hot chili, red, raw",
+    "search_term": "scotch bonnet pepper",
+    "must_include": [
+      "scotch",
+      "bonnet"
+    ],
+    "must_exclude": [
+      "sauce",
+      "powder"
+    ],
+    "substitute": "habanero"
+  },
+  {
+    "id": 45,
+    "slug": "habanero",
+    "name": "Habanero pepper",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peppers, hot chili, red, raw",
+    "search_term": "habanero pepper",
+    "must_include": [
+      "habanero"
+    ],
+    "must_exclude": [
+      "sauce",
+      "powder",
+      "salsa"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 46,
+    "slug": "tomato",
+    "name": "Tomatoes",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Tomatoes, red, ripe, raw, year round average",
+    "search_term": "roma tomatoes",
+    "must_include": [
+      "tomato"
+    ],
+    "must_exclude": [
+      "canned",
+      "sauce",
+      "paste",
+      "dried"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 47,
+    "slug": "canned-tomatoes",
+    "name": "Canned diced tomatoes",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Tomatoes, red, ripe, canned, packed in tomato juice",
+    "search_term": "canned diced tomatoes",
+    "must_include": [
+      "diced",
+      "tomatoes"
+    ],
+    "must_exclude": [
+      "chilies",
+      "fresh",
+      "soup"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 48,
+    "slug": "tomato-paste",
+    "name": "Tomato paste",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Tomato products, canned, paste, without salt added",
+    "search_term": "tomato paste",
+    "must_include": [
+      "tomato",
+      "paste"
+    ],
+    "must_exclude": [
+      "sauce"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 49,
+    "slug": "garlic",
+    "name": "Garlic",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Garlic, raw",
+    "search_term": "fresh garlic bulb",
+    "must_include": [
+      "garlic"
+    ],
+    "must_exclude": [
+      "powder",
+      "bread",
+      "salt",
+      "minced"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 50,
+    "slug": "ginger",
+    "name": "Fresh ginger",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Ginger root, raw",
+    "search_term": "fresh ginger root",
+    "must_include": [
+      "ginger"
+    ],
+    "must_exclude": [
+      "ale",
+      "ground",
+      "candied",
+      "snap",
+      "tea"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 51,
+    "slug": "carrot",
+    "name": "Carrots",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Carrots, raw",
+    "search_term": "whole carrots",
+    "must_include": [
+      "carrots"
+    ],
+    "must_exclude": [
+      "cake",
+      "juice",
+      "canned",
+      "peas"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 52,
+    "slug": "potato",
+    "name": "Potatoes",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Potatoes, flesh and skin, raw",
+    "search_term": "russet potatoes",
+    "must_include": [
+      "potato"
+    ],
+    "must_exclude": [
+      "chips",
+      "sweet",
+      "mashed",
+      "fries",
+      "instant"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 53,
+    "slug": "sweet-potato",
+    "name": "Sweet potatoes",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Sweet potato, raw, unprepared",
+    "search_term": "sweet potatoes",
+    "must_include": [
+      "sweet",
+      "potato"
+    ],
+    "must_exclude": [
+      "fries",
+      "chips",
+      "canned",
+      "pie"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 54,
+    "slug": "spinach",
+    "name": "Spinach",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Spinach, raw",
+    "search_term": "fresh spinach",
+    "must_include": [
+      "spinach"
+    ],
+    "must_exclude": [
+      "dip",
+      "canned",
+      "creamed"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 55,
+    "slug": "broccoli",
+    "name": "Broccoli",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Broccoli, raw",
+    "search_term": "fresh broccoli",
+    "must_include": [
+      "broccoli"
+    ],
+    "must_exclude": [
+      "cheese",
+      "soup",
+      "rice"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 56,
+    "slug": "cabbage",
+    "name": "Green cabbage",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Cabbage, raw",
+    "search_term": "green cabbage",
+    "must_include": [
+      "cabbage"
+    ],
+    "must_exclude": [
+      "red",
+      "slaw",
+      "kimchi"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 57,
+    "slug": "romaine",
+    "name": "Romaine lettuce",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Lettuce, cos or romaine, raw",
+    "search_term": "romaine lettuce hearts",
+    "must_include": [
+      "romaine"
+    ],
+    "must_exclude": [
+      "kit",
+      "salad"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 58,
+    "slug": "cucumber",
+    "name": "Cucumber",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Cucumber, with peel, raw",
+    "search_term": "cucumber",
+    "must_include": [
+      "cucumber"
+    ],
+    "must_exclude": [
+      "pickle",
+      "water",
+      "dressing"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 59,
+    "slug": "mushrooms",
+    "name": "White mushrooms",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Mushrooms, white, raw",
+    "search_term": "white mushrooms",
+    "must_include": [
+      "mushroom"
+    ],
+    "must_exclude": [
+      "canned",
+      "soup",
+      "sauce"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 60,
+    "slug": "green-beans",
+    "name": "Green beans",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Beans, snap, green, raw",
+    "search_term": "fresh green beans",
+    "must_include": [
+      "green",
+      "beans"
+    ],
+    "must_exclude": [
+      "canned",
+      "casserole"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 61,
+    "slug": "peas-carrots",
+    "name": "Frozen peas and carrots",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peas and carrots, frozen, unprepared",
+    "search_term": "frozen peas and carrots",
+    "must_include": [
+      "peas",
+      "carrots"
+    ],
+    "must_exclude": [
+      "canned"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 62,
+    "slug": "corn",
+    "name": "Frozen corn",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared",
+    "search_term": "frozen corn",
+    "must_include": [
+      "corn"
+    ],
+    "must_exclude": [
+      "dog",
+      "creamed",
+      "cob",
+      "chip"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 63,
+    "slug": "plantain",
+    "name": "Ripe plantain",
+    "tab": "vegetables",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Plantains, yellow, raw",
+    "search_term": "plantain",
+    "must_include": [
+      "plantain"
+    ],
+    "must_exclude": [
+      "chips",
+      "frozen"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 64,
+    "slug": "avocado",
+    "name": "Avocado",
+    "tab": "fruit",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Avocados, raw, all commercial varieties",
+    "search_term": "avocado",
+    "must_include": [
+      "avocado"
+    ],
+    "must_exclude": [
+      "oil",
+      "dip",
+      "guacamole"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 65,
+    "slug": "banana",
+    "name": "Banana",
+    "tab": "fruit",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Bananas, raw",
+    "search_term": "bananas",
+    "must_include": [
+      "banana"
+    ],
+    "must_exclude": [
+      "chips",
+      "bread",
+      "pepper"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 66,
+    "slug": "blueberries",
+    "name": "Frozen blueberries",
+    "tab": "fruit",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Blueberries, frozen, unsweetened",
+    "search_term": "frozen blueberries",
+    "must_include": [
+      "blueberries"
+    ],
+    "must_exclude": [
+      "waffle",
+      "muffin",
+      "juice"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 67,
+    "slug": "lime-juice",
+    "name": "Lime juice",
+    "tab": "fruit",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Lime juice, raw",
+    "search_term": "lime juice",
+    "must_include": [
+      "lime",
+      "juice"
+    ],
+    "must_exclude": [
+      "drink",
+      "soda",
+      "margarita"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 68,
+    "slug": "coconut-milk",
+    "name": "Canned coconut milk",
+    "tab": "sauces_extras",
+    "allergens": [
+      "tree_nuts"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Nuts, coconut milk, canned, liquid (expressed from grated meat and water)",
+    "search_term": "canned coconut milk",
+    "must_include": [
+      "coconut",
+      "milk"
+    ],
+    "must_exclude": [
+      "drink",
+      "sweetened",
+      "lite",
+      "carton"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 69,
+    "slug": "soy-sauce",
+    "name": "Soy sauce",
+    "tab": "sauces_extras",
+    "allergens": [
+      "soy",
+      "wheat"
+    ],
+    "diets": [
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Soy sauce made from soy and wheat (shoyu)",
+    "search_term": "soy sauce",
+    "must_include": [
+      "soy",
+      "sauce"
+    ],
+    "must_exclude": [
+      "teriyaki",
+      "gluten"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 70,
+    "slug": "salsa",
+    "name": "Salsa",
+    "tab": "sauces_extras",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Sauce, salsa, ready-to-serve",
+    "search_term": "mild salsa",
+    "must_include": [
+      "salsa"
+    ],
+    "must_exclude": [
+      "chips",
+      "con queso",
+      "dip"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 71,
+    "slug": "bbq-sauce",
+    "name": "Barbecue sauce",
+    "tab": "sauces_extras",
+    "allergens": [
+      "fish",
+      "soy",
+      "wheat"
+    ],
+    "diets": [
+      "pescatarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Sauce, barbecue",
+    "search_term": "barbecue sauce",
+    "must_include": [
+      "sauce"
+    ],
+    "must_exclude": [
+      "chips",
+      "chicken",
+      "pork"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 72,
+    "slug": "marinara",
+    "name": "Marinara sauce",
+    "tab": "sauces_extras",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Sauce, pasta, spaghetti/marinara, ready-to-serve",
+    "search_term": "marinara sauce",
+    "must_include": [
+      "marinara"
+    ],
+    "must_exclude": [
+      "meat",
+      "vodka",
+      "alfredo"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 73,
+    "slug": "peanut-butter",
+    "name": "Peanut butter",
+    "tab": "sauces_extras",
+    "allergens": [
+      "peanuts"
+    ],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Peanut butter, smooth style, with salt",
+    "search_term": "creamy peanut butter",
+    "must_include": [
+      "peanut",
+      "butter"
+    ],
+    "must_exclude": [
+      "cookie",
+      "cup",
+      "powder",
+      "cereal"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 74,
+    "slug": "honey",
+    "name": "Honey",
+    "tab": "sauces_extras",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Honey",
+    "search_term": "honey",
+    "must_include": [
+      "honey"
+    ],
+    "must_exclude": [
+      "mustard",
+      "cereal",
+      "roasted",
+      "graham"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 75,
+    "slug": "chia-seeds",
+    "name": "Chia seeds",
+    "tab": "sauces_extras",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": false,
+    "safe_temp_f": null,
+    "usda_name": "Seeds, chia seeds, dried",
+    "search_term": "chia seeds",
+    "must_include": [
+      "chia"
+    ],
+    "must_exclude": [
+      "pudding",
+      "drink",
+      "bar"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 76,
+    "slug": "vegetable-oil",
+    "name": "Vegetable oil",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Oil, canola",
+    "search_term": "canola oil",
+    "must_include": [
+      "oil"
+    ],
+    "must_exclude": [
+      "spray",
+      "motor"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 77,
+    "slug": "salt",
+    "name": "Salt",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Salt, table",
+    "search_term": "table salt",
+    "must_include": [
+      "salt"
+    ],
+    "must_exclude": [
+      "bath",
+      "garlic",
+      "ice"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 78,
+    "slug": "black-pepper",
+    "name": "Black pepper",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, pepper, black",
+    "search_term": "ground black pepper",
+    "must_include": [
+      "black",
+      "pepper"
+    ],
+    "must_exclude": [
+      "sauce"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 79,
+    "slug": "sugar",
+    "name": "Sugar",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Sugars, granulated",
+    "search_term": "granulated sugar",
+    "must_include": [
+      "sugar"
+    ],
+    "must_exclude": [
+      "cookie",
+      "brown",
+      "free"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 80,
+    "slug": "flour",
+    "name": "All-purpose flour",
+    "tab": "pantry",
+    "allergens": [
+      "wheat"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Wheat flour, white, all-purpose, enriched, bleached",
+    "search_term": "all purpose flour",
+    "must_include": [
+      "flour"
+    ],
+    "must_exclude": [
+      "tortilla",
+      "almond",
+      "gluten"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 81,
+    "slug": "stock-cube",
+    "name": "Vegetable stock cube",
+    "tab": "pantry",
+    "allergens": [
+      "wheat",
+      "soy",
+      "milk"
+    ],
+    "diets": [
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Soup, vegetable broth or bouillon, dry",
+    "search_term": "vegetable bouillon cubes",
+    "must_include": [
+      "bouillon"
+    ],
+    "must_exclude": [
+      "chicken",
+      "beef"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 82,
+    "slug": "curry-powder",
+    "name": "Curry powder",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, curry powder",
+    "search_term": "curry powder",
+    "must_include": [
+      "curry"
+    ],
+    "must_exclude": [
+      "sauce",
+      "paste"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 83,
+    "slug": "thyme",
+    "name": "Dried thyme",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, thyme, dried",
+    "search_term": "dried thyme",
+    "must_include": [
+      "thyme"
+    ],
+    "must_exclude": [
+      "fresh"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 84,
+    "slug": "paprika",
+    "name": "Paprika",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, paprika",
+    "search_term": "paprika",
+    "must_include": [
+      "paprika"
+    ],
+    "must_exclude": [
+      "chips"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 85,
+    "slug": "cumin",
+    "name": "Ground cumin",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, cumin seed",
+    "search_term": "ground cumin",
+    "must_include": [
+      "cumin"
+    ],
+    "must_exclude": [
+      "seed"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 86,
+    "slug": "chili-powder",
+    "name": "Chili powder",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, chili powder",
+    "search_term": "chili powder",
+    "must_include": [
+      "chili",
+      "powder"
+    ],
+    "must_exclude": [
+      "kit"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 87,
+    "slug": "garlic-powder",
+    "name": "Garlic powder",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, garlic powder",
+    "search_term": "garlic powder",
+    "must_include": [
+      "garlic",
+      "powder"
+    ],
+    "must_exclude": [
+      "salt"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 88,
+    "slug": "cinnamon",
+    "name": "Ground cinnamon",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, cinnamon, ground",
+    "search_term": "ground cinnamon",
+    "must_include": [
+      "cinnamon"
+    ],
+    "must_exclude": [
+      "cereal",
+      "roll"
+    ],
+    "substitute": null
+  },
+  {
+    "id": 89,
+    "slug": "oregano",
+    "name": "Dried oregano",
+    "tab": "pantry",
+    "allergens": [],
+    "diets": [
+      "gluten_free",
+      "halal",
+      "kosher",
+      "pescatarian",
+      "vegan",
+      "vegetarian"
+    ],
+    "is_pantry": true,
+    "safe_temp_f": null,
+    "usda_name": "Spices, oregano, dried",
+    "search_term": "dried oregano",
+    "must_include": [
+      "oregano"
+    ],
+    "must_exclude": [
+      "fresh"
+    ],
+    "substitute": null
+  }
+]

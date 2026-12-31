@@ -1,0 +1,291 @@
+[
+  {
+    "id": 35,
+    "slug": "microwave-egg-mug",
+    "name": "Cheesy egg and spinach mug",
+    "group": "quick",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "minutes": 5,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "eggs",
+        "grams": 150
+      },
+      {
+        "slug": "milk",
+        "grams": 30
+      },
+      {
+        "slug": "cheddar",
+        "grams": 25
+      },
+      {
+        "slug": "spinach",
+        "grams": 25
+      },
+      {
+        "slug": "tomato",
+        "grams": 40
+      },
+      {
+        "slug": "whole-wheat-tortilla",
+        "grams": 45
+      },
+      {
+        "slug": "black-pepper",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Beat the eggs, milk and black pepper in a large microwave-safe mug.",
+      "Stir in the chopped spinach, tomato and cheddar.",
+      "Microwave for 45 seconds, stir, then continue in 20-second bursts until fully set and 160°F.",
+      "Warm the tortilla for 15 seconds and serve it alongside."
+    ],
+    "tip": "Stop to stir. Eggs left alone in a microwave go rubbery at the edges."
+  },
+  {
+    "id": 36,
+    "slug": "microwave-loaded-sweet-potato",
+    "name": "Loaded sweet potato",
+    "group": "quick",
+    "cuisine": "Tex-Mex",
+    "meal_type": "main",
+    "minutes": 12,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "sweet-potato",
+        "grams": 250
+      },
+      {
+        "slug": "black-beans",
+        "grams": 120
+      },
+      {
+        "slug": "greek-yogurt",
+        "grams": 50
+      },
+      {
+        "slug": "salsa",
+        "grams": 50
+      },
+      {
+        "slug": "cheddar",
+        "grams": 20
+      },
+      {
+        "slug": "chili-powder",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Prick the sweet potato all over. Microwave for 6 to 9 minutes, turning halfway, until soft.",
+      "Mix the drained black beans with the chili powder and microwave for 1 minute.",
+      "Split the sweet potato and fill it with the beans, cheddar, salsa and yogurt."
+    ],
+    "tip": "Don't skip the pricking. Steam needs a way out."
+  },
+  {
+    "id": 37,
+    "slug": "microwave-tuna-rice-bowl",
+    "name": "Tuna rice bowl",
+    "group": "quick",
+    "cuisine": "Japanese-inspired",
+    "meal_type": "main",
+    "minutes": 20,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "canned-tuna",
+        "grams": 110
+      },
+      {
+        "slug": "white-rice",
+        "grams": 70
+      },
+      {
+        "slug": "cucumber",
+        "grams": 70
+      },
+      {
+        "slug": "carrot",
+        "grams": 40
+      },
+      {
+        "slug": "avocado",
+        "grams": 40
+      },
+      {
+        "slug": "soy-sauce",
+        "grams": 10
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 5
+      }
+    ],
+    "steps": [
+      "Put the rinsed rice and twice its volume of water in a deep microwave-safe bowl. Cover loosely and microwave for 12 to 15 minutes, until tender. Rest for 3 minutes.",
+      "Mix the drained tuna with the soy sauce and lime juice.",
+      "Top the rice with the tuna, sliced cucumber, grated carrot and avocado."
+    ],
+    "tip": "Use a bowl twice as big as you think you need. Rice boils over."
+  },
+  {
+    "id": 38,
+    "slug": "peanut-butter-banana-oatmeal",
+    "name": "Peanut butter banana oatmeal",
+    "group": "quick",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "minutes": 5,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "rolled-oats",
+        "grams": 60
+      },
+      {
+        "slug": "milk",
+        "grams": 240
+      },
+      {
+        "slug": "banana",
+        "grams": 100
+      },
+      {
+        "slug": "peanut-butter",
+        "grams": 20
+      },
+      {
+        "slug": "cinnamon",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Stir the oats, milk and cinnamon together in a deep microwave-safe bowl.",
+      "Microwave for 2 minutes, stir, then cook for 30 to 60 seconds more.",
+      "Mash in half the banana. Top with the rest and the peanut butter."
+    ],
+    "tip": "Half the banana goes in, half goes on top. No sugar needed."
+  },
+  {
+    "id": 39,
+    "slug": "microwave-bean-quesadilla",
+    "name": "Bean and cheese quesadilla",
+    "group": "quick",
+    "cuisine": "Tex-Mex",
+    "meal_type": "main",
+    "minutes": 6,
+    "equipment": [
+      "microwave"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "whole-wheat-tortilla",
+        "grams": 90
+      },
+      {
+        "slug": "black-beans",
+        "grams": 90
+      },
+      {
+        "slug": "cheddar",
+        "grams": 45
+      },
+      {
+        "slug": "corn",
+        "grams": 30
+      },
+      {
+        "slug": "salsa",
+        "grams": 50
+      },
+      {
+        "slug": "cumin",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Drain the black beans and roughly mash them with the cumin.",
+      "Spread them over half of each tortilla. Add the corn and cheddar and fold over.",
+      "Microwave for 60 to 90 seconds, until the cheddar melts. Rest for 1 minute, cut and serve with the salsa."
+    ],
+    "tip": "Set it on a paper towel so the bottom doesn't go soft."
+  },
+  {
+    "id": 40,
+    "slug": "peanut-noodles",
+    "name": "Ten-minute peanut noodles",
+    "group": "quick",
+    "cuisine": "Asian-inspired",
+    "meal_type": "main",
+    "minutes": 12,
+    "equipment": [
+      "stovetop"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "spaghetti",
+        "grams": 80
+      },
+      {
+        "slug": "peanut-butter",
+        "grams": 30
+      },
+      {
+        "slug": "soy-sauce",
+        "grams": 14
+      },
+      {
+        "slug": "honey",
+        "grams": 5
+      },
+      {
+        "slug": "lime-juice",
+        "grams": 8
+      },
+      {
+        "slug": "carrot",
+        "grams": 50
+      },
+      {
+        "slug": "cabbage",
+        "grams": 60
+      },
+      {
+        "slug": "garlic",
+        "grams": 3
+      }
+    ],
+    "steps": [
+      "Boil the spaghetti until tender. Save a cup of the water, then drain.",
+      "Whisk the peanut butter, soy sauce, honey, lime juice and grated garlic with enough of the hot water to make a smooth sauce.",
+      "Toss the spaghetti with the sauce, shredded cabbage and grated carrot."
+    ],
+    "tip": "Add the pasta water a spoonful at a time. The sauce loosens all at once."
+  }
+]

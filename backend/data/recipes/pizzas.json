@@ -1,0 +1,295 @@
+[
+  {
+    "id": 26,
+    "slug": "naan-margherita",
+    "name": "Naan flatbread margherita",
+    "group": "pizzas",
+    "cuisine": "Italian-inspired",
+    "meal_type": "main",
+    "minutes": 15,
+    "equipment": [
+      "oven"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "naan",
+        "grams": 100
+      },
+      {
+        "slug": "marinara",
+        "grams": 50
+      },
+      {
+        "slug": "mozzarella",
+        "grams": 65
+      },
+      {
+        "slug": "tomato",
+        "grams": 60
+      },
+      {
+        "slug": "spinach",
+        "grams": 20
+      },
+      {
+        "slug": "garlic",
+        "grams": 2
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 3
+      },
+      {
+        "slug": "oregano",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F.",
+      "Brush the naan with the oil and rub with the cut garlic. Spread with the marinara.",
+      "Top with the mozzarella, sliced tomato and oregano.",
+      "Bake for 9 to 11 minutes, until the edges are crisp and the cheese bubbles. Scatter the spinach on top."
+    ],
+    "tip": "Pat the tomato slices dry so the middle stays crisp."
+  },
+  {
+    "id": 27,
+    "slug": "bbq-chicken-flatbread",
+    "name": "Barbecue chicken flatbread",
+    "group": "pizzas",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 30,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "beginner",
+    "servings": 2,
+    "ingredients": [
+      {
+        "slug": "naan",
+        "grams": 95
+      },
+      {
+        "slug": "chicken-breast",
+        "grams": 100
+      },
+      {
+        "slug": "bbq-sauce",
+        "grams": 35
+      },
+      {
+        "slug": "mozzarella",
+        "grams": 45
+      },
+      {
+        "slug": "onion",
+        "grams": 25
+      },
+      {
+        "slug": "corn",
+        "grams": 25
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 3
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F.",
+      "Dice the chicken and cook it in the oil for 6 to 8 minutes, until it reaches 165°F. Toss with half the barbecue sauce.",
+      "Spread the rest of the sauce on the naan. Top with the mozzarella, chicken, thinly sliced onion and corn.",
+      "Bake for 9 to 11 minutes, until the edges are crisp."
+    ],
+    "tip": "Slice the onion paper thin so it cooks in the short bake."
+  },
+  {
+    "id": 28,
+    "slug": "sheet-pan-veggie-pizza",
+    "name": "Sheet pan veggie pizza",
+    "group": "pizzas",
+    "cuisine": "Italian-inspired",
+    "meal_type": "main",
+    "minutes": 100,
+    "equipment": [
+      "oven"
+    ],
+    "skill": "comfortable",
+    "servings": 6,
+    "ingredients": [
+      {
+        "slug": "flour",
+        "grams": 85
+      },
+      {
+        "slug": "yeast",
+        "grams": 1
+      },
+      {
+        "slug": "sugar",
+        "grams": 1
+      },
+      {
+        "slug": "marinara",
+        "grams": 60
+      },
+      {
+        "slug": "mozzarella",
+        "grams": 60
+      },
+      {
+        "slug": "mushrooms",
+        "grams": 40
+      },
+      {
+        "slug": "green-pepper",
+        "grams": 30
+      },
+      {
+        "slug": "onion",
+        "grams": 20
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "oregano",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Stir the flour, yeast, sugar and salt with enough warm water to make a soft, sticky dough. Knead for 5 minutes, cover and leave for 1 hour, until doubled.",
+      "Heat the oven to 475°F. Oil a sheet pan and stretch the dough to the edges.",
+      "Spread with the marinara, then add the mozzarella, mushrooms, green pepper, onion and oregano.",
+      "Bake for 16 to 20 minutes, until the bottom is browned and the cheese is spotted."
+    ],
+    "tip": "If the dough springs back, wait ten minutes and stretch it again."
+  },
+  {
+    "id": 29,
+    "slug": "sheet-pan-turkey-pizza",
+    "name": "Sheet pan turkey and pepper pizza",
+    "group": "pizzas",
+    "cuisine": "American",
+    "meal_type": "main",
+    "minutes": 105,
+    "equipment": [
+      "stovetop",
+      "oven"
+    ],
+    "skill": "comfortable",
+    "servings": 6,
+    "ingredients": [
+      {
+        "slug": "flour",
+        "grams": 85
+      },
+      {
+        "slug": "yeast",
+        "grams": 1
+      },
+      {
+        "slug": "sugar",
+        "grams": 1
+      },
+      {
+        "slug": "ground-turkey",
+        "grams": 70
+      },
+      {
+        "slug": "marinara",
+        "grams": 60
+      },
+      {
+        "slug": "mozzarella",
+        "grams": 50
+      },
+      {
+        "slug": "red-pepper",
+        "grams": 40
+      },
+      {
+        "slug": "onion",
+        "grams": 20
+      },
+      {
+        "slug": "vegetable-oil",
+        "grams": 8
+      },
+      {
+        "slug": "oregano",
+        "grams": 1
+      },
+      {
+        "slug": "garlic-powder",
+        "grams": 1
+      },
+      {
+        "slug": "salt",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Stir the flour, yeast, sugar and salt with enough warm water to make a soft, sticky dough. Knead for 5 minutes, cover and leave for 1 hour, until doubled.",
+      "Brown the turkey in a little of the oil with the garlic powder and oregano until it reaches 165°F.",
+      "Heat the oven to 475°F. Oil a sheet pan with the rest of the oil and stretch the dough to the edges.",
+      "Top with the marinara, mozzarella, turkey, red pepper and onion.",
+      "Bake for 16 to 20 minutes, until the bottom is browned."
+    ],
+    "tip": "Drain the turkey before it goes on, or the crust gets soggy."
+  },
+  {
+    "id": 30,
+    "slug": "air-fryer-pita-pizza",
+    "name": "Air fryer pita pizza",
+    "group": "pizzas",
+    "cuisine": "Italian-inspired",
+    "meal_type": "main",
+    "minutes": 10,
+    "equipment": [
+      "air_fryer"
+    ],
+    "skill": "beginner",
+    "servings": 1,
+    "ingredients": [
+      {
+        "slug": "whole-wheat-pita",
+        "grams": 64
+      },
+      {
+        "slug": "marinara",
+        "grams": 45
+      },
+      {
+        "slug": "mozzarella",
+        "grams": 60
+      },
+      {
+        "slug": "mushrooms",
+        "grams": 30
+      },
+      {
+        "slug": "green-pepper",
+        "grams": 25
+      },
+      {
+        "slug": "oregano",
+        "grams": 1
+      }
+    ],
+    "steps": [
+      "Air fry the plain pita at 375°F for 2 minutes to crisp it.",
+      "Spread with the marinara and add the mozzarella, thinly sliced mushrooms, green pepper and oregano.",
+      "Air fry for 4 to 5 minutes, until the cheese bubbles."
+    ],
+    "tip": "Press the toppings down so the fan doesn't blow them around."
+  }
+]
