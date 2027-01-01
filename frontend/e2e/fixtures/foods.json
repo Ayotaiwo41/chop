@@ -1,0 +1,1022 @@
+{
+ "ingredients": [
+  {
+   "slug": "parboiled-rice",
+   "name": "Parboiled rice",
+   "tab": "grains",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "white-rice",
+   "name": "White rice",
+   "tab": "grains",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "brown-rice",
+   "name": "Brown rice",
+   "tab": "grains",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "rolled-oats",
+   "name": "Rolled oats",
+   "tab": "grains",
+   "allergens": [
+    "wheat"
+   ],
+   "diets": [
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "quinoa",
+   "name": "Quinoa",
+   "tab": "grains",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "spaghetti",
+   "name": "Spaghetti",
+   "tab": "grains",
+   "allergens": [
+    "wheat"
+   ],
+   "diets": [
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "whole-wheat-tortilla",
+   "name": "Whole wheat tortillas",
+   "tab": "grains",
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "corn-tortilla",
+   "name": "Corn tortillas",
+   "tab": "grains",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "burger-bun",
+   "name": "Burger buns",
+   "tab": "grains",
+   "allergens": [
+    "eggs",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "naan",
+   "name": "Naan",
+   "tab": "grains",
+   "allergens": [
+    "eggs",
+    "milk",
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "whole-wheat-pita",
+   "name": "Whole wheat pita",
+   "tab": "grains",
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "breadcrumbs",
+   "name": "Plain breadcrumbs",
+   "tab": "grains",
+   "allergens": [
+    "eggs",
+    "milk",
+    "sesame",
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "yeast",
+   "name": "Active dry yeast",
+   "tab": "grains",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "chicken-breast",
+   "name": "Chicken breast",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "chicken-thigh",
+   "name": "Boneless chicken thighs",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "chicken-gizzard",
+   "name": "Chicken gizzards",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "ground-turkey",
+   "name": "Ground turkey",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "ground-beef",
+   "name": "Ground beef, 90% lean",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "stewing-beef",
+   "name": "Stewing beef",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "beef-strips",
+   "name": "Beef round steak",
+   "tab": "meat",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "slug": "salmon",
+   "name": "Salmon fillet",
+   "tab": "seafood",
+   "allergens": [
+    "fish"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian"
+   ]
+  },
+  {
+   "slug": "canned-salmon",
+   "name": "Canned salmon",
+   "tab": "seafood",
+   "allergens": [
+    "fish"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian"
+   ]
+  },
+  {
+   "slug": "canned-tuna",
+   "name": "Canned tuna in water",
+   "tab": "seafood",
+   "allergens": [
+    "fish",
+    "soy"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian"
+   ]
+  },
+  {
+   "slug": "shrimp",
+   "name": "Raw shrimp",
+   "tab": "seafood",
+   "allergens": [
+    "shellfish"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "pescatarian"
+   ]
+  },
+  {
+   "slug": "eggs",
+   "name": "Eggs",
+   "tab": "dairy_eggs",
+   "allergens": [
+    "eggs"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "milk",
+   "name": "2% milk",
+   "tab": "dairy_eggs",
+   "allergens": [
+    "milk"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "greek-yogurt",
+   "name": "Plain nonfat Greek yogurt",
+   "tab": "dairy_eggs",
+   "allergens": [
+    "milk"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "cheddar",
+   "name": "Shredded cheddar",
+   "tab": "dairy_eggs",
+   "allergens": [
+    "milk"
+   ],
+   "diets": [
+    "gluten_free",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "mozzarella",
+   "name": "Shredded mozzarella",
+   "tab": "dairy_eggs",
+   "allergens": [
+    "milk"
+   ],
+   "diets": [
+    "gluten_free",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "butter",
+   "name": "Butter",
+   "tab": "dairy_eggs",
+   "allergens": [
+    "milk"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "tofu",
+   "name": "Firm tofu",
+   "tab": "beans_soy",
+   "allergens": [
+    "soy"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "lentils",
+   "name": "Dry lentils",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "split-peas",
+   "name": "Dry split peas",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "black-eyed-peas",
+   "name": "Dry black-eyed peas",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "black-beans",
+   "name": "Canned black beans",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "kidney-beans",
+   "name": "Canned kidney beans",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "chickpeas",
+   "name": "Canned chickpeas",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "white-beans",
+   "name": "Canned white beans",
+   "tab": "beans_soy",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "onion",
+   "name": "Yellow onion",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "red-pepper",
+   "name": "Red bell pepper",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "green-pepper",
+   "name": "Green bell pepper",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "scotch-bonnet",
+   "name": "Scotch bonnet pepper",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "tomato",
+   "name": "Tomatoes",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "canned-tomatoes",
+   "name": "Canned diced tomatoes",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "tomato-paste",
+   "name": "Tomato paste",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "garlic",
+   "name": "Garlic",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "ginger",
+   "name": "Fresh ginger",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "carrot",
+   "name": "Carrots",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "potato",
+   "name": "Potatoes",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "sweet-potato",
+   "name": "Sweet potatoes",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "spinach",
+   "name": "Spinach",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "broccoli",
+   "name": "Broccoli",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "cabbage",
+   "name": "Green cabbage",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "romaine",
+   "name": "Romaine lettuce",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "cucumber",
+   "name": "Cucumber",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "mushrooms",
+   "name": "White mushrooms",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "green-beans",
+   "name": "Green beans",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "peas-carrots",
+   "name": "Frozen peas and carrots",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "corn",
+   "name": "Frozen corn",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "plantain",
+   "name": "Ripe plantain",
+   "tab": "vegetables",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "avocado",
+   "name": "Avocado",
+   "tab": "fruit",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "banana",
+   "name": "Banana",
+   "tab": "fruit",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "blueberries",
+   "name": "Frozen blueberries",
+   "tab": "fruit",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "lime-juice",
+   "name": "Lime juice",
+   "tab": "fruit",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "coconut-milk",
+   "name": "Canned coconut milk",
+   "tab": "sauces_extras",
+   "allergens": [
+    "tree_nuts"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "soy-sauce",
+   "name": "Soy sauce",
+   "tab": "sauces_extras",
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "salsa",
+   "name": "Salsa",
+   "tab": "sauces_extras",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "bbq-sauce",
+   "name": "Barbecue sauce",
+   "tab": "sauces_extras",
+   "allergens": [
+    "fish",
+    "soy",
+    "wheat"
+   ],
+   "diets": [
+    "pescatarian"
+   ]
+  },
+  {
+   "slug": "marinara",
+   "name": "Marinara sauce",
+   "tab": "sauces_extras",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "peanut-butter",
+   "name": "Peanut butter",
+   "tab": "sauces_extras",
+   "allergens": [
+    "peanuts"
+   ],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "honey",
+   "name": "Honey",
+   "tab": "sauces_extras",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegetarian"
+   ]
+  },
+  {
+   "slug": "chia-seeds",
+   "name": "Chia seeds",
+   "tab": "sauces_extras",
+   "allergens": [],
+   "diets": [
+    "gluten_free",
+    "halal",
+    "kosher",
+    "pescatarian",
+    "vegan",
+    "vegetarian"
+   ]
+  }
+ ],
+ "cuisines": [
+  "American",
+  "Asian-inspired",
+  "Caribbean",
+  "Chinese-inspired",
+  "Indian-inspired",
+  "Italian-inspired",
+  "Japanese-inspired",
+  "Mediterranean",
+  "Nigerian",
+  "Tex-Mex",
+  "Thai-inspired"
+ ]
+}

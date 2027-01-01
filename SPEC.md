@@ -21,7 +21,7 @@ Until accounts exist, a refresh reopens the plan from its link and looks prices 
 
 ## 2. How a person uses it
 
-1. **Cover.** Block-print cookbook cover, one button ("Start a plan"), and a real sample plan below it.
+1. **Cover.** Block-print cookbook cover, a checkerboard of food prints with the title in the middle, one button ("Start a plan"), and a real sample plan below it. The sample is a saved Aldi plan with its date and "estimated" label, because Kroger prices can't be saved.
 2. **Store.** ZIP code, then Kroger, Aldi, Lidl or Publix.
 3. **Goal.** Cut, bulk, maintain or a nutrient focus (high protein, high fiber, lower sodium). Meals per day, default 3. Body stats are optional.
 4. **Foods.** Ingredient tiles with category tabs, cuisines, diets, allergies and a free-text box.
@@ -212,6 +212,8 @@ Each recipe has: name, cuisine, meal type, minutes, equipment, skill level, serv
 
 Run them by hand or on a manual GitHub Action, not on every push.
 
+**Browser tests (`frontend/e2e/`).** Playwright clicks through a production build at laptop and phone sizes on every pull request. The backend is faked with saved responses, and a test fails if the page contacts anything else. Axe checks accessibility on every page in light and dark mode. It uses the Chrome already installed, so there is no browser to download: `npm run test:e2e`.
+
 ## 8. Architecture
 
 ```
@@ -286,6 +288,8 @@ Mustard on cream is too faint for text, so use it for shapes and fills only.
 **Photos:** free stock photos on recipe cards only, with credit.
 
 **Motion:** the stamp on select, a page turn between steps, and totals that count up. Turn all of it off when the device asks for reduced motion.
+
+**Dark mode:** follows the device until someone uses the switch, then remembers their choice.
 
 **Everywhere:** phone and desktop designed together, visible keyboard focus, 44 px touch targets, and selected tiles marked by more than color.
 

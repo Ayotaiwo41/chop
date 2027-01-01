@@ -1,0 +1,767 @@
+{
+ "plan": {
+  "id": "5edc669a-e811-44f7-996b-fe1d85be0c87",
+  "store": "aldi",
+  "store_website": "https://www.aldi.us",
+  "price_label": "estimated, before tax",
+  "method": "saved",
+  "meals": 10,
+  "budget_cents": 5000,
+  "total_cents": 3759,
+  "cost_per_meal_cents": 376,
+  "recipes": [
+   {
+    "recipe": {
+     "id": 1,
+     "slug": "jollof-rice-chicken",
+     "name": "Jollof rice with chicken",
+     "group": "nigerian",
+     "cuisine": "Nigerian",
+     "meal_type": "main",
+     "minutes": 70,
+     "equipment": [
+      "stovetop",
+      "oven"
+     ],
+     "skill": "comfortable",
+     "servings": 4,
+     "ingredients": [
+      {
+       "slug": "parboiled-rice",
+       "grams": 80
+      },
+      {
+       "slug": "chicken-thigh",
+       "grams": 130
+      },
+      {
+       "slug": "tomato",
+       "grams": 80
+      },
+      {
+       "slug": "red-pepper",
+       "grams": 60
+      },
+      {
+       "slug": "scotch-bonnet",
+       "grams": 3
+      },
+      {
+       "slug": "onion",
+       "grams": 50
+      },
+      {
+       "slug": "tomato-paste",
+       "grams": 25
+      },
+      {
+       "slug": "vegetable-oil",
+       "grams": 12
+      },
+      {
+       "slug": "garlic",
+       "grams": 3
+      },
+      {
+       "slug": "ginger",
+       "grams": 3
+      },
+      {
+       "slug": "curry-powder",
+       "grams": 1
+      },
+      {
+       "slug": "thyme",
+       "grams": 1
+      },
+      {
+       "slug": "stock-cube",
+       "grams": 2
+      },
+      {
+       "slug": "salt",
+       "grams": 1
+      }
+     ],
+     "steps": [
+      "Season the chicken with half the curry powder, thyme and salt. Roast at 425°F for 25 to 30 minutes, until the thickest part reaches 165°F.",
+      "Blend the tomatoes, red pepper, Scotch bonnet, garlic, ginger and half the onion until smooth.",
+      "Slice the rest of the onion and fry it in the oil until soft. Add the tomato paste and fry for 5 minutes, until it darkens.",
+      "Pour in the blended pepper mix and fry for 12 to 15 minutes, until it thickens and the oil rises to the top.",
+      "Rinse the rice until the water runs clear. Stir it in with the crumbled stock cube, the rest of the seasoning and enough water to just cover it.",
+      "Cover tightly and cook on low for 30 minutes without stirring much. Rest for 5 minutes, fluff and serve with the chicken."
+     ],
+     "tip": "Let the bottom catch a little at the end. That smoky layer is the best part.",
+     "photo_url": null,
+     "photo_credit": null,
+     "is_ai_draft": false
+    },
+    "meals": 2,
+    "macros_per_meal": {
+     "kcal": 651.1200000000001,
+     "protein_g": 35.373599999999996,
+     "carbs_g": 84.3033,
+     "fat_g": 19.0465,
+     "fiber_g": 6.6049999999999995,
+     "sodium_mg": 1018.49
+    }
+   },
+   {
+    "recipe": {
+     "id": 2,
+     "slug": "gizdodo",
+     "name": "Gizdodo",
+     "group": "nigerian",
+     "cuisine": "Nigerian",
+     "meal_type": "main",
+     "minutes": 65,
+     "equipment": [
+      "stovetop",
+      "oven"
+     ],
+     "skill": "comfortable",
+     "servings": 4,
+     "ingredients": [
+      {
+       "slug": "chicken-gizzard",
+       "grams": 150
+      },
+      {
+       "slug": "plantain",
+       "grams": 150
+      },
+      {
+       "slug": "red-pepper",
+       "grams": 70
+      },
+      {
+       "slug": "green-pepper",
+       "grams": 30
+      },
+      {
+       "slug": "tomato",
+       "grams": 60
+      },
+      {
+       "slug": "scotch-bonnet",
+       "grams": 3
+      },
+      {
+       "slug": "onion",
+       "grams": 50
+      },
+      {
+       "slug": "vegetable-oil",
+       "grams": 14
+      },
+      {
+       "slug": "curry-powder",
+       "grams": 1
+      },
+      {
+       "slug": "thyme",
+       "grams": 1
+      },
+      {
+       "slug": "stock-cube",
+       "grams": 2
+      },
+      {
+       "slug": "salt",
+       "grams": 1
+      }
+     ],
+     "steps": [
+      "Clean the gizzards well. Simmer with a little onion, the thyme, curry powder, stock cube and enough water to cover for 35 to 40 minutes, until tender and at least 165°F inside.",
+      "Cut the plantain into cubes, toss with a third of the oil and roast at 425°F for 20 to 25 minutes, turning once, until golden.",
+      "Drain the gizzards, cut them into bite-size pieces and brown them in a third of the oil.",
+      "Blend the tomatoes, red pepper, Scotch bonnet and half the remaining onion. Fry in the rest of the oil for about 12 minutes, until thick.",
+      "Add the gizzards, green pepper and last of the onion and cook for 3 minutes. Fold in the plantain and season with salt."
+     ],
+     "tip": "Use plantain that is yellow with a few black spots. Fully black ones go mushy in the sauce.",
+     "photo_url": null,
+     "photo_credit": null,
+     "is_ai_draft": false
+    },
+    "meals": 1,
+    "macros_per_meal": {
+     "kcal": 513.93,
+     "protein_g": 31.111200000000004,
+     "carbs_g": 62.398300000000006,
+     "fat_g": 18.367500000000003,
+     "fiber_g": 7.046999999999999,
+     "sodium_mg": 987.54
+    }
+   },
+   {
+    "recipe": {
+     "id": 5,
+     "slug": "ewa-riro-plantain",
+     "name": "Ewa riro with plantain",
+     "group": "nigerian",
+     "cuisine": "Nigerian",
+     "meal_type": "main",
+     "minutes": 90,
+     "equipment": [
+      "stovetop",
+      "oven"
+     ],
+     "skill": "comfortable",
+     "servings": 4,
+     "ingredients": [
+      {
+       "slug": "black-eyed-peas",
+       "grams": 85
+      },
+      {
+       "slug": "plantain",
+       "grams": 120
+      },
+      {
+       "slug": "red-pepper",
+       "grams": 70
+      },
+      {
+       "slug": "tomato",
+       "grams": 50
+      },
+      {
+       "slug": "scotch-bonnet",
+       "grams": 3
+      },
+      {
+       "slug": "onion",
+       "grams": 50
+      },
+      {
+       "slug": "vegetable-oil",
+       "grams": 14
+      },
+      {
+       "slug": "stock-cube",
+       "grams": 2
+      },
+      {
+       "slug": "salt",
+       "grams": 1
+      }
+     ],
+     "steps": [
+      "Rinse the black-eyed peas and boil in plenty of water for 50 to 70 minutes, until very soft.",
+      "Slice the plantain, brush with a little of the oil and roast at 425°F for 20 to 25 minutes, turning once.",
+      "Blend the red pepper, tomatoes, Scotch bonnet and half the onion.",
+      "Fry the rest of the onion in the remaining oil, add the blend and cook for 15 minutes, until thick.",
+      "Stir in the drained peas, stock cube and salt. Mash a few against the pot and simmer for 10 minutes. Serve with the plantain."
+     ],
+     "tip": "Add the salt at the end. The beans soften faster without it.",
+     "photo_url": null,
+     "photo_credit": null,
+     "is_ai_draft": false
+    },
+    "meals": 2,
+    "macros_per_meal": {
+     "kcal": 608.12,
+     "protein_g": 23.566100000000006,
+     "carbs_g": 100.8503,
+     "fat_g": 15.9582,
+     "fiber_g": 14.015,
+     "sodium_mg": 893.97
+    }
+   },
+   {
+    "recipe": {
+     "id": 6,
+     "slug": "plantain-egg-sauce",
+     "name": "Plantain and egg sauce",
+     "group": "nigerian",
+     "cuisine": "Nigerian",
+     "meal_type": "breakfast",
+     "minutes": 35,
+     "equipment": [
+      "stovetop",
+      "oven"
+     ],
+     "skill": "beginner",
+     "servings": 2,
+     "ingredients": [
+      {
+       "slug": "plantain",
+       "grams": 180
+      },
+      {
+       "slug": "eggs",
+       "grams": 120
+      },
+      {
+       "slug": "tomato",
+       "grams": 90
+      },
+      {
+       "slug": "red-pepper",
+       "grams": 40
+      },
+      {
+       "slug": "scotch-bonnet",
+       "grams": 2
+      },
+      {
+       "slug": "onion",
+       "grams": 40
+      },
+      {
+       "slug": "vegetable-oil",
+       "grams": 12
+      },
+      {
+       "slug": "curry-powder",
+       "grams": 1
+      },
+      {
+       "slug": "stock-cube",
+       "grams": 1
+      },
+      {
+       "slug": "salt",
+       "grams": 1
+      }
+     ],
+     "steps": [
+      "Slice the plantain, brush with a third of the oil and roast at 425°F for 20 to 25 minutes, turning once, until golden.",
+      "Fry the onion in the rest of the oil until soft. Add chopped tomatoes, red pepper and Scotch bonnet and cook for 8 minutes.",
+      "Season with the curry powder, stock cube and salt.",
+      "Beat the eggs and pour them in. Leave for 30 seconds, then fold gently until fully set and 160°F.",
+      "Serve the egg sauce over or beside the plantain."
+     ],
+     "tip": "Leave the eggs alone for that first half minute so you get big soft pieces.",
+     "photo_url": null,
+     "photo_credit": null,
+     "is_ai_draft": false
+    },
+    "meals": 4,
+    "macros_per_meal": {
+     "kcal": 545.91,
+     "protein_g": 19.414400000000008,
+     "carbs_g": 68.90220000000001,
+     "fat_g": 24.5778,
+     "fiber_g": 6.222,
+     "sodium_mg": 814.0
+    }
+   },
+   {
+    "recipe": {
+     "id": 7,
+     "slug": "efo-riro-chicken-rice",
+     "name": "Efo riro with chicken and rice",
+     "group": "nigerian",
+     "cuisine": "Nigerian",
+     "meal_type": "main",
+     "minutes": 50,
+     "equipment": [
+      "stovetop"
+     ],
+     "skill": "comfortable",
+     "servings": 4,
+     "ingredients": [
+      {
+       "slug": "spinach",
+       "grams": 150
+      },
+      {
+       "slug": "chicken-thigh",
+       "grams": 130
+      },
+      {
+       "slug": "parboiled-rice",
+       "grams": 70
+      },
+      {
+       "slug": "red-pepper",
+       "grams": 80
+      },
+      {
+       "slug": "scotch-bonnet",
+       "grams": 3
+      },
+      {
+       "slug": "onion",
+       "grams": 50
+      },
+      {
+       "slug": "vegetable-oil",
+       "grams": 14
+      },
+      {
+       "slug": "stock-cube",
+       "grams": 2
+      },
+      {
+       "slug": "salt",
+       "grams": 1
+      }
+     ],
+     "steps": [
+      "Boil the rice until tender, then drain and keep warm.",
+      "Wilt the spinach in boiling water for 1 minute. Drain, squeeze out as much water as you can and chop.",
+      "Blend the red pepper, Scotch bonnet and half the onion so it is still a little coarse.",
+      "Brown the chicken pieces in the oil with the rest of the onion. Add the blend and stock cube and fry for 12 to 15 minutes, until the chicken reaches 165°F and the oil rises.",
+      "Fold in the spinach and salt, cook for 3 minutes and serve with the rice."
+     ],
+     "tip": "Squeeze the spinach harder than you think you need to, or the stew turns watery.",
+     "photo_url": null,
+     "photo_credit": null,
+     "is_ai_draft": false
+    },
+    "meals": 1,
+    "macros_per_meal": {
+     "kcal": 623.32,
+     "protein_g": 36.8471,
+     "carbs_g": 72.30330000000001,
+     "fat_g": 21.0592,
+     "fiber_g": 7.134999999999999,
+     "sodium_mg": 1116.87
+    }
+   }
+  ],
+  "shopping_list": [
+   {
+    "ingredient": "parboiled-rice",
+    "name": "Parboiled rice",
+    "packages": [
+     {
+      "product_id": "estimate-parboiled-rice",
+      "name": "Parboiled rice",
+      "size": "2 lb",
+      "count": 1,
+      "price_cents": 223,
+      "regular_price_cents": 223,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "US Bureau of Labor Statistics average price, November 2026"
+     }
+    ],
+    "total_cents": 223,
+    "needed_grams": 230,
+    "leftover_grams": 677
+   },
+   {
+    "ingredient": "chicken-thigh",
+    "name": "Boneless chicken thighs",
+    "packages": [
+     {
+      "product_id": "estimate-chicken-thigh",
+      "name": "Boneless chicken thighs",
+      "size": "1 lb",
+      "count": 1,
+      "price_cents": 412,
+      "regular_price_cents": 412,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 412,
+    "needed_grams": 390,
+    "leftover_grams": 63
+   },
+   {
+    "ingredient": "tomato",
+    "name": "Tomatoes",
+    "packages": [
+     {
+      "product_id": "estimate-tomato",
+      "name": "Tomatoes",
+      "size": "1 lb",
+      "count": 2,
+      "price_cents": 254,
+      "regular_price_cents": 254,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "US Bureau of Labor Statistics average price, November 2026"
+     }
+    ],
+    "total_cents": 508,
+    "needed_grams": 680,
+    "leftover_grams": 144
+   },
+   {
+    "ingredient": "red-pepper",
+    "name": "Red bell pepper",
+    "packages": [
+     {
+      "product_id": "estimate-red-pepper",
+      "name": "Red bell pepper",
+      "size": "1 ct",
+      "count": 5,
+      "price_cents": 95,
+      "regular_price_cents": 95,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 475,
+    "needed_grams": 570,
+    "leftover_grams": 25
+   },
+   {
+    "ingredient": "scotch-bonnet",
+    "name": "Scotch bonnet pepper",
+    "packages": [
+     {
+      "product_id": "estimate-scotch-bonnet",
+      "name": "Scotch bonnet pepper",
+      "size": "4 oz",
+      "count": 1,
+      "price_cents": 63,
+      "regular_price_cents": 63,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 63,
+    "needed_grams": 26,
+    "leftover_grams": 66
+   },
+   {
+    "ingredient": "onion",
+    "name": "Yellow onion",
+    "packages": [
+     {
+      "product_id": "estimate-onion",
+      "name": "Yellow onion",
+      "size": "3 lb",
+      "count": 1,
+      "price_cents": 432,
+      "regular_price_cents": 432,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 432,
+    "needed_grams": 460,
+    "leftover_grams": 764
+   },
+   {
+    "ingredient": "tomato-paste",
+    "name": "Tomato paste",
+    "packages": [
+     {
+      "product_id": "estimate-tomato-paste",
+      "name": "Tomato paste",
+      "size": "6 oz",
+      "count": 1,
+      "price_cents": 70,
+      "regular_price_cents": 70,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 70,
+    "needed_grams": 50,
+    "leftover_grams": 120
+   },
+   {
+    "ingredient": "garlic",
+    "name": "Garlic",
+    "packages": [
+     {
+      "product_id": "estimate-garlic",
+      "name": "Garlic",
+      "size": "3 ct",
+      "count": 1,
+      "price_cents": 118,
+      "regular_price_cents": 118,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 118,
+    "needed_grams": 6,
+    "leftover_grams": 84
+   },
+   {
+    "ingredient": "ginger",
+    "name": "Fresh ginger",
+    "packages": [
+     {
+      "product_id": "estimate-ginger",
+      "name": "Fresh ginger",
+      "size": "4 oz",
+      "count": 1,
+      "price_cents": 138,
+      "regular_price_cents": 138,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 138,
+    "needed_grams": 6,
+    "leftover_grams": 99
+   },
+   {
+    "ingredient": "chicken-gizzard",
+    "name": "Chicken gizzards",
+    "packages": [
+     {
+      "product_id": "estimate-chicken-gizzard",
+      "name": "Chicken gizzards",
+      "size": "1 lb",
+      "count": 1,
+      "price_cents": 201,
+      "regular_price_cents": 201,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 201,
+    "needed_grams": 150,
+    "leftover_grams": 303
+   },
+   {
+    "ingredient": "plantain",
+    "name": "Ripe plantain",
+    "packages": [
+     {
+      "product_id": "estimate-plantain",
+      "name": "Ripe plantain",
+      "size": "1 ct",
+      "count": 7,
+      "price_cents": 51,
+      "regular_price_cents": 51,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 357,
+    "needed_grams": 1110,
+    "leftover_grams": 115
+   },
+   {
+    "ingredient": "green-pepper",
+    "name": "Green bell pepper",
+    "packages": [
+     {
+      "product_id": "estimate-green-pepper",
+      "name": "Green bell pepper",
+      "size": "1 ct",
+      "count": 1,
+      "price_cents": 62,
+      "regular_price_cents": 62,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 62,
+    "needed_grams": 30,
+    "leftover_grams": 89
+   },
+   {
+    "ingredient": "black-eyed-peas",
+    "name": "Dry black-eyed peas",
+    "packages": [
+     {
+      "product_id": "estimate-black-eyed-peas",
+      "name": "Dry black-eyed peas",
+      "size": "16 oz",
+      "count": 1,
+      "price_cents": 162,
+      "regular_price_cents": 162,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "US Bureau of Labor Statistics average price, November 2026"
+     }
+    ],
+    "total_cents": 162,
+    "needed_grams": 170,
+    "leftover_grams": 283
+   },
+   {
+    "ingredient": "eggs",
+    "name": "Eggs",
+    "packages": [
+     {
+      "product_id": "estimate-eggs",
+      "name": "Eggs",
+      "size": "12 ct",
+      "count": 1,
+      "price_cents": 231,
+      "regular_price_cents": 231,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "US Bureau of Labor Statistics average price, November 2026"
+     }
+    ],
+    "total_cents": 231,
+    "needed_grams": 480,
+    "leftover_grams": 120
+   },
+   {
+    "ingredient": "spinach",
+    "name": "Spinach",
+    "packages": [
+     {
+      "product_id": "estimate-spinach",
+      "name": "Spinach",
+      "size": "10 oz",
+      "count": 1,
+      "price_cents": 307,
+      "regular_price_cents": 307,
+      "sold_by_weight": false,
+      "has_allergen_data": false,
+      "price_source": "USDA Purchase to Plate 2017-18 average, adjusted for grocery inflation, November 2026"
+     }
+    ],
+    "total_cents": 307,
+    "needed_grams": 150,
+    "leftover_grams": 79
+   }
+  ],
+  "pantry": [
+   {
+    "ingredient": "vegetable-oil",
+    "name": "Vegetable oil",
+    "grams": 128
+   },
+   {
+    "ingredient": "curry-powder",
+    "name": "Curry powder",
+    "grams": 7
+   },
+   {
+    "ingredient": "thyme",
+    "name": "Dried thyme",
+    "grams": 3
+   },
+   {
+    "ingredient": "stock-cube",
+    "name": "Vegetable stock cube",
+    "grams": 16
+   },
+   {
+    "ingredient": "salt",
+    "name": "Salt",
+    "grams": 10
+   }
+  ],
+  "average_macros": {
+   "kcal": 583.937,
+   "protein_g": 26.349530000000005,
+   "carbs_g": 78.06176,
+   "fat_g": 20.774729999999998,
+   "fiber_g": 8.031,
+   "sodium_mg": 918.533
+  },
+  "missed": [],
+  "notices": []
+ },
+ "smallest_budget_cents": null,
+ "message": null
+}
