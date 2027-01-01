@@ -2,6 +2,7 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 
+from app.api.limits import per_caller
 from app.models.stores import StoreLocation
 from app.stores.base import StoreAdapter, StoreUnavailableError
 
@@ -12,7 +13,7 @@ def kroger_adapter(request: Request) -> StoreAdapter:
     return request.app.state.kroger
 
 
-@router.get("/stores")
+@router.get("/stores", dependencies=[Depends(per_caller("stores", 20))])
 async def stores(
     zip_code: Annotated[str, Query(alias="zip", pattern=r"^\d{5}$")],
     kroger: Annotated[StoreAdapter, Depends(kroger_adapter)],

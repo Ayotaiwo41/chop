@@ -246,9 +246,11 @@ chop/
 | GET | `/plans/{id}` | Loads a shared plan, looks prices up again and picks the cheapest packages for the same recipes |
 
 **Protection, since the link is public**
-- Rate limit per IP address, strictest on `/plans` and `/preferences/parse`.
-- Cloud Run: at most 2 instances, plus a $5 budget alert. An alert only warns. The instance limit is what holds spending down.
+- Rate limit per IP address, strictest on `/plans` and `/preferences/parse`: 10 each per 10 minutes. Everyone together gets 120 plans a day, because Kroger allows 10,000 calls a day and a plan uses about 75. Counts are kept in memory, so they reset when the backend restarts.
+- Cloud Run: at most 1 instance, so the in-memory limits hold, plus a $5 budget alert. An alert only warns. The instance limit is what holds spending down. Before upgrading from the free trial (about April 1, 2027), add a $5 Cloud Run spend cap, which pauses the service.
 - Only the Vercel site can call the backend from a browser.
+- Live at https://chop-opal.vercel.app since January 1, 2027. Vercel redeploys when `main` changes. The backend is deployed with `gcloud run deploy chop-backend --source backend --region us-central1 --project chop-web`.
+- Kroger's security filter refuses some Cloud Run instances with a 403 and accepts others. Chop then points people to the estimated stores. Don't work around the filter: ask Kroger for access.
 - Row-level security on every Supabase table. The browser never gets the service key.
 - Shared plan links use random IDs and contain no body stats.
 - Secrets live in `.env` files locally and in the hosts' secret settings when deployed. Never in the repo.

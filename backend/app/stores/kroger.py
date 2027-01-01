@@ -1,4 +1,5 @@
 import asyncio
+import logging
 import time
 from collections.abc import Sequence
 from decimal import Decimal
@@ -12,12 +13,17 @@ from app.stores.base import StoreUnavailableError
 from app.stores.matching import aisle_matches, allergens_named, name_matches
 from app.stores.sizes import usable_grams
 
+logger = logging.getLogger(__name__)
 BASE_URL = "https://api.kroger.com/v1"
 SEARCH_RADIUS_MILES = 15
 MAX_LOCATIONS = 10
 PRODUCTS_PER_SEARCH = 30
 CONCURRENT_REQUESTS = 8
 TOKEN_SAFETY_SECONDS = 60
+REFUSED = (
+    "Kroger isn't letting Chop look up prices here yet. "
+    "Pick Aldi, Lidl or Publix for estimated prices."
+)
 ABSENT_LEVELS = {"Free from", "Not intentionally nor inherently included"}
 TRACE_LEVELS = {"May contain"}
 
@@ -226,5 +232,13 @@ class KrogerAdapter:
             response = await self._client.send(request, auth=auth)
             response.raise_for_status()
         except httpx.HTTPError as error:
-            raise StoreUnavailableError("Kroger isn't responding right now.") from error
+            status = (
+                error.response.status_code if isinstance(error, httpx.HTTPStatusError) else None
+            )
+            logger.warning(
+                "Kroger failed: %s %s on %s", type(error).__name__, status, request.url.path
+            )
+            raise StoreUnavailableError(
+                REFUSED if status == 403 else "Kroger isn't responding right now."
+            ) from error
         return response
