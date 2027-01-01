@@ -33,7 +33,10 @@ def average_macros(problem: Problem, selection: Selection) -> Macros:
 def missed_goals(problem: Problem, selection: Selection) -> tuple[str, ...]:
     missed: list[str] = []
     if len(selection.meals) < problem.variety_target:
-        missed.append(f"{len(selection.meals)} recipes instead of {problem.variety_target}")
+        used = len(selection.meals)
+        missed.append(
+            f"{used} recipe{'' if used == 1 else 's'} instead of {problem.variety_target}"
+        )
     if max(selection.meals.values()) > problem.most_repeats:
         missed.append("One recipe repeats a lot, to stay under budget")
     for limit in problem.limits:

@@ -14,6 +14,7 @@ class Settings(BaseSettings):
     gemini_api_key: SecretStr = SecretStr("")
     gemini_model: str = DEFAULT_GEMINI_MODEL
     gemini_daily_calls: int = 200
+    allowed_origin: str = "http://localhost:3000"
 
     @field_validator("gemini_model")
     @classmethod
