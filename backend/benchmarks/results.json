@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-01",
+  "command": "uv run python -m benchmarks.run --save",
+  "computer": "Darwin arm64, 4 solver threads",
+  "time_limit_seconds": 3.0,
+  "prices": "public US government averages",
+  "recipes_in_library": 40,
+  "seed": 2027,
+  "scenarios": 200,
+  "solved_by_either": 177,
+  "no_plan_reasons": {
+    "budget too small": 23
+  },
+  "greedy": {
+    "found_a_plan": 118,
+    "hit_every_nutrition_target": 46,
+    "hit_protein": 58,
+    "hit_variety": 47,
+    "needed_extra_repeats": 26,
+    "median_ms": 2,
+    "p95_ms": 8
+  },
+  "optimizer": {
+    "found_a_plan": 177,
+    "hit_every_nutrition_target": 71,
+    "hit_protein": 87,
+    "hit_variety": 49,
+    "needed_extra_repeats": 59,
+    "median_ms": 21,
+    "p95_ms": 152
+  },
+  "both_found_a_plan": 118,
+  "optimizer_scored_higher": 81,
+  "same_score": 30,
+  "greedy_scored_higher": 7,
+  "greedy_scored_higher_under_the_same_repeat_limit": 0,
+  "cost_per_meal_when_both_hit_nutrition": {
+    "scenarios": 35,
+    "greedy_cents": 590.8,
+    "optimizer_cents": 550.4
+  },
+  "cost_per_meal_when_both_hit_nutrition_and_variety": {
+    "scenarios": 16,
+    "greedy_cents": 508.3,
+    "optimizer_cents": 451.9
+  }
+}

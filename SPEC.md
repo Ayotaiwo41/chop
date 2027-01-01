@@ -164,7 +164,7 @@ When the 3-second limit is reached, the plan is good but not proven best, so the
 - Share that hit protein, and share that hit the variety target
 - Median and 95th-percentile time
 
-Commit the summary and the public prices, so anyone can rerun it.
+Commit the summary and the public prices, so anyone can rerun it. Scenarios are drawn with a fixed seed, both methods get the app's second try without the repeat limit, and impossible budgets are counted. `scripts/readme_numbers.py` copies the results into the README, and a test fails if they differ.
 
 ## 7. Recipes
 
