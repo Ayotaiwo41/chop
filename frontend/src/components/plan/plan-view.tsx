@@ -6,6 +6,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { count, dollars, label, weight } from "@/lib/format";
 import type { Plan, ShoppingItem } from "@/lib/types";
 
+import { CountUp } from "./count-up";
 import { RecipeCard } from "./recipe-card";
 
 function listText(plan: Plan): string {
@@ -40,7 +41,7 @@ export function PlanView({ plan }: { plan: Plan }) {
   return (
     <>
       <h1 className="text-4xl md:text-5xl">
-        {count(plan.meals, "meal")} for {dollars(plan.total_cents)}
+        {count(plan.meals, "meal")} for <CountUp cents={plan.total_cents} />
       </h1>
       <p className="mt-2 text-lg text-muted-foreground">
         {left >= 0 ? `${dollars(left)} left of your ${dollars(plan.budget_cents)}` : `${dollars(-left)} over your ${dollars(plan.budget_cents)}`}

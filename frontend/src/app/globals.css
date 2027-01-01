@@ -48,9 +48,13 @@
   --border: #2a181633;
   --input: #6b4f47;
   --cut: var(--background);
+  --tooth: #fffaf0;
+  --hole: #2a1816;
+  color-scheme: light;
 }
 
 .dark {
+  color-scheme: dark;
   --background: #1d1210;
   --card: #2c1c19;
   --foreground: #f3e6cc;
@@ -61,6 +65,8 @@
   --mustard: #e0ae45;
   --border: #f3e6cc33;
   --input: #c4ac97;
+  --tooth: #b9a68a;
+  --hole: #0f0807;
 }
 
 @layer base {
@@ -91,10 +97,69 @@
 }
 
 @layer components {
+  /* A checkerboard of whole squares at every width. --across is how many show, --plate how many the title covers. */
+  .cover {
+    --across: 4;
+    --square: calc(100cqw / var(--across));
+    @apply relative flex flex-col overflow-hidden;
+    container-type: inline-size;
+  }
+  .cover-row {
+    @apply flex justify-center;
+  }
+  .cover-cell {
+    width: var(--square);
+    height: var(--square);
+    @apply flex shrink-0 items-center justify-center;
+  }
+  .cover-plate {
+    @apply flex flex-col items-center justify-center bg-background px-5 py-10 text-center;
+  }
+  @media (width >= 48rem) {
+    .cover {
+      --across: 6;
+      --plate: 4;
+    }
+    .cover-plate {
+      position: absolute;
+      inset: var(--square) calc((100cqw - var(--square) * var(--plate)) / 2);
+      padding: 0 1.25rem;
+      outline: 5px solid var(--block);
+      outline-offset: -14px;
+    }
+  }
+  @media (width >= 64rem) {
+    .cover {
+      --across: 8;
+    }
+  }
+  @media (width >= 80rem) {
+    .cover {
+      --across: 10;
+      --plate: 6;
+    }
+  }
+  @media (width >= 96rem) {
+    .cover {
+      --across: 12;
+    }
+  }
+  @media (width >= 120rem) {
+    .cover {
+      --across: 16;
+      --plate: 8;
+    }
+  }
+
+  .stamp {
+    animation: stamp 260ms ease-out;
+  }
+  .page-turn {
+    transform-origin: left 40vh;
+    animation: page-turn 320ms ease-out;
+  }
   /* A cookbook page on its comb binding: along the top on phones, down the side on larger screens. */
   .bound-page {
-    --tooth: #fffaf0;
-    --hole: #2a1816;
     @apply relative mx-auto w-full max-w-5xl bg-background px-5 pt-14 pb-10 md:mb-8 md:py-12 md:pr-12 md:pl-24;
   }
   .bound-page::before {
@@ -111,6 +176,22 @@
       border-bottom: 0;
       background: repeating-linear-gradient(transparent 0 15px, var(--hole) 15px 22px, var(--tooth) 22px 40px, transparent 40px 46px);
     }
+  }
+}
+
+@keyframes stamp {
+  from {
+    scale: 1.14;
+  }
+  55% {
+    scale: 0.94;
+  }
+}
+
+@keyframes page-turn {
+  from {
+    opacity: 0.2;
+    transform: perspective(1800px) rotateY(9deg);
   }
 }
 

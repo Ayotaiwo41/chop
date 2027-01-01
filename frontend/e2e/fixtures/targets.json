@@ -1,0 +1,19 @@
+{
+    "goal": "maintain",
+    "daily": {
+        "kcal": 2000,
+        "protein_g": 84,
+        "fiber_g": null,
+        "sodium_mg": null
+    },
+    "per_meal": {
+        "kcal": 667,
+        "protein_g": 28,
+        "fiber_g": null,
+        "sodium_mg": null
+    },
+    "notices": [
+        "Based on a typical 2,000-calorie day."
+    ],
+    "disclaimer": "Estimates, not medical advice"
+}

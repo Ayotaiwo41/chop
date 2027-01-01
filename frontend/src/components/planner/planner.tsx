@@ -51,6 +51,7 @@ export function Planner() {
   const [note, setNote] = useState<{ text: string; result: Preferences } | null>(null);
   const [noteError, setNoteError] = useState<string | null>(null);
   const [isReading, setIsReading] = useState(false);
+  const [hasTurned, setHasTurned] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const seenStep = useRef(step);
 
@@ -82,6 +83,7 @@ export function Planner() {
   function goTo(next: Step) {
     setProblem(null);
     setRefusal(null);
+    setHasTurned(true);
     window.history.pushState(null, "", `?step=${next}`);
   }
 
@@ -178,37 +180,39 @@ export function Planner() {
           ))}
         </ol>
       </nav>
-      <h1 ref={heading} tabIndex={-1} className="mt-2 mb-8 text-4xl outline-none md:mt-6 md:text-5xl">
-        {TITLES[step]}
-      </h1>
+      <div key={step} className={cn(hasTurned && "page-turn")}>
+        <h1 ref={heading} tabIndex={-1} className="mt-2 mb-8 text-4xl outline-none md:mt-6 md:text-5xl">
+          {TITLES[step]}
+        </h1>
 
-      {step === "store" && <StoreStep draft={draft} update={update} />}
-      {step === "goal" && (
-        <GoalStep draft={savedDraft} update={update} body={body} updateBody={(change) => setBody((now) => ({ ...now, ...change }))} />
-      )}
-      {step === "foods" && !foods && <p role="status">Setting out the foods…</p>}
-      {step === "foods" && typeof foods === "string" && (
-        <div className="space-y-3">
-          <Problem>{foods}</Problem>
-          <Button size="page" variant="frame" onClick={() => { setFoods(null); setFoodsTry((tries) => tries + 1); }}>
-            Try again
-          </Button>
-        </div>
-      )}
-      {step === "foods" && foods && typeof foods !== "string" && (
-        <FoodsStep
-          draft={draft}
-          update={update}
-          foods={foods}
-          isMinor={minor}
-          noteResult={note?.result ?? null}
-          noteError={noteError}
-          isReading={isReading}
-          onReadNote={() => void addNote()}
-        />
-      )}
-      {step === "kitchen" && <KitchenStep draft={draft} update={update} />}
-      {step === "budget" && <BudgetStep draft={draft} update={update} />}
+        {step === "store" && <StoreStep draft={draft} update={update} />}
+        {step === "goal" && (
+          <GoalStep draft={savedDraft} update={update} body={body} updateBody={(change) => setBody((now) => ({ ...now, ...change }))} />
+        )}
+        {step === "foods" && !foods && <p role="status">Setting out the foods…</p>}
+        {step === "foods" && typeof foods === "string" && (
+          <div className="space-y-3">
+            <Problem>{foods}</Problem>
+            <Button size="page" variant="frame" onClick={() => { setFoods(null); setFoodsTry((tries) => tries + 1); }}>
+              Try again
+            </Button>
+          </div>
+        )}
+        {step === "foods" && foods && typeof foods !== "string" && (
+          <FoodsStep
+            draft={draft}
+            update={update}
+            foods={foods}
+            isMinor={minor}
+            noteResult={note?.result ?? null}
+            noteError={noteError}
+            isReading={isReading}
+            onReadNote={() => void addNote()}
+          />
+        )}
+        {step === "kitchen" && <KitchenStep draft={draft} update={update} />}
+        {step === "budget" && <BudgetStep draft={draft} update={update} />}
+      </div>
 
       <div className="sticky bottom-0 z-10 -mx-5 mt-10 space-y-3 border-t-2 bg-background px-5 py-4 md:mx-0 md:px-0">
         {problem && <Problem>{problem}</Problem>}

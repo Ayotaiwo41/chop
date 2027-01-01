@@ -1,4 +1,5 @@
 import { Check, X } from "lucide-react";
+import { useState } from "react";
 
 import { FoodArt } from "@/components/art/food-art";
 import { shapeFor } from "@/components/art/shapes";
@@ -12,18 +13,20 @@ type Props = { food: Food; mark: Mark; blockedBy: string | null; isWide: boolean
 const STATE = { liked: "You like this", disliked: "You don’t want this" };
 
 export function FoodTile({ food, mark, blockedBy, isWide, isTiltedLeft, onTap }: Props) {
+  const [wasTapped, setWasTapped] = useState(false);
   const Icon = mark === "liked" ? Check : X;
   return (
     <button
       type="button"
       aria-pressed={!!mark}
       disabled={!!blockedBy}
-      onClick={onTap}
+      onClick={() => { setWasTapped(true); onTap(); }}
       className={cn(
         "relative flex h-30 flex-col items-center justify-center gap-1 rounded-md px-1.5 transition-transform duration-150 motion-safe:active:scale-95",
         isWide && "col-span-2",
         mark === "liked" ? "block-ink" : "paper",
         mark === "liked" && (isTiltedLeft ? "-rotate-2" : "rotate-[1.6deg]"),
+        mark === "liked" && wasTapped && "stamp",
         mark === "disliked" && "outline-2 -outline-offset-2 outline-input outline-dashed",
         blockedBy && "cursor-not-allowed",
       )}

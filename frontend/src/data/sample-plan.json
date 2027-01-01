@@ -1,0 +1,196 @@
+{
+  "made_on": "January 1, 2027",
+  "store": "aldi",
+  "price_label": "estimated, before tax",
+  "meals": 10,
+  "budget_cents": 5000,
+  "total_cents": 3759,
+  "recipes": [
+    {
+      "name": "Jollof rice with chicken",
+      "meals": 2,
+      "kcal": 651,
+      "protein_g": 35,
+      "foods": [
+        "parboiled-rice",
+        "chicken-thigh",
+        "tomato",
+        "red-pepper",
+        "scotch-bonnet",
+        "onion",
+        "tomato-paste",
+        "vegetable-oil",
+        "garlic",
+        "ginger",
+        "curry-powder",
+        "thyme",
+        "stock-cube",
+        "salt"
+      ]
+    },
+    {
+      "name": "Gizdodo",
+      "meals": 1,
+      "kcal": 514,
+      "protein_g": 31,
+      "foods": [
+        "chicken-gizzard",
+        "plantain",
+        "red-pepper",
+        "green-pepper",
+        "tomato",
+        "scotch-bonnet",
+        "onion",
+        "vegetable-oil",
+        "curry-powder",
+        "thyme",
+        "stock-cube",
+        "salt"
+      ]
+    },
+    {
+      "name": "Ewa riro with plantain",
+      "meals": 2,
+      "kcal": 608,
+      "protein_g": 24,
+      "foods": [
+        "black-eyed-peas",
+        "plantain",
+        "red-pepper",
+        "tomato",
+        "scotch-bonnet",
+        "onion",
+        "vegetable-oil",
+        "stock-cube",
+        "salt"
+      ]
+    },
+    {
+      "name": "Plantain and egg sauce",
+      "meals": 4,
+      "kcal": 546,
+      "protein_g": 19,
+      "foods": [
+        "plantain",
+        "eggs",
+        "tomato",
+        "red-pepper",
+        "scotch-bonnet",
+        "onion",
+        "vegetable-oil",
+        "curry-powder",
+        "stock-cube",
+        "salt"
+      ]
+    },
+    {
+      "name": "Efo riro with chicken and rice",
+      "meals": 1,
+      "kcal": 623,
+      "protein_g": 37,
+      "foods": [
+        "spinach",
+        "chicken-thigh",
+        "parboiled-rice",
+        "red-pepper",
+        "scotch-bonnet",
+        "onion",
+        "vegetable-oil",
+        "stock-cube",
+        "salt"
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "name": "Parboiled rice",
+      "size": "2 lb",
+      "count": 1,
+      "cents": 223
+    },
+    {
+      "name": "Boneless chicken thighs",
+      "size": "1 lb",
+      "count": 1,
+      "cents": 412
+    },
+    {
+      "name": "Tomatoes",
+      "size": "1 lb",
+      "count": 2,
+      "cents": 508
+    },
+    {
+      "name": "Red bell pepper",
+      "size": "1 ct",
+      "count": 5,
+      "cents": 475
+    },
+    {
+      "name": "Scotch bonnet pepper",
+      "size": "4 oz",
+      "count": 1,
+      "cents": 63
+    },
+    {
+      "name": "Yellow onion",
+      "size": "3 lb",
+      "count": 1,
+      "cents": 432
+    },
+    {
+      "name": "Tomato paste",
+      "size": "6 oz",
+      "count": 1,
+      "cents": 70
+    },
+    {
+      "name": "Garlic",
+      "size": "3 ct",
+      "count": 1,
+      "cents": 118
+    },
+    {
+      "name": "Fresh ginger",
+      "size": "4 oz",
+      "count": 1,
+      "cents": 138
+    },
+    {
+      "name": "Chicken gizzards",
+      "size": "1 lb",
+      "count": 1,
+      "cents": 201
+    },
+    {
+      "name": "Ripe plantain",
+      "size": "1 ct",
+      "count": 7,
+      "cents": 357
+    },
+    {
+      "name": "Green bell pepper",
+      "size": "1 ct",
+      "count": 1,
+      "cents": 62
+    },
+    {
+      "name": "Dry black-eyed peas",
+      "size": "16 oz",
+      "count": 1,
+      "cents": 162
+    },
+    {
+      "name": "Eggs",
+      "size": "12 ct",
+      "count": 1,
+      "cents": 231
+    },
+    {
+      "name": "Spinach",
+      "size": "10 oz",
+      "count": 1,
+      "cents": 307
+    }
+  ]
+}
