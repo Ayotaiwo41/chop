@@ -66,7 +66,9 @@ def recipe_rows(library: Library, nutrition: dict[str, NutritionFacts]) -> list[
     per_100g = {slug: facts.per_100g for slug, facts in nutrition.items()}
     rows: list[Row] = []
     for recipe in library.recipes:
-        row = recipe.model_dump(mode="json", exclude={"group", "ingredients", "steps"})
+        row = recipe.model_dump(
+            mode="json", exclude={"group", "ingredients", "steps", "is_ai_draft"}
+        )
         ingredients = library.ingredients_of(recipe)
         allergens = combined_allergens(ingredients)
         rows.append(

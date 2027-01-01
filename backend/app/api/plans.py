@@ -1,18 +1,21 @@
 import asyncio
 import logging
 from dataclasses import replace
-from functools import cache
 from typing import Annotated
 from uuid import UUID
 
 import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Request
 
+from app.ai.client import AIUnavailableError
+from app.ai.gap_recipes import GapRecipes, needs_gap_recipes
+from app.api.ai import gap_recipes
+from app.api.library import library, nutrition
 from app.api.stores import kroger_adapter
 from app.config import Settings
-from app.db.library import Library, read_library, read_nutrition
+from app.db.library import Library
 from app.db.plans import PlanStore
-from app.models.library import Equipment, NutritionFacts, Skill
+from app.models.library import Equipment, Recipe, Skill
 from app.models.plans import PlanMethod, PlanRequest, PlanResponse, SavedPlan
 from app.models.stores import PricedProduct, StoreName
 from app.optimizer.checker import require_valid
@@ -29,16 +32,6 @@ router = APIRouter()
 
 NOTHING_FITS = "No recipes fit those choices. Try more time, more equipment or fewer limits."
 CHANGED_PLAN = "This plan can't be rebuilt, because a recipe or ingredient is no longer available."
-
-
-@cache
-def library() -> Library:
-    return read_library()
-
-
-@cache
-def nutrition() -> dict[str, NutritionFacts]:
-    return read_nutrition()
 
 
 def plan_store() -> PlanStore:
@@ -68,7 +61,9 @@ def require_known_foods(request: PlanRequest) -> None:
         raise HTTPException(status_code=422, detail=f"Unknown: {', '.join(sorted(unknown))}")
 
 
-def try_to_save(store: PlanStore, request: PlanRequest, recipes: dict[str, int]) -> UUID | None:
+def try_to_save(
+    store: PlanStore, request: PlanRequest, recipes: dict[str, int], drafts: list[Recipe]
+) -> UUID | None:
     saved = SavedPlan(
         store=request.store,
         location_id=request.location_id,
@@ -78,6 +73,7 @@ def try_to_save(store: PlanStore, request: PlanRequest, recipes: dict[str, int])
         diets=request.diets,
         allergies=request.allergies,
         recipes=recipes,
+        gap_recipes=tuple(item for item in drafts if item.slug in recipes),
     )
     try:
         return store.save(saved)
@@ -86,16 +82,33 @@ def try_to_save(store: PlanStore, request: PlanRequest, recipes: dict[str, int])
         return None
 
 
+async def drafts_for(request: PlanRequest, maker: GapRecipes | None) -> list[Recipe]:
+    if (
+        maker is None
+        or not request.adult_confirmed
+        or not needs_gap_recipes(recipes_for(request, library()))
+    ):
+        return []
+    try:
+        return await maker.create(request)
+    except AIUnavailableError as error:
+        logger.warning("Planning without AI recipes: %s", error)
+        return []
+
+
 @router.post("/plans")
 async def create_plan(
     request: PlanRequest,
     http_request: Request,
     store: Annotated[PlanStore, Depends(plan_store)],
+    maker: Annotated[GapRecipes | None, Depends(gap_recipes)],
 ) -> PlanResponse:
     require_known_foods(request)
     adapter = adapter_for(request.store, http_request)
-    products = await prices_for(adapter, request, library())
-    problem = build_problem(request, library(), nutrition(), products)
+    drafts = await drafts_for(request, maker)
+    recipes = replace(library(), recipes=[*library().recipes, *drafts])
+    products = await prices_for(adapter, request, recipes)
+    problem = build_problem(request, recipes, nutrition(), products)
     result = await asyncio.to_thread(find_plan, problem)
 
     if result.selection is None or result.method is None:
@@ -108,7 +121,9 @@ async def create_plan(
             else NOTHING_FITS,
         )
 
-    plan_id = await asyncio.to_thread(try_to_save, store, request, dict(result.selection.meals))
+    plan_id = await asyncio.to_thread(
+        try_to_save, store, request, dict(result.selection.meals), drafts
+    )
     return PlanResponse(
         plan=present(
             problem,
@@ -135,13 +150,14 @@ async def shared_plan(
         raise HTTPException(status_code=404, detail="That plan doesn't exist.")
 
     request = PlanRequest(
-        **saved.model_dump(exclude={"recipes"}),
+        **saved.model_dump(exclude={"recipes", "gap_recipes"}),
         equipment=frozenset(Equipment),
         skill=list(Skill)[-1],
     )
     full = library()
     chosen = Library(
-        full.ingredients, [item for item in full.recipes if item.slug in saved.recipes]
+        full.ingredients,
+        [item for item in [*full.recipes, *saved.gap_recipes] if item.slug in saved.recipes],
     )
     adapter = adapter_for(saved.store, http_request)
     products = await prices_for(adapter, request, chosen)

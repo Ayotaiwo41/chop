@@ -188,15 +188,19 @@ Each recipe has: name, cuisine, meal type, minutes, equipment, skill level, serv
 
 | Job | When | Output |
 |---|---|---|
-| Read the free-text box | Always, if filled in | Structured likes, dislikes and diets |
-| Create gap recipes | Fewer than 15 library recipes pass the filters | Up to 5 recipes in the same shape as the library |
+| Read the free-text box | If filled in and the person confirmed they're 18 or older | Structured likes, dislikes and diets |
+| Create gap recipes | Fewer than 15 library recipes pass the filters, same 18+ rule | Up to 5 recipes in the same shape as the library |
 
-- **Tools it can call:** `search_ingredients`, `get_nutrition`, `get_price`. It must use ingredient IDs from our database and can't invent them.
+- **Tools it can call:** `search_ingredients`, `get_nutrition`, `get_price`. It must use ingredient IDs from our database, and code rejects any it invents. `get_price` uses the public government prices, because Kroger data can't be passed to Google. Tools only return ingredients that passed the allergy and diet filter.
 - **Structured output:** Pydantic models are the contract. Validate every response, retry once with the error, then fall back to the library.
 - **Free text is untrusted.** Treat it as food preferences only. It can't change the rules, and a diet or allergy it mentions is shown for confirmation.
+- **Allergies stay with us.** Google's [free tier](https://ai.google.dev/gemini-api/terms) may use prompts to improve its products and have people read them. So code finds allergy wording, removes that part before anything is sent, and suggests the allergies itself. In a sentence that mentions an allergy, only earlier parts that clearly state a like or dislike and name no allergen are sent. Anything unclear is held back. Requests are sent with storage turned off. Gap recipe requests list the allowed foods and never say why. The box should say "Notes are processed by Google. Leave out personal details."
+- **18 and older.** Google's terms don't allow apps aimed at under-18s. The AI parts stay off until someone confirms they're 18 or older. Without that, the library and optimizer still work.
 - **After Gemini, code checks:** allergens, grams in a sensible range, macros recalculated, equipment and time respected, and safe temperatures in the steps (165°F for poultry, 160°F for ground meat).
-- **Model ID in an environment variable.** Check Google's models page on build day and start with a Flash or Flash-Lite model.
-- **Cost guard:** daily call cap, cached results for identical requests, library only once the cap is hit.
+- **Model ID in an environment variable.** Default `gemini-3.5-flash-lite`, checked January 1, 2027: free tier, stable, 15 requests a minute. Gemini Helium and 3.8 Flash timed out on the free tier that day.
+- **Called over plain HTTP,** not Google's SDK, which hid failures behind silent retries.
+- **Cost guard:** daily call cap (200 per instance), cached results for identical requests, library only once the cap is hit, Gemini is busy or 30 seconds pass.
+- **Drafts are labeled.** A plan using one says nobody has cooked it. The draft is saved with the plan so shared links work.
 
 **Evals (`backend/evals/`), about 40 cases.** Report:
 - Valid structured output rate
@@ -227,7 +231,7 @@ chop/
   .github/workflows/ci.yml
 ```
 
-**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` and `plan_recipes` (recipes, meal counts, budget, store, diets and allergies, but no products, prices, calorie targets or body stats). Later: `profiles`, `favorites`.
+**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` and `plan_recipes` (recipes, AI drafts, meal counts, budget, store, diets and allergies, but no products, prices, calorie targets or body stats). Later: `profiles`, `favorites`.
 
 **Endpoints**
 

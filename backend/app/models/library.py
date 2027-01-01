@@ -129,3 +129,4 @@ class Recipe(StrictModel):
     tip: str
     photo_url: str | None = None
     photo_credit: str | None = None
+    is_ai_draft: bool = False

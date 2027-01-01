@@ -7,6 +7,7 @@ from app.stores.base import StoreAdapter
 
 LABEL_WARNING = "Check the package label. Chop can't see every ingredient or cross-contact warning."
 CERTIFICATION_NOTICE = "Halal and kosher are matched on ingredients only, not on certification."
+AI_NOTICE = "Recipes marked as AI drafts passed our checks, but nobody has cooked them yet."
 WEIGHT_NOTICE = "Items sold by weight are priced per package here. The scale decides at checkout."
 NUTRIENT_NAMES = {
     "protein_g": ("Protein", "g"),
@@ -116,6 +117,8 @@ def present(
         notices.append(LABEL_WARNING)
     if problem.diets & {"halal", "kosher"}:
         notices.append(CERTIFICATION_NOTICE)
+    if any(problem.candidate[slug].recipe.is_ai_draft for slug in selection.meals):
+        notices.append(AI_NOTICE)
     if any(package.sold_by_weight for item in items for package in item.packages):
         notices.append(WEIGHT_NOTICE)
 
