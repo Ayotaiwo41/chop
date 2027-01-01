@@ -169,6 +169,12 @@ def test_kroger_problems_become_one_clear_error(response: httpx.Response) -> Non
         asyncio.run(adapter(lambda _: response).find_locations("45202"))
 
 
+def test_a_refusal_points_to_the_stores_that_work() -> None:
+    kroger = adapter(lambda _: httpx.Response(403, text="Access Denied"))
+    with pytest.raises(StoreUnavailableError, match="Pick Aldi, Lidl or Publix"):
+        asyncio.run(kroger.find_locations("45202"))
+
+
 def test_a_failed_price_search_is_the_same_clear_error() -> None:
     kroger = adapter(lambda _: httpx.Response(503))
     with pytest.raises(StoreUnavailableError):
