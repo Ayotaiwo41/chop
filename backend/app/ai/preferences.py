@@ -134,10 +134,10 @@ async def read_preferences(
         return result
 
     known = library.ingredients.keys()
-    disliked = result.disliked | (frozenset(answer.disliked) & known)
+    disliked = result.disliked | frozenset(answer.disliked).intersection(known)
     return result.model_copy(
         update={
-            "liked": (frozenset(answer.liked) & known) - disliked,
+            "liked": frozenset(answer.liked).intersection(known) - disliked,
             "disliked": disliked,
             "cuisines": frozenset(answer.cuisines) & {recipe.cuisine for recipe in library.recipes},
             "suggested_diets": result.suggested_diets | frozenset(answer.diets),

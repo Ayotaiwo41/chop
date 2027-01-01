@@ -17,7 +17,7 @@ Built for students, gym-goers, young professionals and families. Written Decembe
 | Light and dark mode, About page | | |
 | pytest, Playwright, GitHub Actions, Docker, live link | | |
 
-Until accounts exist, the latest plan is kept in the browser so a refresh doesn't lose it.
+Until accounts exist, a refresh reopens the plan from its link and looks prices up again, because Kroger prices can't be saved, not even in the browser. Form choices stay in the tab's storage. Body stats stay in memory only.
 
 ## 2. How a person uses it
 
@@ -239,7 +239,7 @@ chop/
 |---|---|---|
 | GET | `/health` | Health check |
 | GET | `/stores?zip=` | Nearby stores |
-| GET | `/ingredients` | Tiles by category |
+| GET | `/ingredients` | Tiles by category with allergens and diets, plus cuisines |
 | POST | `/targets` | Calories and protein from body stats |
 | POST | `/preferences/parse` | Free text to structured preferences |
 | POST | `/plans` | Builds a plan |
@@ -277,7 +277,9 @@ Mustard on cream is too faint for text, so use it for shapes and fills only.
 
 **Fonts (Google Fonts):** Young Serif for headings, Libre Franklin for body text and numbers, Reenie Beanie for recipe notes.
 
-**Ingredient art:** one-color SVG cut-outs, chunky, slightly uneven edges, same visual weight. About 60 for launch, with a category shape as the fallback.
+**Look chosen January 1, 2027:** "Block print", out of three mockups. Tiles come in mixed sizes, packed like carved blocks.
+
+**Ingredient art:** one-color SVG cut-outs, chunky, slightly uneven edges, same visual weight. About 50 shapes cover every tile, so similar foods share one, with a category shape as the fallback. Allergies and diets come before the tiles, and a tile that conflicts says why and can't be picked.
 
 **Photos:** free stock photos on recipe cards only, with credit.
 
