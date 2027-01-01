@@ -1,3 +1,4 @@
+import { FavoriteButton } from "@/components/account/save-buttons";
 import { FoodArt } from "@/components/art/food-art";
 import { shapeFor } from "@/components/art/shapes";
 import { count, label, weight } from "@/lib/format";
@@ -15,7 +16,10 @@ export function RecipeCard({ planned: { recipe, meals, macros_per_meal: macros }
         {shapes.map((shape) => <FoodArt key={shape} shape={shape} className="h-20" />)}
       </div>
       <div className="p-5">
-        <h3 className="text-2xl">{recipe.name}</h3>
+        <div className="flex items-start justify-between gap-2">
+          <h3 className="text-2xl">{recipe.name}</h3>
+          <FavoriteButton recipe={recipe} />
+        </div>
         {recipe.is_ai_draft && (
           <p className="mt-2 inline-block bg-mustard px-2 py-0.5 text-sm font-semibold text-[#2a1816]">
             AI draft, not cooked yet

@@ -233,7 +233,7 @@ chop/
   .github/workflows/ci.yml
 ```
 
-**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` and `plan_recipes` (recipes, AI drafts, meal counts, budget, store, diets and allergies, but no products, prices, calorie targets or body stats). Later: `profiles`, `favorites`.
+**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` and `plan_recipes` (recipes, AI drafts, meal counts, budget, store, diets and allergies, but no products, prices, calorie targets or body stats). `saved_plans` and `favorite_recipes` link a signed-in person to plans and library recipes, and are deleted with the account.
 
 **Endpoints**
 
@@ -246,6 +246,16 @@ chop/
 | POST | `/preferences/parse` | Free text to structured preferences |
 | POST | `/plans` | Builds a plan |
 | GET | `/plans/{id}` | Loads a shared plan, looks prices up again and picks the cheapest packages for the same recipes |
+| GET | `/me/saved` | A signed-in person's plans and favorites |
+| PUT, DELETE | `/me/plans/{id}`, `/me/recipes/{slug}` | Saves or removes a plan or favorite |
+| DELETE | `/me` | Deletes the account and everything linked to it |
+
+**Accounts**
+- Optional. Everything except saving works without one.
+- Supabase Auth handles Google sign-in and keeps the name, email and picture. The browser uses it only to sign in, and never reads the database.
+- The browser sends a signed token to FastAPI, which checks the signature with Supabase's public key, plus the project, audience and expiry. The user ID comes only from that token.
+- AI drafts can't be favorites, because nobody has cooked them and they aren't in the library.
+- The site hides sign-in until `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` are set. The backend needs `SUPABASE_URL`. None of these is a secret.
 
 **Protection, since the link is public**
 - Rate limit per IP address, strictest on `/plans` and `/preferences/parse`: 10 each per 10 minutes. Everyone together gets 120 plans a day, because Kroger allows 10,000 calls a day and a plan uses about 75. Counts are kept in memory, so they reset when the backend restarts.

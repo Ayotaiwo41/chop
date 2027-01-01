@@ -41,6 +41,8 @@ ALLOWED_ORIGIN=http://localhost:3000
 `frontend/.env.local`
 ```
 NEXT_PUBLIC_API_URL=http://localhost:8000
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
 ```
 
 ## First message to Claude Code

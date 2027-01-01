@@ -1,7 +1,7 @@
 import { AxeBuilder } from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
 
-import { choose, expect, PLAN_ID, test } from "./fake-backend";
+import { choose, EVERYTHING, expect, PLAN_ID, signIn, test } from "./fake-backend";
 
 const PAGES = {
   cover: "/",
@@ -12,6 +12,9 @@ const PAGES = {
   kitchen: "/planner?step=kitchen",
   budget: "/planner?step=budget",
   plan: `/plans/${PLAN_ID}`,
+  "signed-out saved page": "/saved",
+  "saved page": "/saved",
+  "signed-in plan": `/plans/${PLAN_ID}`,
 };
 
 const isDark = (page: Page) => page.evaluate(() => document.documentElement.classList.contains("dark"));
@@ -38,10 +41,17 @@ async function accessibilityProblems(page: Page): Promise<string[]> {
 
 for (const colorScheme of ["light", "dark"] as const) {
   for (const [name, path] of Object.entries(PAGES)) {
-    test(`${name} is accessible and fits in ${colorScheme} mode`, async ({ page }) => {
+    test(`${name} is accessible and fits in ${colorScheme} mode`, async ({ page, backend }) => {
       await page.emulateMedia({ colorScheme, reducedMotion: "reduce" });
+      if (name === "saved page" || name === "signed-in plan") {
+        backend.replies["/me/saved"] = { body: EVERYTHING };
+        await signIn(page);
+      }
       await page.goto(path);
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      if (name === "signed-out saved page") await expect(page.getByText("Continue with Google")).toBeVisible();
+      if (name === "signed-in plan") await expect(page.getByText("Plan saved")).toBeVisible();
+      if (name === "saved page") await page.getByText("Delete account…").click();
       if (name === "foods") {
         await choose(page, "Peanuts");
         await page.getByRole("button", { name: /^White rice/ }).click();

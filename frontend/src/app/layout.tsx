@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import { Libre_Franklin, Reenie_Beanie, Young_Serif } from "next/font/google";
 import Link from "next/link";
 
+import { AccountProvider } from "@/components/account/account";
 import { PrintFilter } from "@/components/art/food-art";
 import { ThemeSwitch } from "@/components/site/theme-switch";
+import { HAS_ACCOUNTS } from "@/lib/auth";
 import { THEME_SCRIPT } from "@/lib/theme-script";
 import { cn } from "@/lib/utils";
 
@@ -30,12 +32,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/" className="inline-flex min-h-11 items-center font-heading text-2xl text-print">
             Chop
           </Link>
-          <Link href="/about" className="ml-auto inline-flex min-h-11 items-center px-2 font-medium underline-offset-4 hover:underline">
+          {HAS_ACCOUNTS && (
+            <Link href="/saved" className="ml-auto inline-flex min-h-11 items-center px-2 font-medium underline-offset-4 hover:underline">
+              Saved
+            </Link>
+          )}
+          <Link href="/about" className={cn(!HAS_ACCOUNTS && "ml-auto", "inline-flex min-h-11 items-center px-2 font-medium underline-offset-4 hover:underline")}>
             About
           </Link>
           <ThemeSwitch />
         </header>
-        {children}
+        <AccountProvider>{children}</AccountProvider>
         <footer className="mx-auto mt-auto w-full max-w-5xl px-5 py-6 text-sm text-muted-foreground">
           Name inspired by “Fall” by Davido.
         </footer>

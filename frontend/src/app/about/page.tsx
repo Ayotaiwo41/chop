@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "About" };
 
-const SECTIONS = [
+const SECTIONS: { title: string; id?: string; text: string[] }[] = [
   {
     title: "How it works",
     text: [
@@ -38,8 +38,11 @@ const SECTIONS = [
   },
   {
     title: "What Chop keeps",
+    id: "privacy",
     text: [
       "To make share links work, Chop saves a plan’s recipes, budget, number of meals, store, diets and allergies. Anyone with the link can open the plan. Your height, weight, age and calorie target are never saved.",
+      "You don’t need an account. If you sign in, Supabase, the service that stores Chop’s data, keeps your name, email address and profile picture from Google. Chop also keeps a list of the plans and recipes you save, so those plans’ diets and allergies are linked to you. Your sign-in stays in this browser until you sign out.",
+      "You can delete your account on the Saved page. That removes your details, your list and your favorites right away.",
     ],
   },
 ];
@@ -51,8 +54,8 @@ export default function AboutPage() {
       <p className="mt-4 max-w-prose text-lg">
         Chop is named after “Fall” by Davido. In Nigerian Pidgin, “chop” means “eat.”
       </p>
-      {SECTIONS.map(({ title, text }) => (
-        <section key={title} className="mt-10 max-w-prose">
+      {SECTIONS.map(({ title, text, id }) => (
+        <section key={title} id={id} className="mt-10 max-w-prose">
           <h2 className="text-2xl">{title}</h2>
           {text.map((paragraph) => <p key={paragraph} className="mt-2">{paragraph}</p>)}
         </section>

@@ -2,6 +2,7 @@ import { ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
+import { SavePlanButton } from "@/components/account/save-buttons";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { count, dollars, label, weight } from "@/lib/format";
 import type { Plan, ShoppingItem } from "@/lib/types";
@@ -82,6 +83,7 @@ export function PlanView({ plan }: { plan: Plan }) {
           </p>
           <p className="text-sm text-muted-foreground">{label(plan.price_label)}.</p>
           <div className="mt-4 grid gap-2">
+            {plan.id && <SavePlanButton id={plan.id} />}
             <Button size="page" onClick={() => copy(listText(plan), "List copied.")}>Copy list</Button>
             <a href={plan.store_website} target="_blank" rel="noreferrer" className={buttonVariants({ size: "page", variant: "frame" })}>
               Open {label(plan.store)}’s site <ExternalLink aria-hidden="true" />
