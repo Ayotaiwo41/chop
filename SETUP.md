@@ -18,7 +18,7 @@ Create accounts yourself, and type keys only into `.env` files or a host's setti
 - [x] Claude Code
 - [x] Node.js (current LTS)
 - [x] uv (installs Python too)
-- [ ] Docker Desktop
+- [ ] Docker Desktop (optional: GitHub Actions tests the container, and Google Cloud can build it)
 - [x] Git and the GitHub CLI (`gh`)
 
 Claude Code can check which of these you already have.

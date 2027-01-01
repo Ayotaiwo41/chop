@@ -4,6 +4,8 @@ import pixeltable_pgserver
 import psycopg
 import pytest
 
+from app.api.limits import limiter
+
 
 @pytest.fixture(scope="module")
 def database_url(tmp_path_factory: pytest.TempPathFactory) -> Iterator[str]:
@@ -13,3 +15,8 @@ def database_url(tmp_path_factory: pytest.TempPathFactory) -> Iterator[str]:
         connection.execute("create role authenticated")
     yield server.get_uri()
     server.cleanup()
+
+
+@pytest.fixture(autouse=True)
+def fresh_limits() -> None:
+    limiter.clear()

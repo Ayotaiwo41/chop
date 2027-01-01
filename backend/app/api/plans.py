@@ -11,6 +11,7 @@ from app.ai.client import AIUnavailableError
 from app.ai.gap_recipes import GapRecipes, needs_gap_recipes
 from app.api.ai import gap_recipes
 from app.api.library import library, nutrition
+from app.api.limits import daily_plans, per_caller
 from app.api.stores import kroger_adapter
 from app.config import Settings
 from app.db.library import Library
@@ -96,7 +97,7 @@ async def drafts_for(request: PlanRequest, maker: GapRecipes | None) -> list[Rec
         return []
 
 
-@router.post("/plans")
+@router.post("/plans", dependencies=[Depends(per_caller("plan", 10)), Depends(daily_plans)])
 async def create_plan(
     request: PlanRequest,
     http_request: Request,
@@ -136,7 +137,10 @@ async def create_plan(
     )
 
 
-@router.get("/plans/{plan_id}")
+@router.get(
+    "/plans/{plan_id}",
+    dependencies=[Depends(per_caller("open-plan", 20)), Depends(daily_plans)],
+)
 async def shared_plan(
     plan_id: UUID,
     http_request: Request,
