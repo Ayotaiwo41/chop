@@ -66,15 +66,19 @@ All math happens in code. Defaults live in one config file.
 - **Resting calories (Mifflin-St Jeor):** `10 x kg + 6.25 x cm - 5 x age`, then `+5` for men or `-161` for women. For "prefer not to say", use the midpoint, `-78`.
 - **Activity:** 1.2, 1.375, 1.55, 1.725 or 1.9.
 - **Goal:** cut = 15% below maintenance, maintain = maintenance, bulk = 10% above.
-- **Protein per kg:** cut 1.8 g, bulk 1.6 g, maintain 1.2 g.
+- **Protein per kg:** cut 1.8 g, bulk and high protein 1.6 g, everything else 1.2 g.
 - **High fiber focus:** at least 14 g per 1,000 calories.
+- **Lower sodium focus:** at most 2,300 mg a day.
+- **Without body stats:** start from a typical 2,000-calorie day and 70 kg.
 - **Per meal:** daily target divided by meals per day.
 
 **Safety**
 - Floors: 1,200 calories a day for women, 1,500 for men and for "prefer not to say". They apply to manual overrides too.
-- No cut goal when BMI is under 18.5.
+- No cut goal when BMI is under 18.5, and manual overrides can't go below maintenance.
 - The calculator is for ages 18 and up. Under 18, skip it and don't offer the cut goal.
 - Pregnant or breastfeeding: skip the calculator and suggest asking a clinician.
+- When the calculator is skipped, manual overrides are skipped too.
+- `/plans` rejects any target under 1,200 calories a day.
 - Show "Estimates, not medical advice" beside the targets.
 - Body stats stay in the browser and are sent only to compute targets. Never store or log them.
 
@@ -128,6 +132,7 @@ An integer program solved with OR-Tools CP-SAT, compared with a greedy baseline.
 - `sum(price[p] * x[p]) <= budget`
 - For each ingredient, grams bought >= grams needed
 - `z[r] <= y[r] <= M * z[r]`, and `sum(z) <=` the variety target
+- `y[r] <=` the repeat limit, which is twice an even share: `2 * ceil(M / variety target)`. Without it, a real 21-meal plan came back with 12 meat pies. It rises when too few recipes pass the filters, and it's dropped if nothing fits the budget otherwise.
 
 **Maximizes**
 ```
@@ -136,7 +141,7 @@ An integer program solved with OR-Tools CP-SAT, compared with a greedy baseline.
 - W_NUTRITION * (protein short + calories outside +/-10%)
 - W_VARIETY   * (recipes short of the variety target)
 ```
-`W_NUTRITION` is set well above `W_VARIETY`, so variety gives first. Tune both on real prices.
+`W_NUTRITION` is set well above `W_VARIETY`, so variety gives first. Checked on real prices on January 1, 2027: a liked food is worth $0.50 a meal (up to 3 per meal), a missing recipe costs $8, and missing one whole meal's worth of a nutrient costs $40. A liked cuisine counts as a liked food. Fiber and sodium goals are penalized the same way.
 
 **Use this version, not strict stages.** Both were tested on made-up data (100 recipes, 120 ingredients, 2 CPU cores):
 - Requiring every target and then relaxing them one at a time was too slow. Some cases found no plan in 8 seconds.
@@ -148,8 +153,10 @@ Those numbers only show the design works. **They are not resume numbers.**
 1. Filter recipes by diet, allergy, time, equipment, skill and available prices.
 2. Run greedy. It takes milliseconds.
 3. Run CP-SAT with the greedy hint and a 3-second limit.
-4. Return whichever plan scores higher. In the test, greedy won once.
-5. If CP-SAT proves nothing fits, solve again for the smallest workable budget.
+4. Check both plans with the shared checker, then return whichever scores higher. In the test, greedy won once.
+5. If neither finds a plan, try again without the repeat limit, then solve for the smallest workable budget.
+
+When the 3-second limit is reached, the plan is good but not proven best, so the same request can return slightly different plans.
 
 **Benchmark (`backend/benchmarks/run.py`).** At least 200 scenarios across budgets, meal counts, goals and variety levels, on the public government prices, because Kroger prices can't be saved. Report for both methods:
 - Share of scenarios with a valid plan
@@ -220,7 +227,7 @@ chop/
   .github/workflows/ci.yml
 ```
 
-**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` (added in block 3, with recipes and package counts but no Kroger prices). Later: `profiles`, `favorites`.
+**Tables:** `ingredients` (nutrition, allergens, diet flags, tab, search rules, substitute), `recipes`, `recipe_ingredients`, `recipe_steps`, `plans` and `plan_recipes` (recipes, meal counts, budget, store, diets and allergies, but no products, prices, calorie targets or body stats). Later: `profiles`, `favorites`.
 
 **Endpoints**
 
@@ -232,7 +239,7 @@ chop/
 | POST | `/targets` | Calories and protein from body stats |
 | POST | `/preferences/parse` | Free text to structured preferences |
 | POST | `/plans` | Builds a plan |
-| GET | `/plans/{id}` | Loads a shared plan and looks its prices up again |
+| GET | `/plans/{id}` | Loads a shared plan, looks prices up again and picks the cheapest packages for the same recipes |
 
 **Protection, since the link is public**
 - Rate limit per IP address, strictest on `/plans` and `/preferences/parse`.

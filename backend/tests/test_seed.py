@@ -1,7 +1,5 @@
 from collections.abc import Iterator
-from pathlib import Path
 
-import pixeltable_pgserver
 import psycopg
 import pytest
 
@@ -22,18 +20,11 @@ TABLES = ["ingredients", "recipes", "recipe_ingredients", "recipe_steps"]
 
 
 @pytest.fixture(scope="module")
-def connection(
-    tmp_path_factory: pytest.TempPathFactory,
-) -> Iterator[psycopg.Connection]:
-    data_dir: Path = tmp_path_factory.mktemp("postgres")
-    server = pixeltable_pgserver.get_server(data_dir)
-    with psycopg.connect(server.get_uri(), autocommit=True) as connection:
-        connection.execute("create role anon")
-        connection.execute("create role authenticated")
+def connection(database_url: str) -> Iterator[psycopg.Connection]:
+    with psycopg.connect(database_url, autocommit=True) as connection:
         migrate(connection)
         seed(connection, LIBRARY, NUTRITION)
         yield connection
-    server.cleanup()
 
 
 def counts(connection: psycopg.Connection) -> list[int]:
