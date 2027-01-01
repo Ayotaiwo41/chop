@@ -1,5 +1,7 @@
-from pydantic import SecretStr
+from pydantic import SecretStr, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 
 class Settings(BaseSettings):
@@ -9,3 +11,11 @@ class Settings(BaseSettings):
     kroger_client_id: SecretStr = SecretStr("")
     kroger_client_secret: SecretStr = SecretStr("")
     fdc_api_key: SecretStr = SecretStr("")
+    gemini_api_key: SecretStr = SecretStr("")
+    gemini_model: str = DEFAULT_GEMINI_MODEL
+    gemini_daily_calls: int = 200
+
+    @field_validator("gemini_model")
+    @classmethod
+    def blank_means_default(cls, value: str) -> str:
+        return value or DEFAULT_GEMINI_MODEL

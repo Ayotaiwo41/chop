@@ -5,11 +5,13 @@ from uuid import UUID, uuid4
 import psycopg
 import pytest
 from factories import make_facts
+from fake_gemini import FakeGemini, says
 from fastapi.testclient import TestClient
 from pydantic import SecretStr
 
-from app.api.plans import plan_store
-from app.db.library import read_library
+from app.ai.gap_recipes import GapRecipes
+from app.api.plans import gap_recipes, plan_store
+from app.db.library import read_library, read_nutrition
 from app.db.plans import PlanStore
 from app.db.seed import migrate, seed
 from app.main import app
@@ -26,6 +28,9 @@ REQUEST = {
     "skill": "confident",
     "targets": {"kcal": 2000, "protein_g": 100},
 }
+
+
+SOUP = LIBRARY.recipes[0].model_copy(update={"id": -1, "slug": "ai-soup", "is_ai_draft": True})
 
 
 class FakeStore:
@@ -163,7 +168,8 @@ def test_database_round_trip_keeps_no_prices_or_targets(database_url: str) -> No
         variety="balanced",
         diets=["halal"],
         allergies=["milk"],
-        recipes={"gizdodo": 2, "lentil-soup": 1},
+        recipes={"gizdodo": 2, "ai-soup": 1},
+        gap_recipes=[SOUP],
     )
     plans = PlanStore(SecretStr(database_url))
 
@@ -178,3 +184,54 @@ def test_misses_are_only_listed_when_the_numbers_differ(client: TestClient) -> N
 
     assert any(line.startswith("Protein averages") and "under" in line for line in missed)
     assert any(line.startswith("Calories average") for line in missed)
+
+
+NARROW = REQUEST | {"equipment": ["air_fryer"], "meals": 2, "variety": "max"}
+
+
+def use_gemini(*replies: dict | int) -> FakeGemini:
+    fake = FakeGemini(replies)
+    maker = GapRecipes(fake.client, LIBRARY, read_nutrition())
+    app.dependency_overrides[gap_recipes] = lambda: maker
+    return fake
+
+
+def air_fryer_draft() -> dict:
+    source = next(item for item in LIBRARY.recipes if item.slug == "crispy-chicken-burger")
+    hidden = {"id", "slug", "group", "photo_url", "photo_credit", "is_ai_draft"}
+    return source.model_dump(mode="json", exclude=hidden) | {"name": "Drafted burger"}
+
+
+def test_gap_recipes_fill_a_short_library_and_survive_sharing(client: TestClient) -> None:
+    use_gemini(says({"recipes": [air_fryer_draft()]}))
+    wanted = NARROW | {"adult_confirmed": True, "meals": 3}
+    plan = client.post("/plans", json=wanted).json()["plan"]
+    drafts = [item["recipe"] for item in plan["recipes"] if item["recipe"]["is_ai_draft"]]
+    shared = client.get(f"/plans/{plan['id']}").json()["plan"]
+
+    assert [item["name"] for item in drafts] == ["Drafted burger"]
+    assert any("AI" in notice for notice in plan["notices"])
+    assert any(item["recipe"]["is_ai_draft"] for item in shared["recipes"])
+
+
+@pytest.mark.parametrize(
+    "request_body", [NARROW, REQUEST | {"adult_confirmed": True}], ids=["not adult", "enough"]
+)
+def test_gemini_is_not_called(client: TestClient, request_body: dict[str, object]) -> None:
+    fake = use_gemini()
+
+    assert client.post("/plans", json=request_body).json()["plan"]
+    assert fake.requests == []
+
+
+def test_plan_falls_back_to_the_library_when_gemini_is_down(client: TestClient) -> None:
+    use_gemini(503)
+
+    assert client.post("/plans", json=NARROW | {"adult_confirmed": True}).json()["plan"]
+
+
+def test_preferences_work_without_ai(client: TestClient) -> None:
+    body = client.post("/preferences/parse", json={"text": "no eggs"}).json()
+
+    assert body["suggested_allergies"] == ["eggs"]
+    assert body["used_ai"] is False

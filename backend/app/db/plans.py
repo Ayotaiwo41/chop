@@ -2,6 +2,7 @@ from uuid import UUID, uuid4
 
 import psycopg
 from psycopg.rows import dict_row
+from psycopg.types.json import Jsonb
 from pydantic import SecretStr
 
 from app.models.plans import SavedPlan
@@ -21,12 +22,22 @@ class PlanStore:
 
     def save(self, plan: SavedPlan) -> UUID:
         plan_id = uuid4()
-        row = plan.model_dump(mode="json", exclude={"recipes"}) | {"id": plan_id}
+        row = plan.model_dump(mode="json", exclude={"recipes", "gap_recipes"}) | {
+            "id": plan_id,
+            "gap_recipes": Jsonb(
+                [
+                    {"recipe": item.model_dump(mode="json"), "meals": plan.recipes[item.slug]}
+                    for item in plan.gap_recipes
+                ]
+            ),
+        }
         with self._connect() as connection, connection.cursor() as cursor:
             cursor.execute(
                 "insert into plans (id, store, location_id, budget_cents, meals, variety, diets, "
-                "allergies) values (%(id)s, %(store)s, %(location_id)s, %(budget_cents)s, "
-                "%(meals)s, %(variety)s, %(diets)s, %(allergies)s)",
+                "allergies, gap_recipes) "
+                "values (%(id)s, %(store)s, %(location_id)s, %(budget_cents)s, "
+                "%(meals)s, %(variety)s, %(diets)s, %(allergies)s, "
+                "%(gap_recipes)s)",
                 row,
             )
             cursor.executemany(
@@ -39,7 +50,8 @@ class PlanStore:
     def load(self, plan_id: UUID) -> SavedPlan | None:
         with self._connect() as connection, connection.cursor(row_factory=dict_row) as cursor:
             row = cursor.execute(
-                "select store, location_id, budget_cents, meals, variety, diets, allergies "
+                "select store, location_id, budget_cents, meals, variety, diets, allergies, "
+                "gap_recipes "
                 "from plans where id = %s",
                 [plan_id],
             ).fetchone()
@@ -50,6 +62,12 @@ class PlanStore:
                 "join recipes r on r.id = pr.recipe_id where pr.plan_id = %s order by r.id",
                 [plan_id],
             ).fetchall()
+        drafts = row.pop("gap_recipes")
         return SavedPlan.model_validate(
-            row | {"recipes": {recipe["slug"]: recipe["meals"] for recipe in recipes}}
+            row
+            | {
+                "recipes": {item["slug"]: item["meals"] for item in recipes}
+                | {item["recipe"]["slug"]: item["meals"] for item in drafts},
+                "gap_recipes": [item["recipe"] for item in drafts],
+            }
         )

@@ -45,6 +45,7 @@ class PlanRequest(StrictModel):
     max_minutes: Annotated[int, Field(ge=1, le=240)] = 240
     equipment: frozenset[Equipment]
     skill: Skill
+    adult_confirmed: bool = False
 
     @model_validator(mode="after")
     def kroger_needs_a_location(self) -> Self:
@@ -119,3 +120,4 @@ class SavedPlan(StrictModel):
     diets: frozenset[Diet]
     allergies: frozenset[Allergen]
     recipes: dict[str, int]
+    gap_recipes: tuple[Recipe, ...] = ()

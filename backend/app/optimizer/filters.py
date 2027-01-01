@@ -23,6 +23,10 @@ def has_disliked(recipe: Recipe, request: PlanRequest) -> bool:
     return any(item.slug in request.disliked for item in recipe.ingredients)
 
 
+def skill_fits(recipe: Recipe, request: PlanRequest) -> bool:
+    return SKILL_ORDER.index(recipe.skill) <= SKILL_ORDER.index(request.skill)
+
+
 def recipes_for(request: PlanRequest, library: Library) -> list[Recipe]:
     return [
         recipe
@@ -31,7 +35,7 @@ def recipes_for(request: PlanRequest, library: Library) -> list[Recipe]:
         and not has_disliked(recipe, request)
         and recipe.minutes <= request.max_minutes
         and recipe.equipment <= request.equipment
-        and SKILL_ORDER.index(recipe.skill) <= SKILL_ORDER.index(request.skill)
+        and skill_fits(recipe, request)
     ]
 
 
