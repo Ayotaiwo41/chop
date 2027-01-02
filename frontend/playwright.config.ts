@@ -23,6 +23,7 @@ export default defineConfig({
     timeout: 180_000,
     env: {
       NEXT_PUBLIC_API_URL: "http://api.test",
+      NEXT_PUBLIC_LIVE_KROGER: "true",
       NEXT_PUBLIC_SUPABASE_URL: "http://auth.test",
       NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: "test",
     },

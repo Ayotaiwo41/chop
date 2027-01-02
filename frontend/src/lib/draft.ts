@@ -1,3 +1,4 @@
+import { STORES } from "./types";
 import type {
   Activity, Allergen, Diet, Equipment, Goal, PlanRequest, Sex, Skill, Store, StoreLocation, Targets,
   TargetsRequest, Variety,
@@ -66,7 +67,8 @@ const KEY = "chop-draft-1";
 
 export function loadDraft(): Draft {
   try {
-    return { ...NEW_DRAFT, ...JSON.parse(sessionStorage.getItem(KEY) ?? "{}") };
+    const draft: Draft = { ...NEW_DRAFT, ...JSON.parse(sessionStorage.getItem(KEY) ?? "{}") };
+    return draft.store && !STORES.includes(draft.store) ? { ...draft, store: null } : draft;
   } catch {
     return NEW_DRAFT;
   }

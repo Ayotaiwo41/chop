@@ -3,7 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { errorText, findStores } from "@/lib/api";
 import { label } from "@/lib/format";
-import { STORES, type StoreLocation } from "@/lib/types";
+import { HAS_KROGER, STORES, type StoreLocation } from "@/lib/types";
+import { cn } from "@/lib/utils";
 
 import { Choice, Field, Problem, Question } from "./fields";
 import type { StepProps } from "./planner";
@@ -42,7 +43,7 @@ export function StoreStep({ draft, update }: StepProps) {
   return (
     <>
       <Question title="Pick a store" isTitleHidden>
-        <div className="grid gap-2 sm:grid-cols-2">
+        <div className={cn("grid gap-2", HAS_KROGER ? "sm:grid-cols-2" : "sm:grid-cols-3")}>
           {STORES.map((store) => (
             <Choice
               key={store}
