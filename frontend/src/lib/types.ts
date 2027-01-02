@@ -1,4 +1,7 @@
-export const STORES = ["kroger", "aldi", "lidl", "publix"] as const;
+const ALL_STORES = ["kroger", "aldi", "lidl", "publix"] as const;
+/** Kroger refuses some hosted servers, so it's offered only where this is turned on. */
+export const HAS_KROGER = process.env.NEXT_PUBLIC_LIVE_KROGER === "true";
+export const STORES = ALL_STORES.filter((store) => store !== "kroger" || HAS_KROGER);
 export const GOALS = ["maintain", "cut", "bulk", "high_protein", "high_fiber", "lower_sodium"] as const;
 export const ALLERGENS = [
   "milk", "eggs", "fish", "shellfish", "tree_nuts", "peanuts", "wheat", "soy", "sesame",
@@ -10,7 +13,7 @@ export const VARIETIES = ["meal_prep", "balanced", "max"] as const;
 export const ACTIVITIES = ["sedentary", "light", "moderate", "active", "very_active"] as const;
 export const SEXES = ["woman", "man", "unspecified"] as const;
 
-export type Store = (typeof STORES)[number];
+export type Store = (typeof ALL_STORES)[number];
 export type Goal = (typeof GOALS)[number];
 export type Allergen = (typeof ALLERGENS)[number];
 export type Diet = (typeof DIETS)[number];

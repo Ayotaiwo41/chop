@@ -22,7 +22,7 @@ Until accounts exist, a refresh reopens the plan from its link and looks prices 
 ## 2. How a person uses it
 
 1. **Cover.** Block-print cookbook cover, a checkerboard of food prints with the title in the middle, one button ("Start a plan"), and a real sample plan below it. The sample is a saved Aldi plan with its date and "estimated" label, because Kroger prices can't be saved.
-2. **Store.** ZIP code, then Kroger, Aldi, Lidl or Publix.
+2. **Store.** Kroger (by ZIP code), Aldi, Lidl or Publix. Kroger shows only where `NEXT_PUBLIC_LIVE_KROGER=true`, which is off on the public site.
 3. **Goal.** Cut, bulk, maintain or a nutrient focus (high protein, high fiber, lower sodium). Meals per day, default 3. Body stats are optional.
 4. **Foods.** Ingredient tiles with category tabs, cuisines, diets, allergies and a free-text box.
 5. **Kitchen.** Maximum cooking time, equipment (microwave, stovetop, oven, air fryer) and skill level.
@@ -262,7 +262,7 @@ chop/
 - Cloud Run: at most 1 instance, so the in-memory limits hold, plus a $5 budget alert. An alert only warns. The instance limit is what holds spending down. Before upgrading from the free trial (about April 1, 2027), add a $5 Cloud Run spend cap, which pauses the service.
 - Only the Vercel site can call the backend from a browser.
 - Live at https://chop-opal.vercel.app since January 1, 2027. Vercel redeploys when `main` changes. The backend is deployed with `gcloud run deploy chop-backend --source backend --region us-central1 --project chop-web`.
-- Kroger's security filter refuses some Cloud Run instances with a 403 and accepts others. Chop then points people to the estimated stores. Don't work around the filter: ask Kroger for access.
+- Kroger's security filter refuses some Cloud Run instances with a 403 and accepts others. The public site leaves Kroger out for that reason. Where it's on and refused, Chop points people to the estimated stores. Don't work around the filter: ask Kroger for access.
 - Row-level security on every Supabase table. The browser never gets the service key.
 - Shared plan links use random IDs and contain no body stats.
 - Secrets live in `.env` files locally and in the hosts' secret settings when deployed. Never in the repo.

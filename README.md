@@ -25,7 +25,7 @@ Browser -> Next.js (Vercel) -> FastAPI (Cloud Run) -> Supabase Postgres
 ```
 
 1. **Filter.** Code removes every recipe that breaks an allergy, diet, time or kitchen rule. An ingredient with unknown allergens counts as unsafe.
-2. **Price.** Kroger prices are live for the store you pick and are never saved. Aldi, Lidl and Publix prices are estimates from US government averages, and always say so.
+2. **Price.** Kroger prices are live for the store you pick and are never saved. The public site leaves Kroger out (see [Limits](#limits)). Aldi, Lidl and Publix prices are estimates from US government averages, and always say so.
 3. **Plan.** A greedy planner builds a quick plan. Then an integer program (OR-Tools CP-SAT) starts from it and chooses recipes and packages together.
 4. **Check.** A separate checker verifies the budget, the meal count, the amount of each ingredient and the allergens before anyone sees the plan.
 
@@ -83,7 +83,7 @@ The cases can miss wording nobody thought of, so passing them isn't proof that t
 - Estimated prices are national averages, so Aldi, Lidl and Publix show the same numbers. Real totals will differ.
 - Allergen tags describe typical ingredients, not a brand. Always read the label.
 - The recipes were drafted with AI and checked by code. They haven't been cooked and tested yet.
-- Kroger sometimes refuses requests from the hosted backend. Chop says so and points to the estimated stores.
+- Kroger often refuses requests from the hosted backend, so the public site offers only the estimated stores. Live Kroger prices work when you run Chop yourself.
 - Nutrition numbers are estimates, not medical advice.
 
 ## Run it yourself
@@ -104,7 +104,7 @@ npm ci
 npm run dev
 ```
 
-Then open [localhost:3000](http://localhost:3000). For live Kroger prices, AI, share links and sign-in, copy `backend/.env.example` to `backend/.env` and fill in your own keys. Share links also need the database loaded with `uv run python -m app.db.seed`.
+Then open [localhost:3000](http://localhost:3000). For live Kroger prices, AI, share links and sign-in, copy `backend/.env.example` to `backend/.env` and fill in your own keys. To show Kroger as a store, also set `NEXT_PUBLIC_LIVE_KROGER=true` in `frontend/.env.local`. Share links also need the database loaded with `uv run python -m app.db.seed`.
 
 | Check | Command | Folder |
 |---|---|---|

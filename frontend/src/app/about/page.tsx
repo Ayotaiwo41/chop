@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import { HAS_KROGER } from "@/lib/types";
+
 export const metadata: Metadata = { title: "About" };
 
 const SECTIONS: { title: string; id?: string; text: string[] }[] = [
@@ -13,8 +15,10 @@ const SECTIONS: { title: string; id?: string; text: string[] }[] = [
   {
     title: "Where the prices come from",
     text: [
-      "Kroger prices are live from the store you pick. Chop looks them up for each plan and doesn’t save them. Sometimes Kroger doesn’t let Chop look them up, and Chop tells you when that happens.",
       "Aldi, Lidl and Publix prices are estimates from US government averages, so all three show the same numbers. Your real total will be different.",
+      HAS_KROGER
+        ? "Kroger prices are live from the store you pick. Chop looks them up for each plan and doesn’t save them. Sometimes Kroger doesn’t let Chop look them up, and Chop tells you when that happens."
+        : "Chop can also plan with live Kroger prices, but this website doesn’t offer them because Kroger often blocks its server.",
     ],
   },
   {
