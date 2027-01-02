@@ -5,9 +5,8 @@ from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 from pydantic import SecretStr
 
+from app.db.connection import connect
 from app.models.plans import SavedPlan
-
-CONNECT_TIMEOUT_SECONDS = 5
 
 
 class PlanStore:
@@ -15,10 +14,7 @@ class PlanStore:
         self._database_url = database_url
 
     def _connect(self) -> psycopg.Connection:
-        url = self._database_url.get_secret_value()
-        if not url:
-            raise psycopg.OperationalError("DATABASE_URL is empty")
-        return psycopg.connect(url, connect_timeout=CONNECT_TIMEOUT_SECONDS)
+        return connect(self._database_url)
 
     def save(self, plan: SavedPlan) -> UUID:
         plan_id = uuid4()

@@ -21,6 +21,10 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
-    env: { NEXT_PUBLIC_API_URL: "http://api.test" },
+    env: {
+      NEXT_PUBLIC_API_URL: "http://api.test",
+      NEXT_PUBLIC_SUPABASE_URL: "http://auth.test",
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: "test",
+    },
   },
 });

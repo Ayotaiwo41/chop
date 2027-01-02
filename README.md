@@ -31,6 +31,8 @@ Browser -> Next.js (Vercel) -> FastAPI (Cloud Run) -> Supabase Postgres
 
 Gemini has two jobs: turning a written note into food choices, and drafting recipes when few in the library fit. It suggests and code decides. Every draft goes through the same allergy rules, and its nutrition is calculated from ingredient weights and USDA data.
 
+Signing in with Google is optional. It saves plans and favorite recipes, and the account can be deleted from the Saved page.
+
 ## Results
 
 <!-- numbers:start -->
@@ -102,7 +104,7 @@ npm ci
 npm run dev
 ```
 
-Then open [localhost:3000](http://localhost:3000). For live Kroger prices, AI and share links, copy `backend/.env.example` to `backend/.env` and fill in your own keys. Share links also need the database loaded with `uv run python -m app.db.seed`.
+Then open [localhost:3000](http://localhost:3000). For live Kroger prices, AI, share links and sign-in, copy `backend/.env.example` to `backend/.env` and fill in your own keys. Share links also need the database loaded with `uv run python -m app.db.seed`.
 
 | Check | Command | Folder |
 |---|---|---|

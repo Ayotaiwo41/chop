@@ -157,6 +157,16 @@ export type Plan = {
   notices: string[];
 };
 
+export type SavedPlanSummary = {
+  id: string;
+  saved_at: string;
+  store: Store;
+  budget_cents: number;
+  meals: number;
+  recipes: string[];
+};
+export type SavedThings = { plans: SavedPlanSummary[]; favorites: PlannedRecipe[] };
+
 export type PlanResponse = {
   plan: Plan | null;
   smallest_budget_cents: number | null;
